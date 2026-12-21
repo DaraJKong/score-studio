@@ -1,0 +1,13 @@
+[package]
+name = "musan"
+version = "0.1.0"
+edition = "2021"
+description = "Score-aware audio analysis: spectrogram, pitch/onset check vs MusicXML"
+
+[dependencies]
+hound = "3.5"
+png = "0.18"
+roxmltree = "0.21"
+
+[profile.release]
+opt-level = 3

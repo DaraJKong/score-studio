@@ -1,0 +1,13 @@
+// Fermata test: does MuseScore hold a fermata in playback?
+title: Fermata test
+composer: tools/calibrate
+key: 0
+time: 4/4
+tempo: 60
+
+part pno  name="Piano" abbr="Pno." sound=keyboard.piano inst="Piano" staves=2 clef=G,F range=a0-c8 program=1
+
+section test
+global: T60 | | 
+pno.1: c5:q r:q r:h | c5:q@f r:q r:h | c5:q r:q r:h
+pno.2: R | R | R

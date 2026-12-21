@@ -1,0 +1,10 @@
+[package]
+name = "scorec"
+version = "0.1.0"
+edition = "2021"
+description = "Compile a compact text score (.cms) into MusicXML for MuseScore"
+
+[dependencies]
+
+[profile.release]
+opt-level = 2

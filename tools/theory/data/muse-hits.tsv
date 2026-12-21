@@ -1,0 +1,2561 @@
+part	instrument	dynamic	time (s)	loudness (LUFS)
+tko	Taiko	ppp	0.0	-31.0
+tko	Taiko	ppp	0.1	-33.7
+tko	Taiko	ppp	0.2	-39.1
+tko	Taiko	ppp	0.3	-41.6
+tko	Taiko	ppp	0.4	-44.4
+tko	Taiko	ppp	0.5	-45.3
+tko	Taiko	ppp	0.6	-48.4
+tko	Taiko	ppp	0.7	-51.9
+tko	Taiko	ppp	0.8	-54.0
+tko	Taiko	ppp	0.9	-54.6
+tko	Taiko	ppp	1.0	-56.3
+tko	Taiko	ppp	1.1	-58.3
+tko	Taiko	ppp	1.2	-59.8
+tko	Taiko	ppp	1.3	-61.3
+tko	Taiko	ppp	1.4	-62.4
+tko	Taiko	ppp	1.5	-63.7
+tko	Taiko	ppp	1.6	-65.2
+tko	Taiko	ppp	1.7	-66.0
+tko	Taiko	ppp	1.8	-66.6
+tko	Taiko	ppp	1.9	-67.5
+tko	Taiko	ppp	2.0	-67.8
+tko	Taiko	ppp	2.1	-68.8
+tko	Taiko	ppp	2.2	-69.4
+tko	Taiko	ppp	2.3	-120.0
+tko	Taiko	ppp	2.4	-120.0
+tko	Taiko	ppp	2.5	-120.0
+tko	Taiko	ppp	2.6	-120.0
+tko	Taiko	ppp	2.7	-120.0
+tko	Taiko	ppp	2.8	-120.0
+tko	Taiko	ppp	2.9	-120.0
+tko	Taiko	ppp	3.0	-120.0
+tko	Taiko	ppp	3.1	-120.0
+tko	Taiko	ppp	3.2	-120.0
+tko	Taiko	ppp	3.3	-120.0
+tko	Taiko	ppp	3.4	-120.0
+tko	Taiko	ppp	3.5	-120.0
+tko	Taiko	ppp	3.6	-120.0
+tko	Taiko	ppp	3.7	-120.0
+tko	Taiko	ppp	3.8	-120.0
+tko	Taiko	ppp	3.9	-60.4
+tko	Taiko	pp	0.0	-29.8
+tko	Taiko	pp	0.1	-36.4
+tko	Taiko	pp	0.2	-39.5
+tko	Taiko	pp	0.3	-41.5
+tko	Taiko	pp	0.4	-44.5
+tko	Taiko	pp	0.5	-46.3
+tko	Taiko	pp	0.6	-49.0
+tko	Taiko	pp	0.7	-53.4
+tko	Taiko	pp	0.8	-54.3
+tko	Taiko	pp	0.9	-56.4
+tko	Taiko	pp	1.0	-57.7
+tko	Taiko	pp	1.1	-60.5
+tko	Taiko	pp	1.2	-61.8
+tko	Taiko	pp	1.3	-62.8
+tko	Taiko	pp	1.4	-64.6
+tko	Taiko	pp	1.5	-65.7
+tko	Taiko	pp	1.6	-66.6
+tko	Taiko	pp	1.7	-67.6
+tko	Taiko	pp	1.8	-68.4
+tko	Taiko	pp	1.9	-69.1
+tko	Taiko	pp	2.0	-69.2
+tko	Taiko	pp	2.1	-120.0
+tko	Taiko	pp	2.2	-120.0
+tko	Taiko	pp	2.3	-120.0
+tko	Taiko	pp	2.4	-120.0
+tko	Taiko	pp	2.5	-120.0
+tko	Taiko	pp	2.6	-120.0
+tko	Taiko	pp	2.7	-120.0
+tko	Taiko	pp	2.8	-120.0
+tko	Taiko	pp	2.9	-120.0
+tko	Taiko	pp	3.0	-120.0
+tko	Taiko	pp	3.1	-120.0
+tko	Taiko	pp	3.2	-120.0
+tko	Taiko	pp	3.3	-120.0
+tko	Taiko	pp	3.4	-120.0
+tko	Taiko	pp	3.5	-120.0
+tko	Taiko	pp	3.6	-120.0
+tko	Taiko	pp	3.7	-120.0
+tko	Taiko	pp	3.8	-120.0
+tko	Taiko	pp	3.9	-54.1
+tko	Taiko	p	0.0	-29.5
+tko	Taiko	p	0.1	-34.6
+tko	Taiko	p	0.2	-38.8
+tko	Taiko	p	0.3	-41.4
+tko	Taiko	p	0.4	-43.5
+tko	Taiko	p	0.5	-46.3
+tko	Taiko	p	0.6	-48.9
+tko	Taiko	p	0.7	-51.9
+tko	Taiko	p	0.8	-53.4
+tko	Taiko	p	0.9	-55.2
+tko	Taiko	p	1.0	-57.6
+tko	Taiko	p	1.1	-59.0
+tko	Taiko	p	1.2	-60.4
+tko	Taiko	p	1.3	-61.6
+tko	Taiko	p	1.4	-63.1
+tko	Taiko	p	1.5	-64.6
+tko	Taiko	p	1.6	-65.3
+tko	Taiko	p	1.7	-66.4
+tko	Taiko	p	1.8	-67.1
+tko	Taiko	p	1.9	-67.9
+tko	Taiko	p	2.0	-68.7
+tko	Taiko	p	2.1	-69.4
+tko	Taiko	p	2.2	-69.7
+tko	Taiko	p	2.3	-120.0
+tko	Taiko	p	2.4	-120.0
+tko	Taiko	p	2.5	-120.0
+tko	Taiko	p	2.6	-120.0
+tko	Taiko	p	2.7	-120.0
+tko	Taiko	p	2.8	-120.0
+tko	Taiko	p	2.9	-120.0
+tko	Taiko	p	3.0	-120.0
+tko	Taiko	p	3.1	-120.0
+tko	Taiko	p	3.2	-120.0
+tko	Taiko	p	3.3	-120.0
+tko	Taiko	p	3.4	-120.0
+tko	Taiko	p	3.5	-120.0
+tko	Taiko	p	3.6	-120.0
+tko	Taiko	p	3.7	-120.0
+tko	Taiko	p	3.8	-120.0
+tko	Taiko	p	3.9	-35.7
+tko	Taiko	mp	0.0	-20.9
+tko	Taiko	mp	0.1	-25.2
+tko	Taiko	mp	0.2	-27.3
+tko	Taiko	mp	0.3	-31.9
+tko	Taiko	mp	0.4	-34.3
+tko	Taiko	mp	0.5	-35.7
+tko	Taiko	mp	0.6	-37.4
+tko	Taiko	mp	0.7	-40.3
+tko	Taiko	mp	0.8	-42.2
+tko	Taiko	mp	0.9	-44.3
+tko	Taiko	mp	1.0	-45.5
+tko	Taiko	mp	1.1	-48.3
+tko	Taiko	mp	1.2	-49.4
+tko	Taiko	mp	1.3	-49.4
+tko	Taiko	mp	1.4	-50.8
+tko	Taiko	mp	1.5	-52.3
+tko	Taiko	mp	1.6	-53.1
+tko	Taiko	mp	1.7	-54.0
+tko	Taiko	mp	1.8	-55.3
+tko	Taiko	mp	1.9	-56.5
+tko	Taiko	mp	2.0	-57.7
+tko	Taiko	mp	2.1	-58.9
+tko	Taiko	mp	2.2	-59.1
+tko	Taiko	mp	2.3	-59.8
+tko	Taiko	mp	2.4	-60.3
+tko	Taiko	mp	2.5	-61.3
+tko	Taiko	mp	2.6	-62.1
+tko	Taiko	mp	2.7	-62.9
+tko	Taiko	mp	2.8	-63.5
+tko	Taiko	mp	2.9	-64.5
+tko	Taiko	mp	3.0	-67.2
+tko	Taiko	mp	3.1	-69.4
+tko	Taiko	mp	3.2	-120.0
+tko	Taiko	mp	3.3	-120.0
+tko	Taiko	mp	3.4	-120.0
+tko	Taiko	mp	3.5	-120.0
+tko	Taiko	mp	3.6	-120.0
+tko	Taiko	mp	3.7	-120.0
+tko	Taiko	mp	3.8	-120.0
+tko	Taiko	mp	3.9	-44.2
+tko	Taiko	mf	0.0	-14.1
+tko	Taiko	mf	0.1	-16.9
+tko	Taiko	mf	0.2	-18.9
+tko	Taiko	mf	0.3	-21.9
+tko	Taiko	mf	0.4	-25.9
+tko	Taiko	mf	0.5	-26.9
+tko	Taiko	mf	0.6	-28.0
+tko	Taiko	mf	0.7	-30.4
+tko	Taiko	mf	0.8	-32.4
+tko	Taiko	mf	0.9	-33.5
+tko	Taiko	mf	1.0	-36.4
+tko	Taiko	mf	1.1	-38.6
+tko	Taiko	mf	1.2	-39.8
+tko	Taiko	mf	1.3	-40.8
+tko	Taiko	mf	1.4	-41.1
+tko	Taiko	mf	1.5	-41.7
+tko	Taiko	mf	1.6	-42.9
+tko	Taiko	mf	1.7	-43.4
+tko	Taiko	mf	1.8	-44.5
+tko	Taiko	mf	1.9	-46.1
+tko	Taiko	mf	2.0	-47.8
+tko	Taiko	mf	2.1	-49.5
+tko	Taiko	mf	2.2	-50.8
+tko	Taiko	mf	2.3	-51.7
+tko	Taiko	mf	2.4	-51.8
+tko	Taiko	mf	2.5	-52.2
+tko	Taiko	mf	2.6	-52.9
+tko	Taiko	mf	2.7	-53.5
+tko	Taiko	mf	2.8	-54.3
+tko	Taiko	mf	2.9	-55.6
+tko	Taiko	mf	3.0	-58.0
+tko	Taiko	mf	3.1	-61.5
+tko	Taiko	mf	3.2	-64.2
+tko	Taiko	mf	3.3	-66.2
+tko	Taiko	mf	3.4	-68.0
+tko	Taiko	mf	3.5	-69.3
+tko	Taiko	mf	3.6	-120.0
+tko	Taiko	mf	3.7	-120.0
+tko	Taiko	mf	3.8	-120.0
+tko	Taiko	mf	3.9	-33.1
+tko	Taiko	f	0.0	-8.5
+tko	Taiko	f	0.1	-11.1
+tko	Taiko	f	0.2	-14.0
+tko	Taiko	f	0.3	-15.8
+tko	Taiko	f	0.4	-17.4
+tko	Taiko	f	0.5	-19.2
+tko	Taiko	f	0.6	-21.3
+tko	Taiko	f	0.7	-22.9
+tko	Taiko	f	0.8	-24.5
+tko	Taiko	f	0.9	-26.3
+tko	Taiko	f	1.0	-28.8
+tko	Taiko	f	1.1	-31.3
+tko	Taiko	f	1.2	-33.4
+tko	Taiko	f	1.3	-35.1
+tko	Taiko	f	1.4	-35.9
+tko	Taiko	f	1.5	-36.1
+tko	Taiko	f	1.6	-36.4
+tko	Taiko	f	1.7	-36.7
+tko	Taiko	f	1.8	-37.6
+tko	Taiko	f	1.9	-38.6
+tko	Taiko	f	2.0	-40.0
+tko	Taiko	f	2.1	-41.9
+tko	Taiko	f	2.2	-43.5
+tko	Taiko	f	2.3	-44.8
+tko	Taiko	f	2.4	-45.4
+tko	Taiko	f	2.5	-45.6
+tko	Taiko	f	2.6	-45.8
+tko	Taiko	f	2.7	-46.3
+tko	Taiko	f	2.8	-46.9
+tko	Taiko	f	2.9	-47.5
+tko	Taiko	f	3.0	-49.8
+tko	Taiko	f	3.1	-52.9
+tko	Taiko	f	3.2	-57.3
+tko	Taiko	f	3.3	-61.3
+tko	Taiko	f	3.4	-64.3
+tko	Taiko	f	3.5	-65.5
+tko	Taiko	f	3.6	-66.3
+tko	Taiko	f	3.7	-67.6
+tko	Taiko	f	3.8	-68.9
+tko	Taiko	f	3.9	-23.7
+tko	Taiko	ff	0.0	-6.8
+tko	Taiko	ff	0.1	-8.4
+tko	Taiko	ff	0.2	-12.3
+tko	Taiko	ff	0.3	-15.9
+tko	Taiko	ff	0.4	-17.1
+tko	Taiko	ff	0.5	-19.3
+tko	Taiko	ff	0.6	-22.3
+tko	Taiko	ff	0.7	-22.6
+tko	Taiko	ff	0.8	-24.4
+tko	Taiko	ff	0.9	-27.0
+tko	Taiko	ff	1.0	-28.2
+tko	Taiko	ff	1.1	-30.3
+tko	Taiko	ff	1.2	-32.6
+tko	Taiko	ff	1.3	-34.3
+tko	Taiko	ff	1.4	-36.0
+tko	Taiko	ff	1.5	-36.9
+tko	Taiko	ff	1.6	-37.5
+tko	Taiko	ff	1.7	-37.3
+tko	Taiko	ff	1.8	-37.9
+tko	Taiko	ff	1.9	-38.7
+tko	Taiko	ff	2.0	-39.6
+tko	Taiko	ff	2.1	-40.7
+tko	Taiko	ff	2.2	-41.7
+tko	Taiko	ff	2.3	-43.1
+tko	Taiko	ff	2.4	-44.3
+tko	Taiko	ff	2.5	-45.1
+tko	Taiko	ff	2.6	-45.6
+tko	Taiko	ff	2.7	-45.9
+tko	Taiko	ff	2.8	-46.4
+tko	Taiko	ff	2.9	-46.7
+tko	Taiko	ff	3.0	-48.6
+tko	Taiko	ff	3.1	-51.0
+tko	Taiko	ff	3.2	-54.5
+tko	Taiko	ff	3.3	-58.8
+tko	Taiko	ff	3.4	-62.6
+tko	Taiko	ff	3.5	-65.6
+tko	Taiko	ff	3.6	-67.3
+tko	Taiko	ff	3.7	-67.9
+tko	Taiko	ff	3.8	-69.4
+tko	Taiko	ff	3.9	-18.8
+tko	Taiko	fff	0.0	-6.4
+tko	Taiko	fff	0.1	-8.1
+tko	Taiko	fff	0.2	-11.8
+tko	Taiko	fff	0.3	-15.3
+tko	Taiko	fff	0.4	-16.7
+tko	Taiko	fff	0.5	-18.9
+tko	Taiko	fff	0.6	-21.4
+tko	Taiko	fff	0.7	-22.8
+tko	Taiko	fff	0.8	-25.1
+tko	Taiko	fff	0.9	-26.5
+tko	Taiko	fff	1.0	-27.9
+tko	Taiko	fff	1.1	-30.1
+tko	Taiko	fff	1.2	-31.5
+tko	Taiko	fff	1.3	-33.6
+tko	Taiko	fff	1.4	-35.6
+tko	Taiko	fff	1.5	-37.4
+tko	Taiko	fff	1.6	-38.0
+tko	Taiko	fff	1.7	-37.9
+tko	Taiko	fff	1.8	-38.2
+tko	Taiko	fff	1.9	-38.7
+tko	Taiko	fff	2.0	-39.5
+tko	Taiko	fff	2.1	-39.9
+tko	Taiko	fff	2.2	-40.6
+tko	Taiko	fff	2.3	-41.7
+tko	Taiko	fff	2.4	-43.1
+tko	Taiko	fff	2.5	-44.4
+tko	Taiko	fff	2.6	-45.2
+tko	Taiko	fff	2.7	-45.5
+tko	Taiko	fff	2.8	-45.9
+tko	Taiko	fff	2.9	-46.3
+tko	Taiko	fff	3.0	-48.2
+tko	Taiko	fff	3.1	-50.2
+tko	Taiko	fff	3.2	-52.8
+tko	Taiko	fff	3.3	-56.0
+tko	Taiko	fff	3.4	-59.9
+tko	Taiko	fff	3.5	-64.0
+tko	Taiko	fff	3.6	-66.9
+tko	Taiko	fff	3.7	-67.9
+tko	Taiko	fff	3.8	-69.0
+tko	Taiko	fff	3.9	-120.0
+timp	Timpani	ppp	0.0	-64.0
+timp	Timpani	ppp	0.1	-64.2
+timp	Timpani	ppp	0.2	-66.5
+timp	Timpani	ppp	0.3	-120.0
+timp	Timpani	ppp	0.4	-120.0
+timp	Timpani	ppp	0.5	-120.0
+timp	Timpani	ppp	0.6	-120.0
+timp	Timpani	ppp	0.7	-120.0
+timp	Timpani	ppp	0.8	-120.0
+timp	Timpani	ppp	0.9	-120.0
+timp	Timpani	ppp	1.0	-120.0
+timp	Timpani	ppp	1.1	-120.0
+timp	Timpani	ppp	1.2	-120.0
+timp	Timpani	ppp	1.3	-120.0
+timp	Timpani	ppp	1.4	-120.0
+timp	Timpani	ppp	1.5	-120.0
+timp	Timpani	ppp	1.6	-120.0
+timp	Timpani	ppp	1.7	-120.0
+timp	Timpani	ppp	1.8	-120.0
+timp	Timpani	ppp	1.9	-120.0
+timp	Timpani	ppp	2.0	-120.0
+timp	Timpani	ppp	2.1	-120.0
+timp	Timpani	ppp	2.2	-120.0
+timp	Timpani	ppp	2.3	-120.0
+timp	Timpani	ppp	2.4	-120.0
+timp	Timpani	ppp	2.5	-120.0
+timp	Timpani	ppp	2.6	-120.0
+timp	Timpani	ppp	2.7	-120.0
+timp	Timpani	ppp	2.8	-120.0
+timp	Timpani	ppp	2.9	-120.0
+timp	Timpani	ppp	3.0	-120.0
+timp	Timpani	ppp	3.1	-120.0
+timp	Timpani	ppp	3.2	-120.0
+timp	Timpani	ppp	3.3	-120.0
+timp	Timpani	ppp	3.4	-120.0
+timp	Timpani	ppp	3.5	-120.0
+timp	Timpani	ppp	3.6	-120.0
+timp	Timpani	ppp	3.7	-120.0
+timp	Timpani	ppp	3.8	-120.0
+timp	Timpani	ppp	3.9	-120.0
+timp	Timpani	pp	0.0	-59.2
+timp	Timpani	pp	0.1	-59.8
+timp	Timpani	pp	0.2	-62.1
+timp	Timpani	pp	0.3	-67.8
+timp	Timpani	pp	0.4	-69.0
+timp	Timpani	pp	0.5	-68.5
+timp	Timpani	pp	0.6	-120.0
+timp	Timpani	pp	0.7	-120.0
+timp	Timpani	pp	0.8	-120.0
+timp	Timpani	pp	0.9	-120.0
+timp	Timpani	pp	1.0	-120.0
+timp	Timpani	pp	1.1	-120.0
+timp	Timpani	pp	1.2	-120.0
+timp	Timpani	pp	1.3	-120.0
+timp	Timpani	pp	1.4	-120.0
+timp	Timpani	pp	1.5	-120.0
+timp	Timpani	pp	1.6	-120.0
+timp	Timpani	pp	1.7	-120.0
+timp	Timpani	pp	1.8	-120.0
+timp	Timpani	pp	1.9	-120.0
+timp	Timpani	pp	2.0	-120.0
+timp	Timpani	pp	2.1	-120.0
+timp	Timpani	pp	2.2	-120.0
+timp	Timpani	pp	2.3	-120.0
+timp	Timpani	pp	2.4	-120.0
+timp	Timpani	pp	2.5	-120.0
+timp	Timpani	pp	2.6	-120.0
+timp	Timpani	pp	2.7	-120.0
+timp	Timpani	pp	2.8	-120.0
+timp	Timpani	pp	2.9	-120.0
+timp	Timpani	pp	3.0	-120.0
+timp	Timpani	pp	3.1	-120.0
+timp	Timpani	pp	3.2	-120.0
+timp	Timpani	pp	3.3	-120.0
+timp	Timpani	pp	3.4	-120.0
+timp	Timpani	pp	3.5	-120.0
+timp	Timpani	pp	3.6	-120.0
+timp	Timpani	pp	3.7	-120.0
+timp	Timpani	pp	3.8	-120.0
+timp	Timpani	pp	3.9	-120.0
+timp	Timpani	p	0.0	-54.7
+timp	Timpani	p	0.1	-55.3
+timp	Timpani	p	0.2	-57.7
+timp	Timpani	p	0.3	-62.8
+timp	Timpani	p	0.4	-64.5
+timp	Timpani	p	0.5	-63.5
+timp	Timpani	p	0.6	-67.1
+timp	Timpani	p	0.7	-67.4
+timp	Timpani	p	0.8	-69.1
+timp	Timpani	p	0.9	-120.0
+timp	Timpani	p	1.0	-120.0
+timp	Timpani	p	1.1	-120.0
+timp	Timpani	p	1.2	-120.0
+timp	Timpani	p	1.3	-120.0
+timp	Timpani	p	1.4	-120.0
+timp	Timpani	p	1.5	-120.0
+timp	Timpani	p	1.6	-120.0
+timp	Timpani	p	1.7	-120.0
+timp	Timpani	p	1.8	-120.0
+timp	Timpani	p	1.9	-120.0
+timp	Timpani	p	2.0	-120.0
+timp	Timpani	p	2.1	-120.0
+timp	Timpani	p	2.2	-120.0
+timp	Timpani	p	2.3	-120.0
+timp	Timpani	p	2.4	-120.0
+timp	Timpani	p	2.5	-120.0
+timp	Timpani	p	2.6	-120.0
+timp	Timpani	p	2.7	-120.0
+timp	Timpani	p	2.8	-120.0
+timp	Timpani	p	2.9	-120.0
+timp	Timpani	p	3.0	-120.0
+timp	Timpani	p	3.1	-120.0
+timp	Timpani	p	3.2	-120.0
+timp	Timpani	p	3.3	-120.0
+timp	Timpani	p	3.4	-120.0
+timp	Timpani	p	3.5	-120.0
+timp	Timpani	p	3.6	-120.0
+timp	Timpani	p	3.7	-120.0
+timp	Timpani	p	3.8	-120.0
+timp	Timpani	p	3.9	-120.0
+timp	Timpani	mp	0.0	-43.0
+timp	Timpani	mp	0.1	-43.5
+timp	Timpani	mp	0.2	-45.7
+timp	Timpani	mp	0.3	-50.9
+timp	Timpani	mp	0.4	-52.3
+timp	Timpani	mp	0.5	-50.3
+timp	Timpani	mp	0.6	-53.4
+timp	Timpani	mp	0.7	-53.8
+timp	Timpani	mp	0.8	-55.6
+timp	Timpani	mp	0.9	-57.3
+timp	Timpani	mp	1.0	-58.7
+timp	Timpani	mp	1.1	-60.5
+timp	Timpani	mp	1.2	-61.8
+timp	Timpani	mp	1.3	-62.9
+timp	Timpani	mp	1.4	-63.7
+timp	Timpani	mp	1.5	-65.0
+timp	Timpani	mp	1.6	-66.1
+timp	Timpani	mp	1.7	-67.1
+timp	Timpani	mp	1.8	-68.2
+timp	Timpani	mp	1.9	-69.0
+timp	Timpani	mp	2.0	-69.6
+timp	Timpani	mp	2.1	-120.0
+timp	Timpani	mp	2.2	-120.0
+timp	Timpani	mp	2.3	-120.0
+timp	Timpani	mp	2.4	-120.0
+timp	Timpani	mp	2.5	-120.0
+timp	Timpani	mp	2.6	-120.0
+timp	Timpani	mp	2.7	-120.0
+timp	Timpani	mp	2.8	-120.0
+timp	Timpani	mp	2.9	-120.0
+timp	Timpani	mp	3.0	-120.0
+timp	Timpani	mp	3.1	-120.0
+timp	Timpani	mp	3.2	-120.0
+timp	Timpani	mp	3.3	-120.0
+timp	Timpani	mp	3.4	-120.0
+timp	Timpani	mp	3.5	-120.0
+timp	Timpani	mp	3.6	-120.0
+timp	Timpani	mp	3.7	-120.0
+timp	Timpani	mp	3.8	-120.0
+timp	Timpani	mp	3.9	-120.0
+timp	Timpani	mf	0.0	-33.6
+timp	Timpani	mf	0.1	-35.1
+timp	Timpani	mf	0.2	-36.2
+timp	Timpani	mf	0.3	-41.2
+timp	Timpani	mf	0.4	-42.5
+timp	Timpani	mf	0.5	-40.6
+timp	Timpani	mf	0.6	-43.2
+timp	Timpani	mf	0.7	-44.0
+timp	Timpani	mf	0.8	-45.2
+timp	Timpani	mf	0.9	-46.8
+timp	Timpani	mf	1.0	-48.1
+timp	Timpani	mf	1.1	-49.2
+timp	Timpani	mf	1.2	-50.4
+timp	Timpani	mf	1.3	-51.9
+timp	Timpani	mf	1.4	-52.7
+timp	Timpani	mf	1.5	-53.4
+timp	Timpani	mf	1.6	-54.5
+timp	Timpani	mf	1.7	-55.7
+timp	Timpani	mf	1.8	-56.6
+timp	Timpani	mf	1.9	-57.7
+timp	Timpani	mf	2.0	-58.5
+timp	Timpani	mf	2.1	-59.1
+timp	Timpani	mf	2.2	-59.9
+timp	Timpani	mf	2.3	-60.8
+timp	Timpani	mf	2.4	-61.4
+timp	Timpani	mf	2.5	-62.1
+timp	Timpani	mf	2.6	-62.9
+timp	Timpani	mf	2.7	-63.9
+timp	Timpani	mf	2.8	-64.9
+timp	Timpani	mf	2.9	-65.9
+timp	Timpani	mf	3.0	-67.1
+timp	Timpani	mf	3.1	-68.8
+timp	Timpani	mf	3.2	-120.0
+timp	Timpani	mf	3.3	-120.0
+timp	Timpani	mf	3.4	-120.0
+timp	Timpani	mf	3.5	-120.0
+timp	Timpani	mf	3.6	-120.0
+timp	Timpani	mf	3.7	-120.0
+timp	Timpani	mf	3.8	-120.0
+timp	Timpani	mf	3.9	-120.0
+timp	Timpani	f	0.0	-19.8
+timp	Timpani	f	0.1	-22.1
+timp	Timpani	f	0.2	-21.9
+timp	Timpani	f	0.3	-27.9
+timp	Timpani	f	0.4	-27.9
+timp	Timpani	f	0.5	-27.0
+timp	Timpani	f	0.6	-28.5
+timp	Timpani	f	0.7	-29.3
+timp	Timpani	f	0.8	-30.4
+timp	Timpani	f	0.9	-31.6
+timp	Timpani	f	1.0	-33.0
+timp	Timpani	f	1.1	-33.9
+timp	Timpani	f	1.2	-35.0
+timp	Timpani	f	1.3	-36.4
+timp	Timpani	f	1.4	-38.0
+timp	Timpani	f	1.5	-39.5
+timp	Timpani	f	1.6	-40.7
+timp	Timpani	f	1.7	-42.2
+timp	Timpani	f	1.8	-43.4
+timp	Timpani	f	1.9	-44.7
+timp	Timpani	f	2.0	-45.7
+timp	Timpani	f	2.1	-46.0
+timp	Timpani	f	2.2	-46.1
+timp	Timpani	f	2.3	-46.6
+timp	Timpani	f	2.4	-47.2
+timp	Timpani	f	2.5	-47.9
+timp	Timpani	f	2.6	-48.5
+timp	Timpani	f	2.7	-49.3
+timp	Timpani	f	2.8	-50.3
+timp	Timpani	f	2.9	-51.3
+timp	Timpani	f	3.0	-52.5
+timp	Timpani	f	3.1	-54.0
+timp	Timpani	f	3.2	-55.2
+timp	Timpani	f	3.3	-56.8
+timp	Timpani	f	3.4	-58.8
+timp	Timpani	f	3.5	-61.2
+timp	Timpani	f	3.6	-63.3
+timp	Timpani	f	3.7	-65.2
+timp	Timpani	f	3.8	-67.7
+timp	Timpani	f	3.9	-69.9
+timp	Timpani	ff	0.0	-13.3
+timp	Timpani	ff	0.1	-15.9
+timp	Timpani	ff	0.2	-14.7
+timp	Timpani	ff	0.3	-19.7
+timp	Timpani	ff	0.4	-21.0
+timp	Timpani	ff	0.5	-21.9
+timp	Timpani	ff	0.6	-22.5
+timp	Timpani	ff	0.7	-23.5
+timp	Timpani	ff	0.8	-24.6
+timp	Timpani	ff	0.9	-25.2
+timp	Timpani	ff	1.0	-26.2
+timp	Timpani	ff	1.1	-27.3
+timp	Timpani	ff	1.2	-28.1
+timp	Timpani	ff	1.3	-29.1
+timp	Timpani	ff	1.4	-30.3
+timp	Timpani	ff	1.5	-32.1
+timp	Timpani	ff	1.6	-33.8
+timp	Timpani	ff	1.7	-35.2
+timp	Timpani	ff	1.8	-36.5
+timp	Timpani	ff	1.9	-38.0
+timp	Timpani	ff	2.0	-39.4
+timp	Timpani	ff	2.1	-40.5
+timp	Timpani	ff	2.2	-40.8
+timp	Timpani	ff	2.3	-40.8
+timp	Timpani	ff	2.4	-41.2
+timp	Timpani	ff	2.5	-42.0
+timp	Timpani	ff	2.6	-42.9
+timp	Timpani	ff	2.7	-43.7
+timp	Timpani	ff	2.8	-44.3
+timp	Timpani	ff	2.9	-45.4
+timp	Timpani	ff	3.0	-46.8
+timp	Timpani	ff	3.1	-48.3
+timp	Timpani	ff	3.2	-49.7
+timp	Timpani	ff	3.3	-50.9
+timp	Timpani	ff	3.4	-52.3
+timp	Timpani	ff	3.5	-54.3
+timp	Timpani	ff	3.6	-56.8
+timp	Timpani	ff	3.7	-59.1
+timp	Timpani	ff	3.8	-61.0
+timp	Timpani	ff	3.9	-63.3
+timp	Timpani	fff	0.0	-13.7
+timp	Timpani	fff	0.1	-16.1
+timp	Timpani	fff	0.2	-14.9
+timp	Timpani	fff	0.3	-20.7
+timp	Timpani	fff	0.4	-21.2
+timp	Timpani	fff	0.5	-21.8
+timp	Timpani	fff	0.6	-22.7
+timp	Timpani	fff	0.7	-23.6
+timp	Timpani	fff	0.8	-24.9
+timp	Timpani	fff	0.9	-25.7
+timp	Timpani	fff	1.0	-26.8
+timp	Timpani	fff	1.1	-28.0
+timp	Timpani	fff	1.2	-28.8
+timp	Timpani	fff	1.3	-29.8
+timp	Timpani	fff	1.4	-30.5
+timp	Timpani	fff	1.5	-31.9
+timp	Timpani	fff	1.6	-33.3
+timp	Timpani	fff	1.7	-35.0
+timp	Timpani	fff	1.8	-36.0
+timp	Timpani	fff	1.9	-37.0
+timp	Timpani	fff	2.0	-38.2
+timp	Timpani	fff	2.1	-39.4
+timp	Timpani	fff	2.2	-40.2
+timp	Timpani	fff	2.3	-40.8
+timp	Timpani	fff	2.4	-41.2
+timp	Timpani	fff	2.5	-41.7
+timp	Timpani	fff	2.6	-42.9
+timp	Timpani	fff	2.7	-44.1
+timp	Timpani	fff	2.8	-45.0
+timp	Timpani	fff	2.9	-45.8
+timp	Timpani	fff	3.0	-47.1
+timp	Timpani	fff	3.1	-48.9
+timp	Timpani	fff	3.2	-50.5
+timp	Timpani	fff	3.3	-51.9
+timp	Timpani	fff	3.4	-53.0
+timp	Timpani	fff	3.5	-54.3
+timp	Timpani	fff	3.6	-56.3
+timp	Timpani	fff	3.7	-58.7
+timp	Timpani	fff	3.8	-61.2
+timp	Timpani	fff	3.9	-62.8
+pno	Piano	ppp	-0.1	-120.0
+pno	Piano	ppp	0.0	-50.4
+pno	Piano	ppp	0.1	-52.4
+pno	Piano	ppp	0.2	-54.7
+pno	Piano	ppp	0.3	-57.4
+pno	Piano	ppp	0.4	-59.5
+pno	Piano	ppp	0.5	-61.3
+pno	Piano	ppp	0.6	-62.4
+pno	Piano	ppp	0.7	-64.9
+pno	Piano	ppp	0.8	-65.8
+pno	Piano	ppp	0.9	-65.9
+pno	Piano	ppp	1.0	-66.4
+pno	Piano	ppp	1.1	-67.7
+pno	Piano	ppp	1.2	-68.4
+pno	Piano	ppp	1.3	-69.4
+pno	Piano	ppp	1.4	-120.0
+pno	Piano	ppp	1.5	-120.0
+pno	Piano	ppp	1.6	-120.0
+pno	Piano	ppp	1.7	-120.0
+pno	Piano	ppp	1.8	-120.0
+pno	Piano	ppp	1.9	-120.0
+pno	Piano	ppp	2.0	-120.0
+pno	Piano	ppp	2.1	-120.0
+pno	Piano	ppp	2.2	-120.0
+pno	Piano	ppp	2.3	-120.0
+pno	Piano	ppp	2.4	-120.0
+pno	Piano	ppp	2.5	-120.0
+pno	Piano	ppp	2.6	-120.0
+pno	Piano	ppp	2.7	-120.0
+pno	Piano	ppp	2.8	-120.0
+pno	Piano	ppp	2.9	-120.0
+pno	Piano	ppp	3.0	-120.0
+pno	Piano	ppp	3.1	-120.0
+pno	Piano	ppp	3.2	-120.0
+pno	Piano	ppp	3.3	-120.0
+pno	Piano	ppp	3.4	-120.0
+pno	Piano	ppp	3.5	-120.0
+pno	Piano	ppp	3.6	-120.0
+pno	Piano	ppp	3.7	-120.0
+pno	Piano	ppp	3.8	-120.0
+pno	Piano	pp	-0.1	-59.9
+pno	Piano	pp	0.0	-43.3
+pno	Piano	pp	0.1	-46.6
+pno	Piano	pp	0.2	-48.5
+pno	Piano	pp	0.3	-50.8
+pno	Piano	pp	0.4	-52.5
+pno	Piano	pp	0.5	-54.4
+pno	Piano	pp	0.6	-55.3
+pno	Piano	pp	0.7	-57.5
+pno	Piano	pp	0.8	-59.3
+pno	Piano	pp	0.9	-60.3
+pno	Piano	pp	1.0	-60.3
+pno	Piano	pp	1.1	-61.0
+pno	Piano	pp	1.2	-62.2
+pno	Piano	pp	1.3	-62.9
+pno	Piano	pp	1.4	-64.0
+pno	Piano	pp	1.5	-65.5
+pno	Piano	pp	1.6	-67.0
+pno	Piano	pp	1.7	-68.3
+pno	Piano	pp	1.8	-69.8
+pno	Piano	pp	1.9	-120.0
+pno	Piano	pp	2.0	-120.0
+pno	Piano	pp	2.1	-120.0
+pno	Piano	pp	2.2	-120.0
+pno	Piano	pp	2.3	-120.0
+pno	Piano	pp	2.4	-120.0
+pno	Piano	pp	2.5	-120.0
+pno	Piano	pp	2.6	-120.0
+pno	Piano	pp	2.7	-120.0
+pno	Piano	pp	2.8	-120.0
+pno	Piano	pp	2.9	-120.0
+pno	Piano	pp	3.0	-120.0
+pno	Piano	pp	3.1	-120.0
+pno	Piano	pp	3.2	-120.0
+pno	Piano	pp	3.3	-120.0
+pno	Piano	pp	3.4	-120.0
+pno	Piano	pp	3.5	-120.0
+pno	Piano	pp	3.6	-120.0
+pno	Piano	pp	3.7	-120.0
+pno	Piano	pp	3.8	-120.0
+pno	Piano	p	-0.1	-59.0
+pno	Piano	p	0.0	-37.4
+pno	Piano	p	0.1	-40.8
+pno	Piano	p	0.2	-42.8
+pno	Piano	p	0.3	-45.0
+pno	Piano	p	0.4	-46.1
+pno	Piano	p	0.5	-47.9
+pno	Piano	p	0.6	-49.2
+pno	Piano	p	0.7	-50.9
+pno	Piano	p	0.8	-52.3
+pno	Piano	p	0.9	-54.1
+pno	Piano	p	1.0	-55.2
+pno	Piano	p	1.1	-55.6
+pno	Piano	p	1.2	-56.3
+pno	Piano	p	1.3	-57.3
+pno	Piano	p	1.4	-58.2
+pno	Piano	p	1.5	-59.1
+pno	Piano	p	1.6	-60.9
+pno	Piano	p	1.7	-62.4
+pno	Piano	p	1.8	-63.9
+pno	Piano	p	1.9	-65.4
+pno	Piano	p	2.0	-67.6
+pno	Piano	p	2.1	-120.0
+pno	Piano	p	2.2	-120.0
+pno	Piano	p	2.3	-120.0
+pno	Piano	p	2.4	-120.0
+pno	Piano	p	2.5	-120.0
+pno	Piano	p	2.6	-120.0
+pno	Piano	p	2.7	-120.0
+pno	Piano	p	2.8	-120.0
+pno	Piano	p	2.9	-120.0
+pno	Piano	p	3.0	-120.0
+pno	Piano	p	3.1	-120.0
+pno	Piano	p	3.2	-120.0
+pno	Piano	p	3.3	-120.0
+pno	Piano	p	3.4	-120.0
+pno	Piano	p	3.5	-120.0
+pno	Piano	p	3.6	-120.0
+pno	Piano	p	3.7	-120.0
+pno	Piano	p	3.8	-120.0
+pno	Piano	mp	-0.1	-53.1
+pno	Piano	mp	0.0	-31.5
+pno	Piano	mp	0.1	-35.0
+pno	Piano	mp	0.2	-37.4
+pno	Piano	mp	0.3	-39.1
+pno	Piano	mp	0.4	-40.4
+pno	Piano	mp	0.5	-41.9
+pno	Piano	mp	0.6	-42.9
+pno	Piano	mp	0.7	-44.7
+pno	Piano	mp	0.8	-46.1
+pno	Piano	mp	0.9	-47.2
+pno	Piano	mp	1.0	-48.7
+pno	Piano	mp	1.1	-50.0
+pno	Piano	mp	1.2	-50.8
+pno	Piano	mp	1.3	-51.5
+pno	Piano	mp	1.4	-52.6
+pno	Piano	mp	1.5	-53.7
+pno	Piano	mp	1.6	-54.7
+pno	Piano	mp	1.7	-56.4
+pno	Piano	mp	1.8	-58.2
+pno	Piano	mp	1.9	-59.8
+pno	Piano	mp	2.0	-61.4
+pno	Piano	mp	2.1	-63.7
+pno	Piano	mp	2.2	-66.9
+pno	Piano	mp	2.3	-67.1
+pno	Piano	mp	2.4	-67.6
+pno	Piano	mp	2.5	-67.4
+pno	Piano	mp	2.6	-67.4
+pno	Piano	mp	2.7	-67.8
+pno	Piano	mp	2.8	-68.7
+pno	Piano	mp	2.9	-120.0
+pno	Piano	mp	3.0	-120.0
+pno	Piano	mp	3.1	-120.0
+pno	Piano	mp	3.2	-120.0
+pno	Piano	mp	3.3	-120.0
+pno	Piano	mp	3.4	-120.0
+pno	Piano	mp	3.5	-120.0
+pno	Piano	mp	3.6	-120.0
+pno	Piano	mp	3.7	-120.0
+pno	Piano	mp	3.8	-120.0
+pno	Piano	mf	-0.1	-46.4
+pno	Piano	mf	0.0	-25.4
+pno	Piano	mf	0.1	-28.9
+pno	Piano	mf	0.2	-31.3
+pno	Piano	mf	0.3	-33.0
+pno	Piano	mf	0.4	-34.3
+pno	Piano	mf	0.5	-35.3
+pno	Piano	mf	0.6	-36.4
+pno	Piano	mf	0.7	-37.9
+pno	Piano	mf	0.8	-39.4
+pno	Piano	mf	0.9	-40.8
+pno	Piano	mf	1.0	-41.8
+pno	Piano	mf	1.1	-43.3
+pno	Piano	mf	1.2	-44.7
+pno	Piano	mf	1.3	-45.8
+pno	Piano	mf	1.4	-46.5
+pno	Piano	mf	1.5	-47.7
+pno	Piano	mf	1.6	-49.0
+pno	Piano	mf	1.7	-50.0
+pno	Piano	mf	1.8	-51.6
+pno	Piano	mf	1.9	-53.5
+pno	Piano	mf	2.0	-55.3
+pno	Piano	mf	2.1	-57.1
+pno	Piano	mf	2.2	-59.3
+pno	Piano	mf	2.3	-62.6
+pno	Piano	mf	2.4	-63.6
+pno	Piano	mf	2.5	-63.4
+pno	Piano	mf	2.6	-63.3
+pno	Piano	mf	2.7	-63.5
+pno	Piano	mf	2.8	-64.0
+pno	Piano	mf	2.9	-65.0
+pno	Piano	mf	3.0	-120.0
+pno	Piano	mf	3.1	-120.0
+pno	Piano	mf	3.2	-120.0
+pno	Piano	mf	3.3	-120.0
+pno	Piano	mf	3.4	-120.0
+pno	Piano	mf	3.5	-120.0
+pno	Piano	mf	3.6	-120.0
+pno	Piano	mf	3.7	-120.0
+pno	Piano	mf	3.8	-120.0
+pno	Piano	f	-0.1	-38.6
+pno	Piano	f	0.0	-22.1
+pno	Piano	f	0.1	-26.0
+pno	Piano	f	0.2	-28.5
+pno	Piano	f	0.3	-29.1
+pno	Piano	f	0.4	-31.3
+pno	Piano	f	0.5	-32.3
+pno	Piano	f	0.6	-33.4
+pno	Piano	f	0.7	-34.7
+pno	Piano	f	0.8	-35.8
+pno	Piano	f	0.9	-37.2
+pno	Piano	f	1.0	-38.4
+pno	Piano	f	1.1	-39.7
+pno	Piano	f	1.2	-41.0
+pno	Piano	f	1.3	-42.7
+pno	Piano	f	1.4	-43.9
+pno	Piano	f	1.5	-44.8
+pno	Piano	f	1.6	-45.9
+pno	Piano	f	1.7	-47.3
+pno	Piano	f	1.8	-48.5
+pno	Piano	f	1.9	-49.9
+pno	Piano	f	2.0	-52.0
+pno	Piano	f	2.1	-54.1
+pno	Piano	f	2.2	-56.0
+pno	Piano	f	2.3	-58.0
+pno	Piano	f	2.4	-61.0
+pno	Piano	f	2.5	-62.8
+pno	Piano	f	2.6	-62.3
+pno	Piano	f	2.7	-62.5
+pno	Piano	f	2.8	-62.9
+pno	Piano	f	2.9	-63.2
+pno	Piano	f	3.0	-68.7
+pno	Piano	f	3.1	-120.0
+pno	Piano	f	3.2	-120.0
+pno	Piano	f	3.3	-120.0
+pno	Piano	f	3.4	-120.0
+pno	Piano	f	3.5	-120.0
+pno	Piano	f	3.6	-120.0
+pno	Piano	f	3.7	-120.0
+pno	Piano	f	3.8	-120.0
+pno	Piano	ff	-0.1	-36.7
+pno	Piano	ff	0.0	-19.9
+pno	Piano	ff	0.1	-23.8
+pno	Piano	ff	0.2	-26.7
+pno	Piano	ff	0.3	-27.0
+pno	Piano	ff	0.4	-28.9
+pno	Piano	ff	0.5	-30.4
+pno	Piano	ff	0.6	-31.9
+pno	Piano	ff	0.7	-33.0
+pno	Piano	ff	0.8	-34.1
+pno	Piano	ff	0.9	-35.1
+pno	Piano	ff	1.0	-36.2
+pno	Piano	ff	1.1	-37.6
+pno	Piano	ff	1.2	-38.9
+pno	Piano	ff	1.3	-40.3
+pno	Piano	ff	1.4	-42.0
+pno	Piano	ff	1.5	-43.5
+pno	Piano	ff	1.6	-44.7
+pno	Piano	ff	1.7	-45.8
+pno	Piano	ff	1.8	-47.1
+pno	Piano	ff	1.9	-48.4
+pno	Piano	ff	2.0	-49.7
+pno	Piano	ff	2.1	-51.9
+pno	Piano	ff	2.2	-54.2
+pno	Piano	ff	2.3	-56.2
+pno	Piano	ff	2.4	-58.0
+pno	Piano	ff	2.5	-60.7
+pno	Piano	ff	2.6	-62.9
+pno	Piano	ff	2.7	-62.8
+pno	Piano	ff	2.8	-63.3
+pno	Piano	ff	2.9	-63.4
+pno	Piano	ff	3.0	-68.3
+pno	Piano	ff	3.1	-120.0
+pno	Piano	ff	3.2	-120.0
+pno	Piano	ff	3.3	-120.0
+pno	Piano	ff	3.4	-120.0
+pno	Piano	ff	3.5	-120.0
+pno	Piano	ff	3.6	-120.0
+pno	Piano	ff	3.7	-120.0
+pno	Piano	ff	3.8	-120.0
+pno	Piano	fff	-0.1	-36.2
+pno	Piano	fff	0.0	-19.5
+pno	Piano	fff	0.1	-23.5
+pno	Piano	fff	0.2	-25.9
+pno	Piano	fff	0.3	-26.2
+pno	Piano	fff	0.4	-28.6
+pno	Piano	fff	0.5	-29.6
+pno	Piano	fff	0.6	-31.8
+pno	Piano	fff	0.7	-32.7
+pno	Piano	fff	0.8	-33.8
+pno	Piano	fff	0.9	-34.6
+pno	Piano	fff	1.0	-35.9
+pno	Piano	fff	1.1	-36.9
+pno	Piano	fff	1.2	-38.3
+pno	Piano	fff	1.3	-39.6
+pno	Piano	fff	1.4	-41.0
+pno	Piano	fff	1.5	-42.8
+pno	Piano	fff	1.6	-44.5
+pno	Piano	fff	1.7	-46.0
+pno	Piano	fff	1.8	-46.9
+pno	Piano	fff	1.9	-48.3
+pno	Piano	fff	2.0	-49.5
+pno	Piano	fff	2.1	-50.9
+pno	Piano	fff	2.2	-53.1
+pno	Piano	fff	2.3	-55.5
+pno	Piano	fff	2.4	-57.5
+pno	Piano	fff	2.5	-59.0
+pno	Piano	fff	2.6	-60.9
+pno	Piano	fff	2.7	-62.8
+pno	Piano	fff	2.8	-63.2
+pno	Piano	fff	2.9	-63.5
+pno	Piano	fff	3.0	-68.4
+pno	Piano	fff	3.1	-120.0
+pno	Piano	fff	3.2	-120.0
+pno	Piano	fff	3.3	-120.0
+pno	Piano	fff	3.4	-120.0
+pno	Piano	fff	3.5	-120.0
+pno	Piano	fff	3.6	-120.0
+pno	Piano	fff	3.7	-120.0
+pno	Piano	fff	3.8	-120.0
+cel	Celesta	ppp	-0.1	-120.0
+cel	Celesta	ppp	0.0	-61.7
+cel	Celesta	ppp	0.1	-62.3
+cel	Celesta	ppp	0.2	-66.4
+cel	Celesta	ppp	0.3	-68.5
+cel	Celesta	ppp	0.4	-68.7
+cel	Celesta	ppp	0.5	-67.4
+cel	Celesta	ppp	0.6	-67.6
+cel	Celesta	ppp	0.7	-120.0
+cel	Celesta	ppp	0.8	-69.9
+cel	Celesta	ppp	0.9	-69.4
+cel	Celesta	ppp	1.0	-120.0
+cel	Celesta	ppp	1.1	-120.0
+cel	Celesta	ppp	1.2	-120.0
+cel	Celesta	ppp	1.3	-120.0
+cel	Celesta	ppp	1.4	-120.0
+cel	Celesta	ppp	1.5	-120.0
+cel	Celesta	ppp	1.6	-120.0
+cel	Celesta	ppp	1.7	-120.0
+cel	Celesta	ppp	1.8	-120.0
+cel	Celesta	ppp	1.9	-120.0
+cel	Celesta	ppp	2.0	-120.0
+cel	Celesta	ppp	2.1	-120.0
+cel	Celesta	ppp	2.2	-120.0
+cel	Celesta	ppp	2.3	-120.0
+cel	Celesta	ppp	2.4	-120.0
+cel	Celesta	ppp	2.5	-120.0
+cel	Celesta	ppp	2.6	-120.0
+cel	Celesta	ppp	2.7	-120.0
+cel	Celesta	ppp	2.8	-120.0
+cel	Celesta	ppp	2.9	-120.0
+cel	Celesta	ppp	3.0	-120.0
+cel	Celesta	ppp	3.1	-120.0
+cel	Celesta	ppp	3.2	-120.0
+cel	Celesta	ppp	3.3	-120.0
+cel	Celesta	ppp	3.4	-120.0
+cel	Celesta	ppp	3.5	-120.0
+cel	Celesta	ppp	3.6	-120.0
+cel	Celesta	ppp	3.7	-120.0
+cel	Celesta	ppp	3.8	-120.0
+cel	Celesta	pp	-0.1	-120.0
+cel	Celesta	pp	0.0	-61.6
+cel	Celesta	pp	0.1	-61.4
+cel	Celesta	pp	0.2	-64.7
+cel	Celesta	pp	0.3	-68.1
+cel	Celesta	pp	0.4	-68.5
+cel	Celesta	pp	0.5	-69.6
+cel	Celesta	pp	0.6	-69.1
+cel	Celesta	pp	0.7	-68.3
+cel	Celesta	pp	0.8	-120.0
+cel	Celesta	pp	0.9	-120.0
+cel	Celesta	pp	1.0	-120.0
+cel	Celesta	pp	1.1	-120.0
+cel	Celesta	pp	1.2	-120.0
+cel	Celesta	pp	1.3	-120.0
+cel	Celesta	pp	1.4	-120.0
+cel	Celesta	pp	1.5	-120.0
+cel	Celesta	pp	1.6	-120.0
+cel	Celesta	pp	1.7	-120.0
+cel	Celesta	pp	1.8	-120.0
+cel	Celesta	pp	1.9	-120.0
+cel	Celesta	pp	2.0	-120.0
+cel	Celesta	pp	2.1	-120.0
+cel	Celesta	pp	2.2	-120.0
+cel	Celesta	pp	2.3	-120.0
+cel	Celesta	pp	2.4	-120.0
+cel	Celesta	pp	2.5	-120.0
+cel	Celesta	pp	2.6	-120.0
+cel	Celesta	pp	2.7	-120.0
+cel	Celesta	pp	2.8	-120.0
+cel	Celesta	pp	2.9	-120.0
+cel	Celesta	pp	3.0	-120.0
+cel	Celesta	pp	3.1	-120.0
+cel	Celesta	pp	3.2	-120.0
+cel	Celesta	pp	3.3	-120.0
+cel	Celesta	pp	3.4	-120.0
+cel	Celesta	pp	3.5	-120.0
+cel	Celesta	pp	3.6	-120.0
+cel	Celesta	pp	3.7	-120.0
+cel	Celesta	pp	3.8	-120.0
+cel	Celesta	p	-0.1	-120.0
+cel	Celesta	p	0.0	-61.9
+cel	Celesta	p	0.1	-61.8
+cel	Celesta	p	0.2	-63.4
+cel	Celesta	p	0.3	-66.8
+cel	Celesta	p	0.4	-68.4
+cel	Celesta	p	0.5	-68.7
+cel	Celesta	p	0.6	-120.0
+cel	Celesta	p	0.7	-120.0
+cel	Celesta	p	0.8	-68.8
+cel	Celesta	p	0.9	-120.0
+cel	Celesta	p	1.0	-120.0
+cel	Celesta	p	1.1	-120.0
+cel	Celesta	p	1.2	-120.0
+cel	Celesta	p	1.3	-120.0
+cel	Celesta	p	1.4	-120.0
+cel	Celesta	p	1.5	-120.0
+cel	Celesta	p	1.6	-120.0
+cel	Celesta	p	1.7	-120.0
+cel	Celesta	p	1.8	-120.0
+cel	Celesta	p	1.9	-120.0
+cel	Celesta	p	2.0	-120.0
+cel	Celesta	p	2.1	-120.0
+cel	Celesta	p	2.2	-120.0
+cel	Celesta	p	2.3	-120.0
+cel	Celesta	p	2.4	-120.0
+cel	Celesta	p	2.5	-120.0
+cel	Celesta	p	2.6	-120.0
+cel	Celesta	p	2.7	-120.0
+cel	Celesta	p	2.8	-120.0
+cel	Celesta	p	2.9	-120.0
+cel	Celesta	p	3.0	-120.0
+cel	Celesta	p	3.1	-120.0
+cel	Celesta	p	3.2	-120.0
+cel	Celesta	p	3.3	-120.0
+cel	Celesta	p	3.4	-120.0
+cel	Celesta	p	3.5	-120.0
+cel	Celesta	p	3.6	-120.0
+cel	Celesta	p	3.7	-120.0
+cel	Celesta	p	3.8	-120.0
+cel	Celesta	mp	-0.1	-120.0
+cel	Celesta	mp	0.0	-39.2
+cel	Celesta	mp	0.1	-38.9
+cel	Celesta	mp	0.2	-39.7
+cel	Celesta	mp	0.3	-41.0
+cel	Celesta	mp	0.4	-43.5
+cel	Celesta	mp	0.5	-49.4
+cel	Celesta	mp	0.6	-47.9
+cel	Celesta	mp	0.7	-47.1
+cel	Celesta	mp	0.8	-48.8
+cel	Celesta	mp	0.9	-46.1
+cel	Celesta	mp	1.0	-48.1
+cel	Celesta	mp	1.1	-51.2
+cel	Celesta	mp	1.2	-50.6
+cel	Celesta	mp	1.3	-51.4
+cel	Celesta	mp	1.4	-52.6
+cel	Celesta	mp	1.5	-57.8
+cel	Celesta	mp	1.6	-55.7
+cel	Celesta	mp	1.7	-56.7
+cel	Celesta	mp	1.8	-60.4
+cel	Celesta	mp	1.9	-56.7
+cel	Celesta	mp	2.0	-57.0
+cel	Celesta	mp	2.1	-62.1
+cel	Celesta	mp	2.2	-60.5
+cel	Celesta	mp	2.3	-60.4
+cel	Celesta	mp	2.4	-61.3
+cel	Celesta	mp	2.5	-65.8
+cel	Celesta	mp	2.6	-64.2
+cel	Celesta	mp	2.7	-65.4
+cel	Celesta	mp	2.8	-68.6
+cel	Celesta	mp	2.9	-66.7
+cel	Celesta	mp	3.0	-67.1
+cel	Celesta	mp	3.1	-120.0
+cel	Celesta	mp	3.2	-120.0
+cel	Celesta	mp	3.3	-120.0
+cel	Celesta	mp	3.4	-120.0
+cel	Celesta	mp	3.5	-120.0
+cel	Celesta	mp	3.6	-120.0
+cel	Celesta	mp	3.7	-120.0
+cel	Celesta	mp	3.8	-120.0
+cel	Celesta	mf	-0.1	-120.0
+cel	Celesta	mf	0.0	-32.3
+cel	Celesta	mf	0.1	-32.5
+cel	Celesta	mf	0.2	-33.7
+cel	Celesta	mf	0.3	-34.7
+cel	Celesta	mf	0.4	-34.6
+cel	Celesta	mf	0.5	-35.4
+cel	Celesta	mf	0.6	-41.3
+cel	Celesta	mf	0.7	-41.6
+cel	Celesta	mf	0.8	-40.1
+cel	Celesta	mf	0.9	-41.7
+cel	Celesta	mf	1.0	-40.0
+cel	Celesta	mf	1.1	-40.9
+cel	Celesta	mf	1.2	-43.6
+cel	Celesta	mf	1.3	-44.0
+cel	Celesta	mf	1.4	-45.1
+cel	Celesta	mf	1.5	-45.4
+cel	Celesta	mf	1.6	-50.1
+cel	Celesta	mf	1.7	-50.8
+cel	Celesta	mf	1.8	-49.8
+cel	Celesta	mf	1.9	-53.1
+cel	Celesta	mf	2.0	-51.2
+cel	Celesta	mf	2.1	-50.1
+cel	Celesta	mf	2.2	-54.3
+cel	Celesta	mf	2.3	-54.9
+cel	Celesta	mf	2.4	-54.6
+cel	Celesta	mf	2.5	-55.0
+cel	Celesta	mf	2.6	-58.9
+cel	Celesta	mf	2.7	-59.4
+cel	Celesta	mf	2.8	-59.2
+cel	Celesta	mf	2.9	-62.6
+cel	Celesta	mf	3.0	-64.2
+cel	Celesta	mf	3.1	-63.2
+cel	Celesta	mf	3.2	-69.0
+cel	Celesta	mf	3.3	-120.0
+cel	Celesta	mf	3.4	-120.0
+cel	Celesta	mf	3.5	-120.0
+cel	Celesta	mf	3.6	-120.0
+cel	Celesta	mf	3.7	-120.0
+cel	Celesta	mf	3.8	-120.0
+cel	Celesta	f	-0.1	-120.0
+cel	Celesta	f	0.0	-25.7
+cel	Celesta	f	0.1	-27.7
+cel	Celesta	f	0.2	-27.8
+cel	Celesta	f	0.3	-27.1
+cel	Celesta	f	0.4	-29.6
+cel	Celesta	f	0.5	-29.3
+cel	Celesta	f	0.6	-28.9
+cel	Celesta	f	0.7	-32.3
+cel	Celesta	f	0.8	-38.4
+cel	Celesta	f	0.9	-35.0
+cel	Celesta	f	1.0	-34.7
+cel	Celesta	f	1.1	-34.9
+cel	Celesta	f	1.2	-34.6
+cel	Celesta	f	1.3	-36.5
+cel	Celesta	f	1.4	-37.5
+cel	Celesta	f	1.5	-38.9
+cel	Celesta	f	1.6	-39.0
+cel	Celesta	f	1.7	-41.0
+cel	Celesta	f	1.8	-47.0
+cel	Celesta	f	1.9	-44.3
+cel	Celesta	f	2.0	-44.7
+cel	Celesta	f	2.1	-46.1
+cel	Celesta	f	2.2	-43.6
+cel	Celesta	f	2.3	-46.2
+cel	Celesta	f	2.4	-48.5
+cel	Celesta	f	2.5	-48.3
+cel	Celesta	f	2.6	-49.1
+cel	Celesta	f	2.7	-50.8
+cel	Celesta	f	2.8	-55.5
+cel	Celesta	f	2.9	-53.5
+cel	Celesta	f	3.0	-56.7
+cel	Celesta	f	3.1	-64.5
+cel	Celesta	f	3.2	-58.8
+cel	Celesta	f	3.3	-62.1
+cel	Celesta	f	3.4	-67.7
+cel	Celesta	f	3.5	-120.0
+cel	Celesta	f	3.6	-120.0
+cel	Celesta	f	3.7	-120.0
+cel	Celesta	f	3.8	-120.0
+cel	Celesta	ff	-0.1	-120.0
+cel	Celesta	ff	0.0	-25.3
+cel	Celesta	ff	0.1	-27.2
+cel	Celesta	ff	0.2	-28.6
+cel	Celesta	ff	0.3	-27.3
+cel	Celesta	ff	0.4	-28.5
+cel	Celesta	ff	0.5	-30.6
+cel	Celesta	ff	0.6	-30.5
+cel	Celesta	ff	0.7	-30.1
+cel	Celesta	ff	0.8	-31.8
+cel	Celesta	ff	0.9	-38.7
+cel	Celesta	ff	1.0	-36.8
+cel	Celesta	ff	1.1	-35.7
+cel	Celesta	ff	1.2	-36.6
+cel	Celesta	ff	1.3	-35.3
+cel	Celesta	ff	1.4	-37.5
+cel	Celesta	ff	1.5	-38.4
+cel	Celesta	ff	1.6	-39.8
+cel	Celesta	ff	1.7	-40.2
+cel	Celesta	ff	1.8	-41.2
+cel	Celesta	ff	1.9	-47.9
+cel	Celesta	ff	2.0	-46.0
+cel	Celesta	ff	2.1	-45.4
+cel	Celesta	ff	2.2	-48.1
+cel	Celesta	ff	2.3	-44.9
+cel	Celesta	ff	2.4	-46.5
+cel	Celesta	ff	2.5	-50.0
+cel	Celesta	ff	2.6	-49.2
+cel	Celesta	ff	2.7	-50.3
+cel	Celesta	ff	2.8	-51.2
+cel	Celesta	ff	2.9	-56.7
+cel	Celesta	ff	3.0	-56.3
+cel	Celesta	ff	3.1	-60.5
+cel	Celesta	ff	3.2	-68.4
+cel	Celesta	ff	3.3	-62.7
+cel	Celesta	ff	3.4	-63.8
+cel	Celesta	ff	3.5	-69.8
+cel	Celesta	ff	3.6	-120.0
+cel	Celesta	ff	3.7	-120.0
+cel	Celesta	ff	3.8	-120.0
+cel	Celesta	fff	-0.1	-120.0
+cel	Celesta	fff	0.0	-24.9
+cel	Celesta	fff	0.1	-26.3
+cel	Celesta	fff	0.2	-29.0
+cel	Celesta	fff	0.3	-28.1
+cel	Celesta	fff	0.4	-27.6
+cel	Celesta	fff	0.5	-30.1
+cel	Celesta	fff	0.6	-31.0
+cel	Celesta	fff	0.7	-31.6
+cel	Celesta	fff	0.8	-31.1
+cel	Celesta	fff	0.9	-31.9
+cel	Celesta	fff	1.0	-38.6
+cel	Celesta	fff	1.1	-38.5
+cel	Celesta	fff	1.2	-36.7
+cel	Celesta	fff	1.3	-38.1
+cel	Celesta	fff	1.4	-36.3
+cel	Celesta	fff	1.5	-38.1
+cel	Celesta	fff	1.6	-39.5
+cel	Celesta	fff	1.7	-40.6
+cel	Celesta	fff	1.8	-41.4
+cel	Celesta	fff	1.9	-41.8
+cel	Celesta	fff	2.0	-47.8
+cel	Celesta	fff	2.1	-47.5
+cel	Celesta	fff	2.2	-46.3
+cel	Celesta	fff	2.3	-49.4
+cel	Celesta	fff	2.4	-46.6
+cel	Celesta	fff	2.5	-46.9
+cel	Celesta	fff	2.6	-51.0
+cel	Celesta	fff	2.7	-50.5
+cel	Celesta	fff	2.8	-51.4
+cel	Celesta	fff	2.9	-51.9
+cel	Celesta	fff	3.0	-58.2
+cel	Celesta	fff	3.1	-59.6
+cel	Celesta	fff	3.2	-62.9
+cel	Celesta	fff	3.3	-69.8
+cel	Celesta	fff	3.4	-67.4
+cel	Celesta	fff	3.5	-66.5
+cel	Celesta	fff	3.6	-120.0
+cel	Celesta	fff	3.7	-120.0
+cel	Celesta	fff	3.8	-120.0
+hp	Harp	ppp	-0.1	-120.0
+hp	Harp	ppp	0.0	-58.6
+hp	Harp	ppp	0.1	-61.5
+hp	Harp	ppp	0.2	-62.8
+hp	Harp	ppp	0.3	-62.9
+hp	Harp	ppp	0.4	-65.5
+hp	Harp	ppp	0.5	-67.5
+hp	Harp	ppp	0.6	-68.5
+hp	Harp	ppp	0.7	-69.9
+hp	Harp	ppp	0.8	-120.0
+hp	Harp	ppp	0.9	-120.0
+hp	Harp	ppp	1.0	-120.0
+hp	Harp	ppp	1.1	-120.0
+hp	Harp	ppp	1.2	-120.0
+hp	Harp	ppp	1.3	-120.0
+hp	Harp	ppp	1.4	-120.0
+hp	Harp	ppp	1.5	-120.0
+hp	Harp	ppp	1.6	-120.0
+hp	Harp	ppp	1.7	-120.0
+hp	Harp	ppp	1.8	-120.0
+hp	Harp	ppp	1.9	-120.0
+hp	Harp	ppp	2.0	-120.0
+hp	Harp	ppp	2.1	-120.0
+hp	Harp	ppp	2.2	-120.0
+hp	Harp	ppp	2.3	-120.0
+hp	Harp	ppp	2.4	-120.0
+hp	Harp	ppp	2.5	-120.0
+hp	Harp	ppp	2.6	-120.0
+hp	Harp	ppp	2.7	-120.0
+hp	Harp	ppp	2.8	-120.0
+hp	Harp	ppp	2.9	-120.0
+hp	Harp	ppp	3.0	-120.0
+hp	Harp	ppp	3.1	-120.0
+hp	Harp	ppp	3.2	-120.0
+hp	Harp	ppp	3.3	-120.0
+hp	Harp	ppp	3.4	-120.0
+hp	Harp	ppp	3.5	-120.0
+hp	Harp	ppp	3.6	-120.0
+hp	Harp	ppp	3.7	-120.0
+hp	Harp	ppp	3.8	-120.0
+hp	Harp	pp	-0.1	-120.0
+hp	Harp	pp	0.0	-51.3
+hp	Harp	pp	0.1	-55.0
+hp	Harp	pp	0.2	-55.5
+hp	Harp	pp	0.3	-56.0
+hp	Harp	pp	0.4	-56.0
+hp	Harp	pp	0.5	-57.1
+hp	Harp	pp	0.6	-58.2
+hp	Harp	pp	0.7	-58.7
+hp	Harp	pp	0.8	-60.3
+hp	Harp	pp	0.9	-61.7
+hp	Harp	pp	1.0	-62.7
+hp	Harp	pp	1.1	-64.4
+hp	Harp	pp	1.2	-66.8
+hp	Harp	pp	1.3	-68.4
+hp	Harp	pp	1.4	-69.0
+hp	Harp	pp	1.5	-120.0
+hp	Harp	pp	1.6	-120.0
+hp	Harp	pp	1.7	-120.0
+hp	Harp	pp	1.8	-120.0
+hp	Harp	pp	1.9	-120.0
+hp	Harp	pp	2.0	-120.0
+hp	Harp	pp	2.1	-120.0
+hp	Harp	pp	2.2	-120.0
+hp	Harp	pp	2.3	-120.0
+hp	Harp	pp	2.4	-120.0
+hp	Harp	pp	2.5	-120.0
+hp	Harp	pp	2.6	-120.0
+hp	Harp	pp	2.7	-120.0
+hp	Harp	pp	2.8	-120.0
+hp	Harp	pp	2.9	-120.0
+hp	Harp	pp	3.0	-120.0
+hp	Harp	pp	3.1	-120.0
+hp	Harp	pp	3.2	-120.0
+hp	Harp	pp	3.3	-120.0
+hp	Harp	pp	3.4	-120.0
+hp	Harp	pp	3.5	-120.0
+hp	Harp	pp	3.6	-120.0
+hp	Harp	pp	3.7	-120.0
+hp	Harp	pp	3.8	-120.0
+hp	Harp	p	-0.1	-120.0
+hp	Harp	p	0.0	-55.1
+hp	Harp	p	0.1	-59.6
+hp	Harp	p	0.2	-60.6
+hp	Harp	p	0.3	-62.5
+hp	Harp	p	0.4	-64.7
+hp	Harp	p	0.5	-65.9
+hp	Harp	p	0.6	-67.5
+hp	Harp	p	0.7	-68.9
+hp	Harp	p	0.8	-69.9
+hp	Harp	p	0.9	-120.0
+hp	Harp	p	1.0	-120.0
+hp	Harp	p	1.1	-120.0
+hp	Harp	p	1.2	-120.0
+hp	Harp	p	1.3	-120.0
+hp	Harp	p	1.4	-120.0
+hp	Harp	p	1.5	-120.0
+hp	Harp	p	1.6	-120.0
+hp	Harp	p	1.7	-120.0
+hp	Harp	p	1.8	-120.0
+hp	Harp	p	1.9	-120.0
+hp	Harp	p	2.0	-120.0
+hp	Harp	p	2.1	-120.0
+hp	Harp	p	2.2	-120.0
+hp	Harp	p	2.3	-120.0
+hp	Harp	p	2.4	-120.0
+hp	Harp	p	2.5	-120.0
+hp	Harp	p	2.6	-120.0
+hp	Harp	p	2.7	-120.0
+hp	Harp	p	2.8	-120.0
+hp	Harp	p	2.9	-120.0
+hp	Harp	p	3.0	-120.0
+hp	Harp	p	3.1	-120.0
+hp	Harp	p	3.2	-120.0
+hp	Harp	p	3.3	-120.0
+hp	Harp	p	3.4	-120.0
+hp	Harp	p	3.5	-120.0
+hp	Harp	p	3.6	-120.0
+hp	Harp	p	3.7	-120.0
+hp	Harp	p	3.8	-120.0
+hp	Harp	mp	-0.1	-120.0
+hp	Harp	mp	0.0	-46.9
+hp	Harp	mp	0.1	-50.5
+hp	Harp	mp	0.2	-50.5
+hp	Harp	mp	0.3	-51.1
+hp	Harp	mp	0.4	-53.1
+hp	Harp	mp	0.5	-54.8
+hp	Harp	mp	0.6	-54.9
+hp	Harp	mp	0.7	-55.0
+hp	Harp	mp	0.8	-56.1
+hp	Harp	mp	0.9	-57.3
+hp	Harp	mp	1.0	-59.0
+hp	Harp	mp	1.1	-60.6
+hp	Harp	mp	1.2	-61.5
+hp	Harp	mp	1.3	-62.7
+hp	Harp	mp	1.4	-65.2
+hp	Harp	mp	1.5	-67.6
+hp	Harp	mp	1.6	-68.4
+hp	Harp	mp	1.7	-69.5
+hp	Harp	mp	1.8	-120.0
+hp	Harp	mp	1.9	-120.0
+hp	Harp	mp	2.0	-120.0
+hp	Harp	mp	2.1	-120.0
+hp	Harp	mp	2.2	-120.0
+hp	Harp	mp	2.3	-120.0
+hp	Harp	mp	2.4	-120.0
+hp	Harp	mp	2.5	-120.0
+hp	Harp	mp	2.6	-120.0
+hp	Harp	mp	2.7	-120.0
+hp	Harp	mp	2.8	-120.0
+hp	Harp	mp	2.9	-120.0
+hp	Harp	mp	3.0	-120.0
+hp	Harp	mp	3.1	-120.0
+hp	Harp	mp	3.2	-120.0
+hp	Harp	mp	3.3	-120.0
+hp	Harp	mp	3.4	-120.0
+hp	Harp	mp	3.5	-120.0
+hp	Harp	mp	3.6	-120.0
+hp	Harp	mp	3.7	-120.0
+hp	Harp	mp	3.8	-120.0
+hp	Harp	mf	-0.1	-53.2
+hp	Harp	mf	0.0	-34.1
+hp	Harp	mf	0.1	-37.3
+hp	Harp	mf	0.2	-38.6
+hp	Harp	mf	0.3	-39.0
+hp	Harp	mf	0.4	-40.9
+hp	Harp	mf	0.5	-42.1
+hp	Harp	mf	0.6	-43.8
+hp	Harp	mf	0.7	-44.9
+hp	Harp	mf	0.8	-44.7
+hp	Harp	mf	0.9	-45.0
+hp	Harp	mf	1.0	-48.1
+hp	Harp	mf	1.1	-50.9
+hp	Harp	mf	1.2	-52.8
+hp	Harp	mf	1.3	-54.0
+hp	Harp	mf	1.4	-55.3
+hp	Harp	mf	1.5	-56.4
+hp	Harp	mf	1.6	-57.6
+hp	Harp	mf	1.7	-59.0
+hp	Harp	mf	1.8	-59.1
+hp	Harp	mf	1.9	-59.4
+hp	Harp	mf	2.0	-61.1
+hp	Harp	mf	2.1	-62.8
+hp	Harp	mf	2.2	-64.0
+hp	Harp	mf	2.3	-64.4
+hp	Harp	mf	2.4	-64.6
+hp	Harp	mf	2.5	-65.5
+hp	Harp	mf	2.6	-66.5
+hp	Harp	mf	2.7	-66.9
+hp	Harp	mf	2.8	-67.6
+hp	Harp	mf	2.9	-67.0
+hp	Harp	mf	3.0	-69.5
+hp	Harp	mf	3.1	-120.0
+hp	Harp	mf	3.2	-120.0
+hp	Harp	mf	3.3	-120.0
+hp	Harp	mf	3.4	-120.0
+hp	Harp	mf	3.5	-120.0
+hp	Harp	mf	3.6	-120.0
+hp	Harp	mf	3.7	-120.0
+hp	Harp	mf	3.8	-120.0
+hp	Harp	f	-0.1	-33.5
+hp	Harp	f	0.0	-23.7
+hp	Harp	f	0.1	-27.9
+hp	Harp	f	0.2	-29.6
+hp	Harp	f	0.3	-31.1
+hp	Harp	f	0.4	-32.9
+hp	Harp	f	0.5	-34.6
+hp	Harp	f	0.6	-35.7
+hp	Harp	f	0.7	-37.7
+hp	Harp	f	0.8	-38.9
+hp	Harp	f	0.9	-40.4
+hp	Harp	f	1.0	-41.0
+hp	Harp	f	1.1	-42.3
+hp	Harp	f	1.2	-44.7
+hp	Harp	f	1.3	-47.3
+hp	Harp	f	1.4	-48.5
+hp	Harp	f	1.5	-50.2
+hp	Harp	f	1.6	-51.7
+hp	Harp	f	1.7	-52.9
+hp	Harp	f	1.8	-53.6
+hp	Harp	f	1.9	-54.3
+hp	Harp	f	2.0	-55.8
+hp	Harp	f	2.1	-60.1
+hp	Harp	f	2.2	-120.0
+hp	Harp	f	2.3	-120.0
+hp	Harp	f	2.4	-120.0
+hp	Harp	f	2.5	-120.0
+hp	Harp	f	2.6	-120.0
+hp	Harp	f	2.7	-120.0
+hp	Harp	f	2.8	-120.0
+hp	Harp	f	2.9	-120.0
+hp	Harp	f	3.0	-120.0
+hp	Harp	f	3.1	-120.0
+hp	Harp	f	3.2	-120.0
+hp	Harp	f	3.3	-120.0
+hp	Harp	f	3.4	-120.0
+hp	Harp	f	3.5	-120.0
+hp	Harp	f	3.6	-120.0
+hp	Harp	f	3.7	-120.0
+hp	Harp	f	3.8	-120.0
+hp	Harp	ff	-0.1	-27.4
+hp	Harp	ff	0.0	-18.8
+hp	Harp	ff	0.1	-24.5
+hp	Harp	ff	0.2	-27.7
+hp	Harp	ff	0.3	-30.7
+hp	Harp	ff	0.4	-29.9
+hp	Harp	ff	0.5	-31.9
+hp	Harp	ff	0.6	-34.1
+hp	Harp	ff	0.7	-34.8
+hp	Harp	ff	0.8	-37.8
+hp	Harp	ff	0.9	-39.3
+hp	Harp	ff	1.0	-39.8
+hp	Harp	ff	1.1	-40.5
+hp	Harp	ff	1.2	-42.4
+hp	Harp	ff	1.3	-43.0
+hp	Harp	ff	1.4	-45.7
+hp	Harp	ff	1.5	-47.9
+hp	Harp	ff	1.6	-49.0
+hp	Harp	ff	1.7	-51.8
+hp	Harp	ff	1.8	-54.3
+hp	Harp	ff	1.9	-57.9
+hp	Harp	ff	2.0	-65.2
+hp	Harp	ff	2.1	-67.2
+hp	Harp	ff	2.2	-120.0
+hp	Harp	ff	2.3	-120.0
+hp	Harp	ff	2.4	-120.0
+hp	Harp	ff	2.5	-120.0
+hp	Harp	ff	2.6	-120.0
+hp	Harp	ff	2.7	-120.0
+hp	Harp	ff	2.8	-120.0
+hp	Harp	ff	2.9	-120.0
+hp	Harp	ff	3.0	-120.0
+hp	Harp	ff	3.1	-120.0
+hp	Harp	ff	3.2	-120.0
+hp	Harp	ff	3.3	-120.0
+hp	Harp	ff	3.4	-120.0
+hp	Harp	ff	3.5	-120.0
+hp	Harp	ff	3.6	-120.0
+hp	Harp	ff	3.7	-120.0
+hp	Harp	ff	3.8	-120.0
+hp	Harp	fff	-0.1	-28.7
+hp	Harp	fff	0.0	-19.8
+hp	Harp	fff	0.1	-25.0
+hp	Harp	fff	0.2	-27.0
+hp	Harp	fff	0.3	-30.2
+hp	Harp	fff	0.4	-30.7
+hp	Harp	fff	0.5	-31.8
+hp	Harp	fff	0.6	-34.5
+hp	Harp	fff	0.7	-35.6
+hp	Harp	fff	0.8	-37.2
+hp	Harp	fff	0.9	-39.1
+hp	Harp	fff	1.0	-40.3
+hp	Harp	fff	1.1	-40.1
+hp	Harp	fff	1.2	-42.1
+hp	Harp	fff	1.3	-43.5
+hp	Harp	fff	1.4	-44.5
+hp	Harp	fff	1.5	-47.2
+hp	Harp	fff	1.6	-49.9
+hp	Harp	fff	1.7	-51.0
+hp	Harp	fff	1.8	-53.0
+hp	Harp	fff	1.9	-56.1
+hp	Harp	fff	2.0	-65.8
+hp	Harp	fff	2.1	-66.2
+hp	Harp	fff	2.2	-68.2
+hp	Harp	fff	2.3	-120.0
+hp	Harp	fff	2.4	-120.0
+hp	Harp	fff	2.5	-120.0
+hp	Harp	fff	2.6	-120.0
+hp	Harp	fff	2.7	-120.0
+hp	Harp	fff	2.8	-120.0
+hp	Harp	fff	2.9	-120.0
+hp	Harp	fff	3.0	-120.0
+hp	Harp	fff	3.1	-120.0
+hp	Harp	fff	3.2	-120.0
+hp	Harp	fff	3.3	-120.0
+hp	Harp	fff	3.4	-120.0
+hp	Harp	fff	3.5	-120.0
+hp	Harp	fff	3.6	-120.0
+hp	Harp	fff	3.7	-120.0
+hp	Harp	fff	3.8	-120.0
+gtr	Classical Guitar	ppp	-0.1	-120.0
+gtr	Classical Guitar	ppp	0.0	-50.3
+gtr	Classical Guitar	ppp	0.1	-53.2
+gtr	Classical Guitar	ppp	0.2	-53.3
+gtr	Classical Guitar	ppp	0.3	-54.1
+gtr	Classical Guitar	ppp	0.4	-54.4
+gtr	Classical Guitar	ppp	0.5	-54.5
+gtr	Classical Guitar	ppp	0.6	-55.5
+gtr	Classical Guitar	ppp	0.7	-56.2
+gtr	Classical Guitar	ppp	0.8	-57.4
+gtr	Classical Guitar	ppp	0.9	-58.7
+gtr	Classical Guitar	ppp	1.0	-60.1
+gtr	Classical Guitar	ppp	1.1	-61.2
+gtr	Classical Guitar	ppp	1.2	-61.7
+gtr	Classical Guitar	ppp	1.3	-63.2
+gtr	Classical Guitar	ppp	1.4	-65.2
+gtr	Classical Guitar	ppp	1.5	-66.1
+gtr	Classical Guitar	ppp	1.6	-66.9
+gtr	Classical Guitar	ppp	1.7	-67.5
+gtr	Classical Guitar	ppp	1.8	-68.7
+gtr	Classical Guitar	ppp	1.9	-69.9
+gtr	Classical Guitar	ppp	2.0	-120.0
+gtr	Classical Guitar	ppp	2.1	-120.0
+gtr	Classical Guitar	ppp	2.2	-120.0
+gtr	Classical Guitar	ppp	2.3	-120.0
+gtr	Classical Guitar	ppp	2.4	-120.0
+gtr	Classical Guitar	ppp	2.5	-120.0
+gtr	Classical Guitar	ppp	2.6	-120.0
+gtr	Classical Guitar	ppp	2.7	-120.0
+gtr	Classical Guitar	ppp	2.8	-120.0
+gtr	Classical Guitar	ppp	2.9	-120.0
+gtr	Classical Guitar	ppp	3.0	-120.0
+gtr	Classical Guitar	ppp	3.1	-120.0
+gtr	Classical Guitar	ppp	3.2	-120.0
+gtr	Classical Guitar	ppp	3.3	-120.0
+gtr	Classical Guitar	ppp	3.4	-120.0
+gtr	Classical Guitar	ppp	3.5	-120.0
+gtr	Classical Guitar	ppp	3.6	-120.0
+gtr	Classical Guitar	ppp	3.7	-120.0
+gtr	Classical Guitar	ppp	3.8	-120.0
+gtr	Classical Guitar	pp	-0.1	-120.0
+gtr	Classical Guitar	pp	0.0	-43.4
+gtr	Classical Guitar	pp	0.1	-45.7
+gtr	Classical Guitar	pp	0.2	-45.6
+gtr	Classical Guitar	pp	0.3	-45.0
+gtr	Classical Guitar	pp	0.4	-45.3
+gtr	Classical Guitar	pp	0.5	-46.0
+gtr	Classical Guitar	pp	0.6	-46.9
+gtr	Classical Guitar	pp	0.7	-47.4
+gtr	Classical Guitar	pp	0.8	-48.5
+gtr	Classical Guitar	pp	0.9	-49.6
+gtr	Classical Guitar	pp	1.0	-51.0
+gtr	Classical Guitar	pp	1.1	-52.3
+gtr	Classical Guitar	pp	1.2	-53.5
+gtr	Classical Guitar	pp	1.3	-54.1
+gtr	Classical Guitar	pp	1.4	-55.5
+gtr	Classical Guitar	pp	1.5	-57.5
+gtr	Classical Guitar	pp	1.6	-58.3
+gtr	Classical Guitar	pp	1.7	-58.5
+gtr	Classical Guitar	pp	1.8	-58.9
+gtr	Classical Guitar	pp	1.9	-59.9
+gtr	Classical Guitar	pp	2.0	-61.8
+gtr	Classical Guitar	pp	2.1	-63.4
+gtr	Classical Guitar	pp	2.2	-64.2
+gtr	Classical Guitar	pp	2.3	-64.6
+gtr	Classical Guitar	pp	2.4	-65.4
+gtr	Classical Guitar	pp	2.5	-67.1
+gtr	Classical Guitar	pp	2.6	-68.1
+gtr	Classical Guitar	pp	2.7	-68.6
+gtr	Classical Guitar	pp	2.8	-69.3
+gtr	Classical Guitar	pp	2.9	-120.0
+gtr	Classical Guitar	pp	3.0	-120.0
+gtr	Classical Guitar	pp	3.1	-120.0
+gtr	Classical Guitar	pp	3.2	-120.0
+gtr	Classical Guitar	pp	3.3	-120.0
+gtr	Classical Guitar	pp	3.4	-120.0
+gtr	Classical Guitar	pp	3.5	-120.0
+gtr	Classical Guitar	pp	3.6	-120.0
+gtr	Classical Guitar	pp	3.7	-120.0
+gtr	Classical Guitar	pp	3.8	-120.0
+gtr	Classical Guitar	p	-0.1	-120.0
+gtr	Classical Guitar	p	0.0	-35.3
+gtr	Classical Guitar	p	0.1	-37.1
+gtr	Classical Guitar	p	0.2	-38.4
+gtr	Classical Guitar	p	0.3	-38.8
+gtr	Classical Guitar	p	0.4	-39.5
+gtr	Classical Guitar	p	0.5	-40.4
+gtr	Classical Guitar	p	0.6	-41.2
+gtr	Classical Guitar	p	0.7	-42.3
+gtr	Classical Guitar	p	0.8	-43.0
+gtr	Classical Guitar	p	0.9	-44.0
+gtr	Classical Guitar	p	1.0	-46.0
+gtr	Classical Guitar	p	1.1	-47.8
+gtr	Classical Guitar	p	1.2	-49.5
+gtr	Classical Guitar	p	1.3	-51.2
+gtr	Classical Guitar	p	1.4	-52.6
+gtr	Classical Guitar	p	1.5	-53.2
+gtr	Classical Guitar	p	1.6	-53.7
+gtr	Classical Guitar	p	1.7	-54.1
+gtr	Classical Guitar	p	1.8	-55.1
+gtr	Classical Guitar	p	1.9	-56.2
+gtr	Classical Guitar	p	2.0	-57.4
+gtr	Classical Guitar	p	2.1	-58.7
+gtr	Classical Guitar	p	2.2	-59.9
+gtr	Classical Guitar	p	2.3	-61.4
+gtr	Classical Guitar	p	2.4	-63.4
+gtr	Classical Guitar	p	2.5	-64.7
+gtr	Classical Guitar	p	2.6	-64.7
+gtr	Classical Guitar	p	2.7	-64.8
+gtr	Classical Guitar	p	2.8	-65.8
+gtr	Classical Guitar	p	2.9	-67.0
+gtr	Classical Guitar	p	3.0	-120.0
+gtr	Classical Guitar	p	3.1	-120.0
+gtr	Classical Guitar	p	3.2	-120.0
+gtr	Classical Guitar	p	3.3	-120.0
+gtr	Classical Guitar	p	3.4	-120.0
+gtr	Classical Guitar	p	3.5	-120.0
+gtr	Classical Guitar	p	3.6	-120.0
+gtr	Classical Guitar	p	3.7	-120.0
+gtr	Classical Guitar	p	3.8	-120.0
+gtr	Classical Guitar	mp	-0.1	-120.0
+gtr	Classical Guitar	mp	0.0	-32.4
+gtr	Classical Guitar	mp	0.1	-35.0
+gtr	Classical Guitar	mp	0.2	-35.9
+gtr	Classical Guitar	mp	0.3	-37.3
+gtr	Classical Guitar	mp	0.4	-36.8
+gtr	Classical Guitar	mp	0.5	-37.5
+gtr	Classical Guitar	mp	0.6	-37.6
+gtr	Classical Guitar	mp	0.7	-38.1
+gtr	Classical Guitar	mp	0.8	-38.7
+gtr	Classical Guitar	mp	0.9	-39.5
+gtr	Classical Guitar	mp	1.0	-40.8
+gtr	Classical Guitar	mp	1.1	-42.3
+gtr	Classical Guitar	mp	1.2	-44.0
+gtr	Classical Guitar	mp	1.3	-46.0
+gtr	Classical Guitar	mp	1.4	-47.7
+gtr	Classical Guitar	mp	1.5	-48.4
+gtr	Classical Guitar	mp	1.6	-49.3
+gtr	Classical Guitar	mp	1.7	-50.5
+gtr	Classical Guitar	mp	1.8	-51.3
+gtr	Classical Guitar	mp	1.9	-51.6
+gtr	Classical Guitar	mp	2.0	-52.0
+gtr	Classical Guitar	mp	2.1	-53.0
+gtr	Classical Guitar	mp	2.2	-54.5
+gtr	Classical Guitar	mp	2.3	-56.1
+gtr	Classical Guitar	mp	2.4	-57.2
+gtr	Classical Guitar	mp	2.5	-57.4
+gtr	Classical Guitar	mp	2.6	-57.6
+gtr	Classical Guitar	mp	2.7	-58.6
+gtr	Classical Guitar	mp	2.8	-60.2
+gtr	Classical Guitar	mp	2.9	-61.1
+gtr	Classical Guitar	mp	3.0	-65.9
+gtr	Classical Guitar	mp	3.1	-120.0
+gtr	Classical Guitar	mp	3.2	-120.0
+gtr	Classical Guitar	mp	3.3	-120.0
+gtr	Classical Guitar	mp	3.4	-120.0
+gtr	Classical Guitar	mp	3.5	-120.0
+gtr	Classical Guitar	mp	3.6	-120.0
+gtr	Classical Guitar	mp	3.7	-120.0
+gtr	Classical Guitar	mp	3.8	-120.0
+gtr	Classical Guitar	mf	-0.1	-120.0
+gtr	Classical Guitar	mf	0.0	-28.4
+gtr	Classical Guitar	mf	0.1	-28.9
+gtr	Classical Guitar	mf	0.2	-29.0
+gtr	Classical Guitar	mf	0.3	-29.7
+gtr	Classical Guitar	mf	0.4	-29.8
+gtr	Classical Guitar	mf	0.5	-30.1
+gtr	Classical Guitar	mf	0.6	-30.2
+gtr	Classical Guitar	mf	0.7	-30.1
+gtr	Classical Guitar	mf	0.8	-30.8
+gtr	Classical Guitar	mf	0.9	-31.4
+gtr	Classical Guitar	mf	1.0	-32.1
+gtr	Classical Guitar	mf	1.1	-33.2
+gtr	Classical Guitar	mf	1.2	-34.8
+gtr	Classical Guitar	mf	1.3	-36.8
+gtr	Classical Guitar	mf	1.4	-38.7
+gtr	Classical Guitar	mf	1.5	-39.8
+gtr	Classical Guitar	mf	1.6	-40.0
+gtr	Classical Guitar	mf	1.7	-40.1
+gtr	Classical Guitar	mf	1.8	-41.1
+gtr	Classical Guitar	mf	1.9	-42.5
+gtr	Classical Guitar	mf	2.0	-43.3
+gtr	Classical Guitar	mf	2.1	-44.0
+gtr	Classical Guitar	mf	2.2	-45.0
+gtr	Classical Guitar	mf	2.3	-46.6
+gtr	Classical Guitar	mf	2.4	-48.4
+gtr	Classical Guitar	mf	2.5	-49.7
+gtr	Classical Guitar	mf	2.6	-49.9
+gtr	Classical Guitar	mf	2.7	-50.3
+gtr	Classical Guitar	mf	2.8	-51.2
+gtr	Classical Guitar	mf	2.9	-53.2
+gtr	Classical Guitar	mf	3.0	-59.2
+gtr	Classical Guitar	mf	3.1	-65.4
+gtr	Classical Guitar	mf	3.2	-67.0
+gtr	Classical Guitar	mf	3.3	-67.9
+gtr	Classical Guitar	mf	3.4	-120.0
+gtr	Classical Guitar	mf	3.5	-120.0
+gtr	Classical Guitar	mf	3.6	-120.0
+gtr	Classical Guitar	mf	3.7	-120.0
+gtr	Classical Guitar	mf	3.8	-120.0
+gtr	Classical Guitar	f	-0.1	-120.0
+gtr	Classical Guitar	f	0.0	-25.6
+gtr	Classical Guitar	f	0.1	-25.9
+gtr	Classical Guitar	f	0.2	-25.1
+gtr	Classical Guitar	f	0.3	-26.3
+gtr	Classical Guitar	f	0.4	-26.8
+gtr	Classical Guitar	f	0.5	-27.5
+gtr	Classical Guitar	f	0.6	-28.7
+gtr	Classical Guitar	f	0.7	-29.4
+gtr	Classical Guitar	f	0.8	-29.7
+gtr	Classical Guitar	f	0.9	-30.3
+gtr	Classical Guitar	f	1.0	-30.8
+gtr	Classical Guitar	f	1.1	-31.7
+gtr	Classical Guitar	f	1.2	-32.6
+gtr	Classical Guitar	f	1.3	-33.7
+gtr	Classical Guitar	f	1.4	-35.2
+gtr	Classical Guitar	f	1.5	-37.0
+gtr	Classical Guitar	f	1.6	-38.9
+gtr	Classical Guitar	f	1.7	-40.4
+gtr	Classical Guitar	f	1.8	-41.5
+gtr	Classical Guitar	f	1.9	-41.9
+gtr	Classical Guitar	f	2.0	-42.2
+gtr	Classical Guitar	f	2.1	-43.0
+gtr	Classical Guitar	f	2.2	-44.3
+gtr	Classical Guitar	f	2.3	-45.1
+gtr	Classical Guitar	f	2.4	-45.9
+gtr	Classical Guitar	f	2.5	-46.9
+gtr	Classical Guitar	f	2.6	-48.1
+gtr	Classical Guitar	f	2.7	-49.8
+gtr	Classical Guitar	f	2.8	-51.8
+gtr	Classical Guitar	f	2.9	-52.9
+gtr	Classical Guitar	f	3.0	-57.2
+gtr	Classical Guitar	f	3.1	-60.4
+gtr	Classical Guitar	f	3.2	-64.8
+gtr	Classical Guitar	f	3.3	-68.2
+gtr	Classical Guitar	f	3.4	-120.0
+gtr	Classical Guitar	f	3.5	-120.0
+gtr	Classical Guitar	f	3.6	-120.0
+gtr	Classical Guitar	f	3.7	-120.0
+gtr	Classical Guitar	f	3.8	-120.0
+gtr	Classical Guitar	ff	-0.1	-120.0
+gtr	Classical Guitar	ff	0.0	-26.0
+gtr	Classical Guitar	ff	0.1	-27.0
+gtr	Classical Guitar	ff	0.2	-26.6
+gtr	Classical Guitar	ff	0.3	-27.7
+gtr	Classical Guitar	ff	0.4	-27.6
+gtr	Classical Guitar	ff	0.5	-28.3
+gtr	Classical Guitar	ff	0.6	-28.8
+gtr	Classical Guitar	ff	0.7	-29.3
+gtr	Classical Guitar	ff	0.8	-29.4
+gtr	Classical Guitar	ff	0.9	-29.8
+gtr	Classical Guitar	ff	1.0	-30.3
+gtr	Classical Guitar	ff	1.1	-31.5
+gtr	Classical Guitar	ff	1.2	-32.3
+gtr	Classical Guitar	ff	1.3	-33.3
+gtr	Classical Guitar	ff	1.4	-34.6
+gtr	Classical Guitar	ff	1.5	-36.0
+gtr	Classical Guitar	ff	1.6	-38.0
+gtr	Classical Guitar	ff	1.7	-39.3
+gtr	Classical Guitar	ff	1.8	-40.2
+gtr	Classical Guitar	ff	1.9	-40.5
+gtr	Classical Guitar	ff	2.0	-41.1
+gtr	Classical Guitar	ff	2.1	-42.4
+gtr	Classical Guitar	ff	2.2	-43.2
+gtr	Classical Guitar	ff	2.3	-43.7
+gtr	Classical Guitar	ff	2.4	-44.4
+gtr	Classical Guitar	ff	2.5	-45.3
+gtr	Classical Guitar	ff	2.6	-46.7
+gtr	Classical Guitar	ff	2.7	-48.1
+gtr	Classical Guitar	ff	2.8	-48.8
+gtr	Classical Guitar	ff	2.9	-49.2
+gtr	Classical Guitar	ff	3.0	-54.9
+gtr	Classical Guitar	ff	3.1	-62.2
+gtr	Classical Guitar	ff	3.2	-65.4
+gtr	Classical Guitar	ff	3.3	-65.8
+gtr	Classical Guitar	ff	3.4	-120.0
+gtr	Classical Guitar	ff	3.5	-120.0
+gtr	Classical Guitar	ff	3.6	-120.0
+gtr	Classical Guitar	ff	3.7	-120.0
+gtr	Classical Guitar	ff	3.8	-120.0
+gtr	Classical Guitar	fff	-0.1	-120.0
+gtr	Classical Guitar	fff	0.0	-25.4
+gtr	Classical Guitar	fff	0.1	-25.9
+gtr	Classical Guitar	fff	0.2	-25.2
+gtr	Classical Guitar	fff	0.3	-25.7
+gtr	Classical Guitar	fff	0.4	-25.8
+gtr	Classical Guitar	fff	0.5	-26.1
+gtr	Classical Guitar	fff	0.6	-27.1
+gtr	Classical Guitar	fff	0.7	-27.7
+gtr	Classical Guitar	fff	0.8	-28.1
+gtr	Classical Guitar	fff	0.9	-28.3
+gtr	Classical Guitar	fff	1.0	-28.4
+gtr	Classical Guitar	fff	1.1	-28.7
+gtr	Classical Guitar	fff	1.2	-29.9
+gtr	Classical Guitar	fff	1.3	-31.0
+gtr	Classical Guitar	fff	1.4	-31.9
+gtr	Classical Guitar	fff	1.5	-32.8
+gtr	Classical Guitar	fff	1.6	-33.6
+gtr	Classical Guitar	fff	1.7	-35.0
+gtr	Classical Guitar	fff	1.8	-36.0
+gtr	Classical Guitar	fff	1.9	-36.8
+gtr	Classical Guitar	fff	2.0	-37.2
+gtr	Classical Guitar	fff	2.1	-38.0
+gtr	Classical Guitar	fff	2.2	-39.7
+gtr	Classical Guitar	fff	2.3	-41.4
+gtr	Classical Guitar	fff	2.4	-41.9
+gtr	Classical Guitar	fff	2.5	-42.5
+gtr	Classical Guitar	fff	2.6	-43.2
+gtr	Classical Guitar	fff	2.7	-44.9
+gtr	Classical Guitar	fff	2.8	-46.5
+gtr	Classical Guitar	fff	2.9	-47.6
+gtr	Classical Guitar	fff	3.0	-53.8
+gtr	Classical Guitar	fff	3.1	-58.6
+gtr	Classical Guitar	fff	3.2	-64.0
+gtr	Classical Guitar	fff	3.3	-64.3
+gtr	Classical Guitar	fff	3.4	-67.5
+gtr	Classical Guitar	fff	3.5	-69.0
+gtr	Classical Guitar	fff	3.6	-120.0
+gtr	Classical Guitar	fff	3.7	-120.0
+gtr	Classical Guitar	fff	3.8	-120.0
+tamb	Tambourine	ppp	0.0	-51.0
+tamb	Tambourine	ppp	0.1	-62.2
+tamb	Tambourine	ppp	0.2	-67.5
+tamb	Tambourine	ppp	0.3	-120.0
+tamb	Tambourine	ppp	0.4	-120.0
+tamb	Tambourine	ppp	0.5	-120.0
+tamb	Tambourine	ppp	0.6	-120.0
+tamb	Tambourine	ppp	0.7	-120.0
+tamb	Tambourine	ppp	0.8	-120.0
+tamb	Tambourine	ppp	0.9	-120.0
+tamb	Tambourine	ppp	1.0	-120.0
+tamb	Tambourine	ppp	1.1	-120.0
+tamb	Tambourine	ppp	1.2	-120.0
+tamb	Tambourine	ppp	1.3	-120.0
+tamb	Tambourine	ppp	1.4	-120.0
+tamb	Tambourine	ppp	1.5	-120.0
+tamb	Tambourine	ppp	1.6	-120.0
+tamb	Tambourine	ppp	1.7	-120.0
+tamb	Tambourine	ppp	1.8	-120.0
+tamb	Tambourine	ppp	1.9	-120.0
+tamb	Tambourine	ppp	2.0	-120.0
+tamb	Tambourine	ppp	2.1	-120.0
+tamb	Tambourine	ppp	2.2	-120.0
+tamb	Tambourine	ppp	2.3	-120.0
+tamb	Tambourine	ppp	2.4	-120.0
+tamb	Tambourine	ppp	2.5	-120.0
+tamb	Tambourine	ppp	2.6	-120.0
+tamb	Tambourine	ppp	2.7	-120.0
+tamb	Tambourine	ppp	2.8	-120.0
+tamb	Tambourine	ppp	2.9	-120.0
+tamb	Tambourine	ppp	3.0	-120.0
+tamb	Tambourine	ppp	3.1	-120.0
+tamb	Tambourine	ppp	3.2	-120.0
+tamb	Tambourine	ppp	3.3	-120.0
+tamb	Tambourine	ppp	3.4	-120.0
+tamb	Tambourine	ppp	3.5	-120.0
+tamb	Tambourine	ppp	3.6	-120.0
+tamb	Tambourine	ppp	3.7	-120.0
+tamb	Tambourine	ppp	3.8	-120.0
+tamb	Tambourine	ppp	3.9	-120.0
+tamb	Tambourine	pp	0.0	-44.9
+tamb	Tambourine	pp	0.1	-55.8
+tamb	Tambourine	pp	0.2	-61.5
+tamb	Tambourine	pp	0.3	-67.3
+tamb	Tambourine	pp	0.4	-120.0
+tamb	Tambourine	pp	0.5	-120.0
+tamb	Tambourine	pp	0.6	-120.0
+tamb	Tambourine	pp	0.7	-120.0
+tamb	Tambourine	pp	0.8	-120.0
+tamb	Tambourine	pp	0.9	-120.0
+tamb	Tambourine	pp	1.0	-120.0
+tamb	Tambourine	pp	1.1	-120.0
+tamb	Tambourine	pp	1.2	-120.0
+tamb	Tambourine	pp	1.3	-120.0
+tamb	Tambourine	pp	1.4	-120.0
+tamb	Tambourine	pp	1.5	-120.0
+tamb	Tambourine	pp	1.6	-120.0
+tamb	Tambourine	pp	1.7	-120.0
+tamb	Tambourine	pp	1.8	-120.0
+tamb	Tambourine	pp	1.9	-120.0
+tamb	Tambourine	pp	2.0	-120.0
+tamb	Tambourine	pp	2.1	-120.0
+tamb	Tambourine	pp	2.2	-120.0
+tamb	Tambourine	pp	2.3	-120.0
+tamb	Tambourine	pp	2.4	-120.0
+tamb	Tambourine	pp	2.5	-120.0
+tamb	Tambourine	pp	2.6	-120.0
+tamb	Tambourine	pp	2.7	-120.0
+tamb	Tambourine	pp	2.8	-120.0
+tamb	Tambourine	pp	2.9	-120.0
+tamb	Tambourine	pp	3.0	-120.0
+tamb	Tambourine	pp	3.1	-120.0
+tamb	Tambourine	pp	3.2	-120.0
+tamb	Tambourine	pp	3.3	-120.0
+tamb	Tambourine	pp	3.4	-120.0
+tamb	Tambourine	pp	3.5	-120.0
+tamb	Tambourine	pp	3.6	-120.0
+tamb	Tambourine	pp	3.7	-120.0
+tamb	Tambourine	pp	3.8	-120.0
+tamb	Tambourine	pp	3.9	-120.0
+tamb	Tambourine	p	0.0	-39.0
+tamb	Tambourine	p	0.1	-49.1
+tamb	Tambourine	p	0.2	-55.4
+tamb	Tambourine	p	0.3	-60.8
+tamb	Tambourine	p	0.4	-64.8
+tamb	Tambourine	p	0.5	-68.7
+tamb	Tambourine	p	0.6	-120.0
+tamb	Tambourine	p	0.7	-120.0
+tamb	Tambourine	p	0.8	-120.0
+tamb	Tambourine	p	0.9	-120.0
+tamb	Tambourine	p	1.0	-120.0
+tamb	Tambourine	p	1.1	-120.0
+tamb	Tambourine	p	1.2	-120.0
+tamb	Tambourine	p	1.3	-120.0
+tamb	Tambourine	p	1.4	-120.0
+tamb	Tambourine	p	1.5	-120.0
+tamb	Tambourine	p	1.6	-120.0
+tamb	Tambourine	p	1.7	-120.0
+tamb	Tambourine	p	1.8	-120.0
+tamb	Tambourine	p	1.9	-120.0
+tamb	Tambourine	p	2.0	-120.0
+tamb	Tambourine	p	2.1	-120.0
+tamb	Tambourine	p	2.2	-120.0
+tamb	Tambourine	p	2.3	-120.0
+tamb	Tambourine	p	2.4	-120.0
+tamb	Tambourine	p	2.5	-120.0
+tamb	Tambourine	p	2.6	-120.0
+tamb	Tambourine	p	2.7	-120.0
+tamb	Tambourine	p	2.8	-120.0
+tamb	Tambourine	p	2.9	-120.0
+tamb	Tambourine	p	3.0	-120.0
+tamb	Tambourine	p	3.1	-120.0
+tamb	Tambourine	p	3.2	-120.0
+tamb	Tambourine	p	3.3	-120.0
+tamb	Tambourine	p	3.4	-120.0
+tamb	Tambourine	p	3.5	-120.0
+tamb	Tambourine	p	3.6	-120.0
+tamb	Tambourine	p	3.7	-120.0
+tamb	Tambourine	p	3.8	-120.0
+tamb	Tambourine	p	3.9	-120.0
+tamb	Tambourine	mp	0.0	-32.2
+tamb	Tambourine	mp	0.1	-38.7
+tamb	Tambourine	mp	0.2	-46.9
+tamb	Tambourine	mp	0.3	-52.8
+tamb	Tambourine	mp	0.4	-58.2
+tamb	Tambourine	mp	0.5	-63.0
+tamb	Tambourine	mp	0.6	-67.8
+tamb	Tambourine	mp	0.7	-120.0
+tamb	Tambourine	mp	0.8	-120.0
+tamb	Tambourine	mp	0.9	-120.0
+tamb	Tambourine	mp	1.0	-120.0
+tamb	Tambourine	mp	1.1	-120.0
+tamb	Tambourine	mp	1.2	-120.0
+tamb	Tambourine	mp	1.3	-120.0
+tamb	Tambourine	mp	1.4	-120.0
+tamb	Tambourine	mp	1.5	-120.0
+tamb	Tambourine	mp	1.6	-120.0
+tamb	Tambourine	mp	1.7	-120.0
+tamb	Tambourine	mp	1.8	-120.0
+tamb	Tambourine	mp	1.9	-120.0
+tamb	Tambourine	mp	2.0	-120.0
+tamb	Tambourine	mp	2.1	-120.0
+tamb	Tambourine	mp	2.2	-120.0
+tamb	Tambourine	mp	2.3	-120.0
+tamb	Tambourine	mp	2.4	-120.0
+tamb	Tambourine	mp	2.5	-120.0
+tamb	Tambourine	mp	2.6	-120.0
+tamb	Tambourine	mp	2.7	-120.0
+tamb	Tambourine	mp	2.8	-120.0
+tamb	Tambourine	mp	2.9	-120.0
+tamb	Tambourine	mp	3.0	-120.0
+tamb	Tambourine	mp	3.1	-120.0
+tamb	Tambourine	mp	3.2	-120.0
+tamb	Tambourine	mp	3.3	-120.0
+tamb	Tambourine	mp	3.4	-120.0
+tamb	Tambourine	mp	3.5	-120.0
+tamb	Tambourine	mp	3.6	-120.0
+tamb	Tambourine	mp	3.7	-120.0
+tamb	Tambourine	mp	3.8	-120.0
+tamb	Tambourine	mp	3.9	-120.0
+tamb	Tambourine	mf	0.0	-24.5
+tamb	Tambourine	mf	0.1	-32.6
+tamb	Tambourine	mf	0.2	-39.8
+tamb	Tambourine	mf	0.3	-46.1
+tamb	Tambourine	mf	0.4	-51.9
+tamb	Tambourine	mf	0.5	-57.2
+tamb	Tambourine	mf	0.6	-62.2
+tamb	Tambourine	mf	0.7	-66.9
+tamb	Tambourine	mf	0.8	-120.0
+tamb	Tambourine	mf	0.9	-120.0
+tamb	Tambourine	mf	1.0	-120.0
+tamb	Tambourine	mf	1.1	-120.0
+tamb	Tambourine	mf	1.2	-120.0
+tamb	Tambourine	mf	1.3	-120.0
+tamb	Tambourine	mf	1.4	-120.0
+tamb	Tambourine	mf	1.5	-120.0
+tamb	Tambourine	mf	1.6	-120.0
+tamb	Tambourine	mf	1.7	-120.0
+tamb	Tambourine	mf	1.8	-120.0
+tamb	Tambourine	mf	1.9	-120.0
+tamb	Tambourine	mf	2.0	-120.0
+tamb	Tambourine	mf	2.1	-120.0
+tamb	Tambourine	mf	2.2	-120.0
+tamb	Tambourine	mf	2.3	-120.0
+tamb	Tambourine	mf	2.4	-120.0
+tamb	Tambourine	mf	2.5	-120.0
+tamb	Tambourine	mf	2.6	-120.0
+tamb	Tambourine	mf	2.7	-120.0
+tamb	Tambourine	mf	2.8	-120.0
+tamb	Tambourine	mf	2.9	-120.0
+tamb	Tambourine	mf	3.0	-120.0
+tamb	Tambourine	mf	3.1	-120.0
+tamb	Tambourine	mf	3.2	-120.0
+tamb	Tambourine	mf	3.3	-120.0
+tamb	Tambourine	mf	3.4	-120.0
+tamb	Tambourine	mf	3.5	-120.0
+tamb	Tambourine	mf	3.6	-120.0
+tamb	Tambourine	mf	3.7	-120.0
+tamb	Tambourine	mf	3.8	-120.0
+tamb	Tambourine	mf	3.9	-120.0
+tamb	Tambourine	f	0.0	-24.4
+tamb	Tambourine	f	0.1	-34.5
+tamb	Tambourine	f	0.2	-38.6
+tamb	Tambourine	f	0.3	-43.8
+tamb	Tambourine	f	0.4	-50.2
+tamb	Tambourine	f	0.5	-54.8
+tamb	Tambourine	f	0.6	-59.7
+tamb	Tambourine	f	0.7	-63.4
+tamb	Tambourine	f	0.8	-66.9
+tamb	Tambourine	f	0.9	-120.0
+tamb	Tambourine	f	1.0	-120.0
+tamb	Tambourine	f	1.1	-120.0
+tamb	Tambourine	f	1.2	-120.0
+tamb	Tambourine	f	1.3	-120.0
+tamb	Tambourine	f	1.4	-120.0
+tamb	Tambourine	f	1.5	-120.0
+tamb	Tambourine	f	1.6	-120.0
+tamb	Tambourine	f	1.7	-120.0
+tamb	Tambourine	f	1.8	-120.0
+tamb	Tambourine	f	1.9	-120.0
+tamb	Tambourine	f	2.0	-120.0
+tamb	Tambourine	f	2.1	-120.0
+tamb	Tambourine	f	2.2	-120.0
+tamb	Tambourine	f	2.3	-120.0
+tamb	Tambourine	f	2.4	-120.0
+tamb	Tambourine	f	2.5	-120.0
+tamb	Tambourine	f	2.6	-120.0
+tamb	Tambourine	f	2.7	-120.0
+tamb	Tambourine	f	2.8	-120.0
+tamb	Tambourine	f	2.9	-120.0
+tamb	Tambourine	f	3.0	-120.0
+tamb	Tambourine	f	3.1	-120.0
+tamb	Tambourine	f	3.2	-120.0
+tamb	Tambourine	f	3.3	-120.0
+tamb	Tambourine	f	3.4	-120.0
+tamb	Tambourine	f	3.5	-120.0
+tamb	Tambourine	f	3.6	-120.0
+tamb	Tambourine	f	3.7	-120.0
+tamb	Tambourine	f	3.8	-120.0
+tamb	Tambourine	f	3.9	-120.0
+tamb	Tambourine	ff	0.0	-22.5
+tamb	Tambourine	ff	0.1	-32.5
+tamb	Tambourine	ff	0.2	-36.1
+tamb	Tambourine	ff	0.3	-41.1
+tamb	Tambourine	ff	0.4	-47.7
+tamb	Tambourine	ff	0.5	-52.2
+tamb	Tambourine	ff	0.6	-56.5
+tamb	Tambourine	ff	0.7	-60.2
+tamb	Tambourine	ff	0.8	-63.2
+tamb	Tambourine	ff	0.9	-67.2
+tamb	Tambourine	ff	1.0	-70.0
+tamb	Tambourine	ff	1.1	-120.0
+tamb	Tambourine	ff	1.2	-120.0
+tamb	Tambourine	ff	1.3	-120.0
+tamb	Tambourine	ff	1.4	-120.0
+tamb	Tambourine	ff	1.5	-120.0
+tamb	Tambourine	ff	1.6	-120.0
+tamb	Tambourine	ff	1.7	-120.0
+tamb	Tambourine	ff	1.8	-120.0
+tamb	Tambourine	ff	1.9	-120.0
+tamb	Tambourine	ff	2.0	-120.0
+tamb	Tambourine	ff	2.1	-120.0
+tamb	Tambourine	ff	2.2	-120.0
+tamb	Tambourine	ff	2.3	-120.0
+tamb	Tambourine	ff	2.4	-120.0
+tamb	Tambourine	ff	2.5	-120.0
+tamb	Tambourine	ff	2.6	-120.0
+tamb	Tambourine	ff	2.7	-120.0
+tamb	Tambourine	ff	2.8	-120.0
+tamb	Tambourine	ff	2.9	-120.0
+tamb	Tambourine	ff	3.0	-120.0
+tamb	Tambourine	ff	3.1	-120.0
+tamb	Tambourine	ff	3.2	-120.0
+tamb	Tambourine	ff	3.3	-120.0
+tamb	Tambourine	ff	3.4	-120.0
+tamb	Tambourine	ff	3.5	-120.0
+tamb	Tambourine	ff	3.6	-120.0
+tamb	Tambourine	ff	3.7	-120.0
+tamb	Tambourine	ff	3.8	-120.0
+tamb	Tambourine	ff	3.9	-120.0
+tamb	Tambourine	fff	0.0	-19.9
+tamb	Tambourine	fff	0.1	-29.4
+tamb	Tambourine	fff	0.2	-34.2
+tamb	Tambourine	fff	0.3	-39.2
+tamb	Tambourine	fff	0.4	-45.4
+tamb	Tambourine	fff	0.5	-49.9
+tamb	Tambourine	fff	0.6	-53.6
+tamb	Tambourine	fff	0.7	-57.6
+tamb	Tambourine	fff	0.8	-60.9
+tamb	Tambourine	fff	0.9	-64.2
+tamb	Tambourine	fff	1.0	-67.9
+tamb	Tambourine	fff	1.1	-69.9
+tamb	Tambourine	fff	1.2	-120.0
+tamb	Tambourine	fff	1.3	-120.0
+tamb	Tambourine	fff	1.4	-120.0
+tamb	Tambourine	fff	1.5	-120.0
+tamb	Tambourine	fff	1.6	-120.0
+tamb	Tambourine	fff	1.7	-120.0
+tamb	Tambourine	fff	1.8	-120.0
+tamb	Tambourine	fff	1.9	-120.0
+tamb	Tambourine	fff	2.0	-120.0
+tamb	Tambourine	fff	2.1	-120.0
+tamb	Tambourine	fff	2.2	-120.0
+tamb	Tambourine	fff	2.3	-120.0
+tamb	Tambourine	fff	2.4	-120.0
+tamb	Tambourine	fff	2.5	-120.0
+tamb	Tambourine	fff	2.6	-120.0
+tamb	Tambourine	fff	2.7	-120.0
+tamb	Tambourine	fff	2.8	-120.0
+tamb	Tambourine	fff	2.9	-120.0
+tamb	Tambourine	fff	3.0	-120.0
+tamb	Tambourine	fff	3.1	-120.0
+tamb	Tambourine	fff	3.2	-120.0
+tamb	Tambourine	fff	3.3	-120.0
+tamb	Tambourine	fff	3.4	-120.0
+tamb	Tambourine	fff	3.5	-120.0
+tamb	Tambourine	fff	3.6	-120.0
+tamb	Tambourine	fff	3.7	-120.0
+tamb	Tambourine	fff	3.8	-120.0
+tamb	Tambourine	fff	3.9	-120.0
+bd	Concert Bass Drum	ppp	0.0	-53.0
+bd	Concert Bass Drum	ppp	0.1	-51.6
+bd	Concert Bass Drum	ppp	0.2	-51.6
+bd	Concert Bass Drum	ppp	0.3	-52.0
+bd	Concert Bass Drum	ppp	0.4	-51.8
+bd	Concert Bass Drum	ppp	0.5	-53.8
+bd	Concert Bass Drum	ppp	0.6	-53.8
+bd	Concert Bass Drum	ppp	0.7	-54.3
+bd	Concert Bass Drum	ppp	0.8	-55.4
+bd	Concert Bass Drum	ppp	0.9	-55.3
+bd	Concert Bass Drum	ppp	1.0	-56.4
+bd	Concert Bass Drum	ppp	1.1	-57.2
+bd	Concert Bass Drum	ppp	1.2	-56.9
+bd	Concert Bass Drum	ppp	1.3	-58.1
+bd	Concert Bass Drum	ppp	1.4	-58.9
+bd	Concert Bass Drum	ppp	1.5	-58.3
+bd	Concert Bass Drum	ppp	1.6	-60.4
+bd	Concert Bass Drum	ppp	1.7	-60.6
+bd	Concert Bass Drum	ppp	1.8	-60.2
+bd	Concert Bass Drum	ppp	1.9	-61.0
+bd	Concert Bass Drum	ppp	2.0	-60.7
+bd	Concert Bass Drum	ppp	2.1	-61.8
+bd	Concert Bass Drum	ppp	2.2	-62.8
+bd	Concert Bass Drum	ppp	2.3	-63.0
+bd	Concert Bass Drum	ppp	2.4	-62.9
+bd	Concert Bass Drum	ppp	2.5	-63.7
+bd	Concert Bass Drum	ppp	2.6	-63.9
+bd	Concert Bass Drum	ppp	2.7	-65.3
+bd	Concert Bass Drum	ppp	2.8	-65.1
+bd	Concert Bass Drum	ppp	2.9	-65.3
+bd	Concert Bass Drum	ppp	3.0	-65.5
+bd	Concert Bass Drum	ppp	3.1	-67.4
+bd	Concert Bass Drum	ppp	3.2	-69.0
+bd	Concert Bass Drum	ppp	3.3	-68.5
+bd	Concert Bass Drum	ppp	3.4	-120.0
+bd	Concert Bass Drum	ppp	3.5	-120.0
+bd	Concert Bass Drum	ppp	3.6	-120.0
+bd	Concert Bass Drum	ppp	3.7	-120.0
+bd	Concert Bass Drum	ppp	3.8	-120.0
+bd	Concert Bass Drum	ppp	3.9	-120.0
+bd	Concert Bass Drum	pp	0.0	-52.3
+bd	Concert Bass Drum	pp	0.1	-51.5
+bd	Concert Bass Drum	pp	0.2	-51.4
+bd	Concert Bass Drum	pp	0.3	-51.4
+bd	Concert Bass Drum	pp	0.4	-51.7
+bd	Concert Bass Drum	pp	0.5	-52.9
+bd	Concert Bass Drum	pp	0.6	-53.1
+bd	Concert Bass Drum	pp	0.7	-53.4
+bd	Concert Bass Drum	pp	0.8	-54.8
+bd	Concert Bass Drum	pp	0.9	-54.5
+bd	Concert Bass Drum	pp	1.0	-55.6
+bd	Concert Bass Drum	pp	1.1	-56.0
+bd	Concert Bass Drum	pp	1.2	-56.0
+bd	Concert Bass Drum	pp	1.3	-57.4
+bd	Concert Bass Drum	pp	1.4	-58.4
+bd	Concert Bass Drum	pp	1.5	-57.7
+bd	Concert Bass Drum	pp	1.6	-59.2
+bd	Concert Bass Drum	pp	1.7	-59.8
+bd	Concert Bass Drum	pp	1.8	-59.3
+bd	Concert Bass Drum	pp	1.9	-60.3
+bd	Concert Bass Drum	pp	2.0	-60.4
+bd	Concert Bass Drum	pp	2.1	-60.8
+bd	Concert Bass Drum	pp	2.2	-61.3
+bd	Concert Bass Drum	pp	2.3	-61.7
+bd	Concert Bass Drum	pp	2.4	-62.0
+bd	Concert Bass Drum	pp	2.5	-63.6
+bd	Concert Bass Drum	pp	2.6	-63.2
+bd	Concert Bass Drum	pp	2.7	-64.7
+bd	Concert Bass Drum	pp	2.8	-63.6
+bd	Concert Bass Drum	pp	2.9	-64.2
+bd	Concert Bass Drum	pp	3.0	-65.4
+bd	Concert Bass Drum	pp	3.1	-67.1
+bd	Concert Bass Drum	pp	3.2	-67.4
+bd	Concert Bass Drum	pp	3.3	-68.3
+bd	Concert Bass Drum	pp	3.4	-69.7
+bd	Concert Bass Drum	pp	3.5	-120.0
+bd	Concert Bass Drum	pp	3.6	-120.0
+bd	Concert Bass Drum	pp	3.7	-120.0
+bd	Concert Bass Drum	pp	3.8	-120.0
+bd	Concert Bass Drum	pp	3.9	-120.0
+bd	Concert Bass Drum	p	0.0	-52.9
+bd	Concert Bass Drum	p	0.1	-51.9
+bd	Concert Bass Drum	p	0.2	-51.3
+bd	Concert Bass Drum	p	0.3	-51.8
+bd	Concert Bass Drum	p	0.4	-51.7
+bd	Concert Bass Drum	p	0.5	-53.8
+bd	Concert Bass Drum	p	0.6	-53.8
+bd	Concert Bass Drum	p	0.7	-54.1
+bd	Concert Bass Drum	p	0.8	-55.5
+bd	Concert Bass Drum	p	0.9	-55.7
+bd	Concert Bass Drum	p	1.0	-56.2
+bd	Concert Bass Drum	p	1.1	-57.3
+bd	Concert Bass Drum	p	1.2	-57.2
+bd	Concert Bass Drum	p	1.3	-58.1
+bd	Concert Bass Drum	p	1.4	-58.7
+bd	Concert Bass Drum	p	1.5	-58.1
+bd	Concert Bass Drum	p	1.6	-60.2
+bd	Concert Bass Drum	p	1.7	-60.8
+bd	Concert Bass Drum	p	1.8	-60.3
+bd	Concert Bass Drum	p	1.9	-61.3
+bd	Concert Bass Drum	p	2.0	-61.3
+bd	Concert Bass Drum	p	2.1	-61.9
+bd	Concert Bass Drum	p	2.2	-62.9
+bd	Concert Bass Drum	p	2.3	-62.5
+bd	Concert Bass Drum	p	2.4	-63.1
+bd	Concert Bass Drum	p	2.5	-64.2
+bd	Concert Bass Drum	p	2.6	-64.1
+bd	Concert Bass Drum	p	2.7	-65.5
+bd	Concert Bass Drum	p	2.8	-65.2
+bd	Concert Bass Drum	p	2.9	-65.7
+bd	Concert Bass Drum	p	3.0	-66.9
+bd	Concert Bass Drum	p	3.1	-67.5
+bd	Concert Bass Drum	p	3.2	-68.2
+bd	Concert Bass Drum	p	3.3	-120.0
+bd	Concert Bass Drum	p	3.4	-120.0
+bd	Concert Bass Drum	p	3.5	-120.0
+bd	Concert Bass Drum	p	3.6	-120.0
+bd	Concert Bass Drum	p	3.7	-120.0
+bd	Concert Bass Drum	p	3.8	-120.0
+bd	Concert Bass Drum	p	3.9	-120.0
+bd	Concert Bass Drum	mp	0.0	-34.8
+bd	Concert Bass Drum	mp	0.1	-34.7
+bd	Concert Bass Drum	mp	0.2	-38.3
+bd	Concert Bass Drum	mp	0.3	-39.5
+bd	Concert Bass Drum	mp	0.4	-40.1
+bd	Concert Bass Drum	mp	0.5	-41.3
+bd	Concert Bass Drum	mp	0.6	-43.1
+bd	Concert Bass Drum	mp	0.7	-43.2
+bd	Concert Bass Drum	mp	0.8	-44.0
+bd	Concert Bass Drum	mp	0.9	-44.9
+bd	Concert Bass Drum	mp	1.0	-45.4
+bd	Concert Bass Drum	mp	1.1	-45.3
+bd	Concert Bass Drum	mp	1.2	-45.7
+bd	Concert Bass Drum	mp	1.3	-46.3
+bd	Concert Bass Drum	mp	1.4	-47.0
+bd	Concert Bass Drum	mp	1.5	-47.6
+bd	Concert Bass Drum	mp	1.6	-48.7
+bd	Concert Bass Drum	mp	1.7	-48.4
+bd	Concert Bass Drum	mp	1.8	-48.3
+bd	Concert Bass Drum	mp	1.9	-49.5
+bd	Concert Bass Drum	mp	2.0	-50.6
+bd	Concert Bass Drum	mp	2.1	-49.8
+bd	Concert Bass Drum	mp	2.2	-50.0
+bd	Concert Bass Drum	mp	2.3	-51.7
+bd	Concert Bass Drum	mp	2.4	-51.4
+bd	Concert Bass Drum	mp	2.5	-52.4
+bd	Concert Bass Drum	mp	2.6	-52.9
+bd	Concert Bass Drum	mp	2.7	-53.3
+bd	Concert Bass Drum	mp	2.8	-53.4
+bd	Concert Bass Drum	mp	2.9	-54.5
+bd	Concert Bass Drum	mp	3.0	-55.0
+bd	Concert Bass Drum	mp	3.1	-55.3
+bd	Concert Bass Drum	mp	3.2	-56.5
+bd	Concert Bass Drum	mp	3.3	-56.4
+bd	Concert Bass Drum	mp	3.4	-57.2
+bd	Concert Bass Drum	mp	3.5	-59.2
+bd	Concert Bass Drum	mp	3.6	-60.5
+bd	Concert Bass Drum	mp	3.7	-61.3
+bd	Concert Bass Drum	mp	3.8	-62.8
+bd	Concert Bass Drum	mp	3.9	-63.7
+bd	Concert Bass Drum	mf	0.0	-35.9
+bd	Concert Bass Drum	mf	0.1	-35.2
+bd	Concert Bass Drum	mf	0.2	-36.8
+bd	Concert Bass Drum	mf	0.3	-39.6
+bd	Concert Bass Drum	mf	0.4	-40.2
+bd	Concert Bass Drum	mf	0.5	-43.7
+bd	Concert Bass Drum	mf	0.6	-43.3
+bd	Concert Bass Drum	mf	0.7	-46.2
+bd	Concert Bass Drum	mf	0.8	-45.7
+bd	Concert Bass Drum	mf	0.9	-46.8
+bd	Concert Bass Drum	mf	1.0	-48.5
+bd	Concert Bass Drum	mf	1.1	-48.1
+bd	Concert Bass Drum	mf	1.2	-50.3
+bd	Concert Bass Drum	mf	1.3	-49.9
+bd	Concert Bass Drum	mf	1.4	-50.8
+bd	Concert Bass Drum	mf	1.5	-51.0
+bd	Concert Bass Drum	mf	1.6	-52.7
+bd	Concert Bass Drum	mf	1.7	-51.7
+bd	Concert Bass Drum	mf	1.8	-52.7
+bd	Concert Bass Drum	mf	1.9	-52.0
+bd	Concert Bass Drum	mf	2.0	-52.3
+bd	Concert Bass Drum	mf	2.1	-53.4
+bd	Concert Bass Drum	mf	2.2	-53.2
+bd	Concert Bass Drum	mf	2.3	-53.6
+bd	Concert Bass Drum	mf	2.4	-55.0
+bd	Concert Bass Drum	mf	2.5	-55.9
+bd	Concert Bass Drum	mf	2.6	-55.4
+bd	Concert Bass Drum	mf	2.7	-54.9
+bd	Concert Bass Drum	mf	2.8	-55.9
+bd	Concert Bass Drum	mf	2.9	-56.4
+bd	Concert Bass Drum	mf	3.0	-57.1
+bd	Concert Bass Drum	mf	3.1	-57.7
+bd	Concert Bass Drum	mf	3.2	-59.7
+bd	Concert Bass Drum	mf	3.3	-59.6
+bd	Concert Bass Drum	mf	3.4	-60.0
+bd	Concert Bass Drum	mf	3.5	-62.1
+bd	Concert Bass Drum	mf	3.6	-63.2
+bd	Concert Bass Drum	mf	3.7	-64.1
+bd	Concert Bass Drum	mf	3.8	-66.5
+bd	Concert Bass Drum	mf	3.9	-68.0
+bd	Concert Bass Drum	f	0.0	-24.0
+bd	Concert Bass Drum	f	0.1	-25.2
+bd	Concert Bass Drum	f	0.2	-26.8
+bd	Concert Bass Drum	f	0.3	-30.1
+bd	Concert Bass Drum	f	0.4	-33.0
+bd	Concert Bass Drum	f	0.5	-35.5
+bd	Concert Bass Drum	f	0.6	-36.8
+bd	Concert Bass Drum	f	0.7	-38.9
+bd	Concert Bass Drum	f	0.8	-38.0
+bd	Concert Bass Drum	f	0.9	-39.9
+bd	Concert Bass Drum	f	1.0	-40.7
+bd	Concert Bass Drum	f	1.1	-43.4
+bd	Concert Bass Drum	f	1.2	-43.2
+bd	Concert Bass Drum	f	1.3	-45.9
+bd	Concert Bass Drum	f	1.4	-44.9
+bd	Concert Bass Drum	f	1.5	-46.3
+bd	Concert Bass Drum	f	1.6	-47.3
+bd	Concert Bass Drum	f	1.7	-47.9
+bd	Concert Bass Drum	f	1.8	-47.8
+bd	Concert Bass Drum	f	1.9	-48.4
+bd	Concert Bass Drum	f	2.0	-48.5
+bd	Concert Bass Drum	f	2.1	-48.5
+bd	Concert Bass Drum	f	2.2	-50.3
+bd	Concert Bass Drum	f	2.3	-49.5
+bd	Concert Bass Drum	f	2.4	-51.4
+bd	Concert Bass Drum	f	2.5	-52.0
+bd	Concert Bass Drum	f	2.6	-53.5
+bd	Concert Bass Drum	f	2.7	-53.3
+bd	Concert Bass Drum	f	2.8	-52.8
+bd	Concert Bass Drum	f	2.9	-53.3
+bd	Concert Bass Drum	f	3.0	-53.9
+bd	Concert Bass Drum	f	3.1	-55.6
+bd	Concert Bass Drum	f	3.2	-56.0
+bd	Concert Bass Drum	f	3.3	-56.6
+bd	Concert Bass Drum	f	3.4	-57.7
+bd	Concert Bass Drum	f	3.5	-58.9
+bd	Concert Bass Drum	f	3.6	-59.9
+bd	Concert Bass Drum	f	3.7	-61.7
+bd	Concert Bass Drum	f	3.8	-62.9
+bd	Concert Bass Drum	f	3.9	-63.5
+bd	Concert Bass Drum	ff	0.0	-17.8
+bd	Concert Bass Drum	ff	0.1	-18.5
+bd	Concert Bass Drum	ff	0.2	-21.9
+bd	Concert Bass Drum	ff	0.3	-23.8
+bd	Concert Bass Drum	ff	0.4	-25.4
+bd	Concert Bass Drum	ff	0.5	-29.3
+bd	Concert Bass Drum	ff	0.6	-31.8
+bd	Concert Bass Drum	ff	0.7	-33.4
+bd	Concert Bass Drum	ff	0.8	-36.0
+bd	Concert Bass Drum	ff	0.9	-37.8
+bd	Concert Bass Drum	ff	1.0	-39.8
+bd	Concert Bass Drum	ff	1.1	-40.2
+bd	Concert Bass Drum	ff	1.2	-40.4
+bd	Concert Bass Drum	ff	1.3	-42.7
+bd	Concert Bass Drum	ff	1.4	-44.1
+bd	Concert Bass Drum	ff	1.5	-44.6
+bd	Concert Bass Drum	ff	1.6	-45.8
+bd	Concert Bass Drum	ff	1.7	-46.9
+bd	Concert Bass Drum	ff	1.8	-47.1
+bd	Concert Bass Drum	ff	1.9	-49.1
+bd	Concert Bass Drum	ff	2.0	-49.4
+bd	Concert Bass Drum	ff	2.1	-50.0
+bd	Concert Bass Drum	ff	2.2	-50.6
+bd	Concert Bass Drum	ff	2.3	-51.6
+bd	Concert Bass Drum	ff	2.4	-51.7
+bd	Concert Bass Drum	ff	2.5	-51.9
+bd	Concert Bass Drum	ff	2.6	-53.0
+bd	Concert Bass Drum	ff	2.7	-53.6
+bd	Concert Bass Drum	ff	2.8	-54.0
+bd	Concert Bass Drum	ff	2.9	-53.5
+bd	Concert Bass Drum	ff	3.0	-54.2
+bd	Concert Bass Drum	ff	3.1	-55.3
+bd	Concert Bass Drum	ff	3.2	-55.4
+bd	Concert Bass Drum	ff	3.3	-57.0
+bd	Concert Bass Drum	ff	3.4	-58.8
+bd	Concert Bass Drum	ff	3.5	-59.0
+bd	Concert Bass Drum	ff	3.6	-59.9
+bd	Concert Bass Drum	ff	3.7	-60.2
+bd	Concert Bass Drum	ff	3.8	-61.9
+bd	Concert Bass Drum	ff	3.9	-63.4
+bd	Concert Bass Drum	fff	0.0	-17.8
+bd	Concert Bass Drum	fff	0.1	-18.6
+bd	Concert Bass Drum	fff	0.2	-21.9
+bd	Concert Bass Drum	fff	0.3	-24.5
+bd	Concert Bass Drum	fff	0.4	-25.2
+bd	Concert Bass Drum	fff	0.5	-29.5
+bd	Concert Bass Drum	fff	0.6	-31.7
+bd	Concert Bass Drum	fff	0.7	-33.1
+bd	Concert Bass Drum	fff	0.8	-35.5
+bd	Concert Bass Drum	fff	0.9	-37.7
+bd	Concert Bass Drum	fff	1.0	-39.5
+bd	Concert Bass Drum	fff	1.1	-40.9
+bd	Concert Bass Drum	fff	1.2	-40.5
+bd	Concert Bass Drum	fff	1.3	-41.8
+bd	Concert Bass Drum	fff	1.4	-42.5
+bd	Concert Bass Drum	fff	1.5	-45.1
+bd	Concert Bass Drum	fff	1.6	-45.5
+bd	Concert Bass Drum	fff	1.7	-45.3
+bd	Concert Bass Drum	fff	1.8	-46.7
+bd	Concert Bass Drum	fff	1.9	-48.4
+bd	Concert Bass Drum	fff	2.0	-48.8
+bd	Concert Bass Drum	fff	2.1	-49.8
+bd	Concert Bass Drum	fff	2.2	-50.5
+bd	Concert Bass Drum	fff	2.3	-50.3
+bd	Concert Bass Drum	fff	2.4	-51.1
+bd	Concert Bass Drum	fff	2.5	-50.6
+bd	Concert Bass Drum	fff	2.6	-52.3
+bd	Concert Bass Drum	fff	2.7	-52.5
+bd	Concert Bass Drum	fff	2.8	-53.6
+bd	Concert Bass Drum	fff	2.9	-53.1
+bd	Concert Bass Drum	fff	3.0	-53.7
+bd	Concert Bass Drum	fff	3.1	-54.2
+bd	Concert Bass Drum	fff	3.2	-55.3
+bd	Concert Bass Drum	fff	3.3	-56.9
+bd	Concert Bass Drum	fff	3.4	-58.2
+bd	Concert Bass Drum	fff	3.5	-58.7
+bd	Concert Bass Drum	fff	3.6	-59.2
+bd	Concert Bass Drum	fff	3.7	-60.0
+bd	Concert Bass Drum	fff	3.8	-61.7
+bd	Concert Bass Drum	fff	3.9	-63.6

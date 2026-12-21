@@ -1,0 +1,26 @@
+// The setup test: two bars, one instrument from each of the main Muse Sounds libraries.
+// scripts/setup.sh renders each part twice, with Muse Sounds and with MuseScore Basic:
+// identical audio means Muse Sounds did not play that instrument (its library is missing).
+title: Setup test
+composer: score-studio
+key: 0
+time: 4/4
+tempo: 72
+
+part fl   name="Flute" abbr="Fl." sound=wind.flutes.flute inst="Flute" range=c4-c7 program=74
+part hn   name="Horn in F" abbr="Hn." sound=brass.french-horn inst="Horn" trans=-7,-4 range=f2-f5 program=61
+part pno  name="Piano" abbr="Pno." sound=keyboard.piano inst="Piano" staves=2 clef=G,F range=a0-c8 program=1
+part hp   name="Harp" abbr="Hp." sound=pluck.harp inst="Harp" staves=2 clef=G,F range=c1-g7 program=47
+part sop  name="Soprano" abbr="S." sound=voice.soprano inst="Soprano" range=c4-b5 program=53
+part vn1  name="Violins" abbr="Vln." sound=strings.group inst="Violins (section)" range=g3-e7 program=49
+
+section test
+global: T72 |
+fl: !mf e5:h d5:h | c5:w
+hn: !mf g3:w | e3:w
+pno.1: !mf <c4 e4 g4>:w | <c4 e4 g4>:w
+pno.2: !mf c3:w | c3:w
+hp.1: !mf c5:q e5:q g5:q c6:q | R
+hp.2: !mf c3:w | R
+sop: !mf g4:h a4:h | g4:w
+vn1: !mf e4:w | e4:w

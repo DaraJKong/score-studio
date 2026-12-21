@@ -1,0 +1,13 @@
+// Piano technique test: per-note velocity (MusicXML note dynamics) and the sustain pedal
+title: Piano technique test
+composer: tools/calibrate
+key: 0
+time: 4/4
+tempo: 60
+
+part pno  name="Piano" abbr="Pno." sound=keyboard.piano inst="Piano" staves=2 clef=G,F range=a0-c8 program=1
+
+section test
+global: T60 | | | | | |
+pno.1: !mf <c4 e4 g4>:h r:h | <c4 e4 g4>:h r:h | <c4 e4 g4>:h r:h | c4:e e4:e g4:e c5:e r:h | c4:e e4:e g4:e c5:e r:h | R
+pno.2: R | R | R | R | R | R

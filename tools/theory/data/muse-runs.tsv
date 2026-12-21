@@ -1,0 +1,280 @@
+part	instrument	dynamic	technique	single (LUFS)	loudness (LUFS)	gain (dB)
+alt	Alto	pp	run	-47.9	-44.2	+3.7
+alt	Alto	p	run	-41.9	-38.1	+3.8
+alt	Alto	mp	run	-35.8	-32.0	+3.8
+alt	Alto	mf	run	-30.0	-26.1	+3.9
+alt	Alto	f	run	-22.2	-20.0	+2.2
+alt	Alto	ff	run	-17.5	-15.7	+1.8
+alt	Alto	pp	slur	-47.9	-44.1	+3.8
+alt	Alto	p	slur	-41.9	-38.0	+3.9
+alt	Alto	mp	slur	-35.8	-32.2	+3.6
+alt	Alto	mf	slur	-30.0	-26.2	+3.8
+alt	Alto	f	slur	-22.2	-20.1	+2.1
+alt	Alto	ff	slur	-17.5	-15.6	+1.9
+alt	Alto	mp	long	-35.8	-35.2	+0.6
+alt	Alto	mf	long	-30.0	-29.4	+0.6
+bas	Bass	pp	run	-56.8	-47.6	+9.2
+bas	Bass	p	run	-50.5	-41.6	+8.9
+bas	Bass	mp	run	-44.6	-35.6	+9.0
+bas	Bass	mf	run	-38.8	-29.7	+9.1
+bas	Bass	f	run	-25.0	-21.9	+3.1
+bas	Bass	ff	run	-20.2	-17.2	+3.0
+bas	Bass	pp	slur	-56.8	-47.6	+9.2
+bas	Bass	p	slur	-50.5	-41.6	+8.9
+bas	Bass	mp	slur	-44.6	-35.6	+9.0
+bas	Bass	mf	slur	-38.8	-29.8	+9.0
+bas	Bass	f	slur	-25.0	-21.9	+3.1
+bas	Bass	ff	slur	-20.2	-17.3	+2.9
+bas	Bass	mp	long	-44.6	-42.9	+1.7
+bas	Bass	mf	long	-38.8	-37.0	+1.8
+bn	Bassoon	pp	run	-39.6	-43.6	-4.0
+bn	Bassoon	p	run	-36.6	-40.4	-3.8
+bn	Bassoon	mp	run	-42.1	-44.4	-2.3
+bn	Bassoon	mf	run	-35.9	-38.0	-2.1
+bn	Bassoon	f	run	-26.0	-27.8	-1.8
+bn	Bassoon	ff	run	-24.2	-25.9	-1.7
+bn	Bassoon	pp	slur	-39.6	-43.5	-3.9
+bn	Bassoon	p	slur	-36.6	-40.4	-3.8
+bn	Bassoon	mp	slur	-42.1	-44.4	-2.3
+bn	Bassoon	mf	slur	-35.9	-38.0	-2.1
+bn	Bassoon	f	slur	-26.0	-27.7	-1.7
+bn	Bassoon	ff	slur	-24.2	-25.8	-1.6
+bn	Bassoon	mp	long	-42.1	-42.7	-0.6
+bn	Bassoon	mf	long	-35.9	-36.7	-0.8
+cb	Contrabasses (section)	pp	run	-48.8	-47.5	+1.3
+cb	Contrabasses (section)	p	run	-42.7	-41.4	+1.3
+cb	Contrabasses (section)	mp	run	-36.8	-35.4	+1.4
+cb	Contrabasses (section)	mf	run	-34.0	-31.5	+2.5
+cb	Contrabasses (section)	f	run	-29.8	-27.8	+2.0
+cb	Contrabasses (section)	ff	run	-23.9	-23.5	+0.4
+cb	Contrabasses (section)	pp	slur	-48.8	-47.5	+1.3
+cb	Contrabasses (section)	p	slur	-42.7	-41.4	+1.3
+cb	Contrabasses (section)	mp	slur	-36.8	-35.4	+1.4
+cb	Contrabasses (section)	mf	slur	-34.0	-31.4	+2.6
+cb	Contrabasses (section)	f	slur	-29.8	-27.7	+2.1
+cb	Contrabasses (section)	ff	slur	-23.9	-23.4	+0.5
+cb	Contrabasses (section)	mp	long	-36.8	-35.4	+1.4
+cb	Contrabasses (section)	mf	long	-34.0	-33.4	+0.6
+cl	Clarinet	pp	run	-33.5	-33.9	-0.4
+cl	Clarinet	p	run	-30.5	-30.7	-0.2
+cl	Clarinet	mp	run	-36.5	-30.2	+6.3
+cl	Clarinet	mf	run	-26.3	-25.7	+0.6
+cl	Clarinet	f	run	-25.6	-26.0	-0.4
+cl	Clarinet	ff	run	-24.2	-24.7	-0.5
+cl	Clarinet	pp	slur	-33.5	-33.7	-0.2
+cl	Clarinet	p	slur	-30.5	-30.8	-0.3
+cl	Clarinet	mp	slur	-36.5	-29.7	+6.8
+cl	Clarinet	mf	slur	-26.3	-25.3	+1.0
+cl	Clarinet	f	slur	-25.6	-26.0	-0.4
+cl	Clarinet	ff	slur	-24.2	-24.6	-0.4
+cl	Clarinet	mp	long	-36.5	-35.4	+1.1
+cl	Clarinet	mf	long	-26.3	-26.6	-0.3
+fl	Flute	pp	run	-33.4	-28.8	+4.6
+fl	Flute	p	run	-30.5	-25.9	+4.6
+fl	Flute	mp	run	-28.7	-26.9	+1.8
+fl	Flute	mf	run	-22.1	-19.4	+2.7
+fl	Flute	f	run	-24.4	-19.0	+5.4
+fl	Flute	ff	run	-21.4	-16.3	+5.1
+fl	Flute	pp	slur	-33.4	-28.7	+4.7
+fl	Flute	p	slur	-30.5	-25.7	+4.8
+fl	Flute	mp	slur	-28.7	-26.7	+2.0
+fl	Flute	mf	slur	-22.1	-19.6	+2.5
+fl	Flute	f	slur	-24.4	-19.1	+5.3
+fl	Flute	ff	slur	-21.4	-16.5	+4.9
+fl	Flute	mp	long	-28.7	-28.7	+0.0
+fl	Flute	mf	long	-22.1	-22.3	-0.2
+hn1	Horn	pp	run	-38.9	-38.5	+0.4
+hn1	Horn	p	run	-35.9	-35.4	+0.5
+hn1	Horn	mp	run	-30.3	-33.8	-3.5
+hn1	Horn	mf	run	-28.2	-29.4	-1.2
+hn1	Horn	f	run	-28.0	-26.2	+1.8
+hn1	Horn	ff	run	-25.8	-23.5	+2.3
+hn1	Horn	pp	slur	-38.9	-38.4	+0.5
+hn1	Horn	p	slur	-35.9	-35.5	+0.4
+hn1	Horn	mp	slur	-30.3	-33.9	-3.6
+hn1	Horn	mf	slur	-28.2	-29.4	-1.2
+hn1	Horn	f	slur	-28.0	-26.2	+1.8
+hn1	Horn	ff	slur	-25.8	-23.5	+2.3
+hn1	Horn	mp	long	-30.3	-30.1	+0.2
+hn1	Horn	mf	long	-28.2	-27.9	+0.3
+ob	Oboe	pp	run	-40.7	-43.8	-3.1
+ob	Oboe	p	run	-37.3	-40.5	-3.2
+ob	Oboe	mp	run	-31.6	-33.2	-1.6
+ob	Oboe	mf	run	-31.4	-32.4	-1.0
+ob	Oboe	f	run	-27.4	-29.0	-1.6
+ob	Oboe	ff	run	-27.5	-28.2	-0.7
+ob	Oboe	pp	slur	-40.7	-43.7	-3.0
+ob	Oboe	p	slur	-37.3	-40.7	-3.4
+ob	Oboe	mp	slur	-31.6	-33.3	-1.7
+ob	Oboe	mf	slur	-31.4	-32.5	-1.1
+ob	Oboe	f	slur	-27.4	-28.5	-1.1
+ob	Oboe	ff	slur	-27.5	-28.0	-0.5
+ob	Oboe	mp	long	-31.6	-31.4	+0.2
+ob	Oboe	mf	long	-31.4	-31.3	+0.1
+sop	Soprano	pp	run	-42.7	-40.4	+2.3
+sop	Soprano	p	run	-36.8	-34.2	+2.6
+sop	Soprano	mp	run	-30.8	-28.3	+2.5
+sop	Soprano	mf	run	-24.8	-22.4	+2.4
+sop	Soprano	f	run	-28.9	-25.4	+3.5
+sop	Soprano	ff	run	-27.7	-23.3	+4.4
+sop	Soprano	pp	slur	-42.7	-40.3	+2.4
+sop	Soprano	p	slur	-36.8	-34.3	+2.5
+sop	Soprano	mp	slur	-30.8	-28.3	+2.5
+sop	Soprano	mf	slur	-24.8	-22.4	+2.4
+sop	Soprano	f	slur	-28.9	-25.5	+3.4
+sop	Soprano	ff	slur	-27.7	-23.4	+4.3
+sop	Soprano	mp	long	-30.8	-30.0	+0.8
+sop	Soprano	mf	long	-24.8	-24.1	+0.7
+tba	Tuba	pp	run	-39.8	-38.8	+1.0
+tba	Tuba	p	run	-36.8	-35.8	+1.0
+tba	Tuba	mp	run	-34.2	-32.6	+1.6
+tba	Tuba	mf	run	-29.3	-29.0	+0.3
+tba	Tuba	f	run	-25.4	-23.3	+2.1
+tba	Tuba	ff	run	-23.5	-21.9	+1.6
+tba	Tuba	pp	slur	-39.8	-38.7	+1.1
+tba	Tuba	p	slur	-36.8	-35.7	+1.1
+tba	Tuba	mp	slur	-34.2	-32.6	+1.6
+tba	Tuba	mf	slur	-29.3	-28.9	+0.4
+tba	Tuba	f	slur	-25.4	-23.3	+2.1
+tba	Tuba	ff	slur	-23.5	-21.7	+1.8
+tba	Tuba	mp	long	-34.2	-33.9	+0.3
+tba	Tuba	mf	long	-29.3	-29.1	+0.2
+tbn1	Trombone	pp	run	-54.4	-54.8	-0.4
+tbn1	Trombone	p	run	-51.5	-51.8	-0.3
+tbn1	Trombone	mp	run	-47.4	-46.7	+0.7
+tbn1	Trombone	mf	run	-38.0	-38.6	-0.6
+tbn1	Trombone	f	run	-28.8	-27.2	+1.6
+tbn1	Trombone	ff	run	-25.6	-22.5	+3.1
+tbn1	Trombone	pp	slur	-54.4	-54.9	-0.5
+tbn1	Trombone	p	slur	-51.5	-51.8	-0.3
+tbn1	Trombone	mp	slur	-47.4	-47.0	+0.4
+tbn1	Trombone	mf	slur	-38.0	-38.5	-0.5
+tbn1	Trombone	f	slur	-28.8	-26.9	+1.9
+tbn1	Trombone	ff	slur	-25.6	-22.5	+3.1
+tbn1	Trombone	mp	long	-47.4	-46.5	+0.9
+tbn1	Trombone	mf	long	-38.0	-37.3	+0.7
+ten	Tenor	pp	run	-40.1	-37.6	+2.5
+ten	Tenor	p	run	-34.2	-31.6	+2.6
+ten	Tenor	mp	run	-28.1	-25.6	+2.5
+ten	Tenor	mf	run	-22.3	-19.8	+2.5
+ten	Tenor	f	run	-19.9	-17.9	+2.0
+ten	Tenor	ff	run	-15.7	-13.7	+2.0
+ten	Tenor	pp	slur	-40.1	-37.8	+2.3
+ten	Tenor	p	slur	-34.2	-31.6	+2.6
+ten	Tenor	mp	slur	-28.1	-25.6	+2.5
+ten	Tenor	mf	slur	-22.3	-19.7	+2.6
+ten	Tenor	f	slur	-19.9	-17.8	+2.1
+ten	Tenor	ff	slur	-15.7	-13.7	+2.0
+ten	Tenor	mp	long	-28.1	-27.5	+0.6
+ten	Tenor	mf	long	-22.3	-21.9	+0.4
+timp	Timpani	pp	roll	-63.6	-38.8	+24.8
+timp	Timpani	p	roll	-59.5	-32.8	+26.7
+timp	Timpani	mp	roll	-48.5	-32.3	+16.2
+timp	Timpani	mf	roll	-40.5	-28.9	+11.6
+timp	Timpani	f	roll	-28.0	-17.9	+10.1
+timp	Timpani	ff	roll	-22.2	-11.9	+10.3
+tpt	Trumpet	pp	run	-46.4	-44.7	+1.7
+tpt	Trumpet	p	run	-43.4	-41.6	+1.8
+tpt	Trumpet	mp	run	-42.9	-39.9	+3.0
+tpt	Trumpet	mf	run	-34.3	-33.2	+1.1
+tpt	Trumpet	f	run	-25.6	-25.9	-0.3
+tpt	Trumpet	ff	run	-21.9	-23.1	-1.2
+tpt	Trumpet	pp	slur	-46.4	-44.9	+1.5
+tpt	Trumpet	p	slur	-43.4	-41.6	+1.8
+tpt	Trumpet	mp	slur	-42.9	-40.4	+2.5
+tpt	Trumpet	mf	slur	-34.3	-32.8	+1.5
+tpt	Trumpet	f	slur	-25.6	-25.9	-0.3
+tpt	Trumpet	ff	slur	-21.9	-23.0	-1.1
+tpt	Trumpet	mp	long	-42.9	-42.9	+0.0
+tpt	Trumpet	mf	long	-34.3	-35.1	-0.8
+va	Violas (section)	pp	run	-53.3	-51.5	+1.8
+va	Violas (section)	p	run	-47.4	-45.3	+2.1
+va	Violas (section)	mp	run	-41.3	-39.5	+1.8
+va	Violas (section)	mf	run	-34.8	-36.5	-1.7
+va	Violas (section)	f	run	-31.6	-33.6	-2.0
+va	Violas (section)	ff	run	-28.7	-27.9	+0.8
+va	Violas (section)	pp	slur	-53.3	-51.4	+1.9
+va	Violas (section)	p	slur	-47.4	-45.4	+2.0
+va	Violas (section)	mp	slur	-41.3	-39.5	+1.8
+va	Violas (section)	mf	slur	-34.8	-36.5	-1.7
+va	Violas (section)	f	slur	-31.6	-33.6	-2.0
+va	Violas (section)	ff	slur	-28.7	-28.0	+0.7
+va	Violas (section)	mp	long	-41.3	-39.8	+1.5
+va	Violas (section)	mf	long	-34.8	-35.5	-0.7
+vcs	Violoncello	pp	run	-60.1	-46.2	+13.9
+vcs	Violoncello	p	run	-53.8	-40.2	+13.6
+vcs	Violoncello	mp	run	-43.0	-33.5	+9.5
+vcs	Violoncello	mf	run	-35.9	-29.5	+6.4
+vcs	Violoncello	f	run	-28.3	-21.3	+7.0
+vcs	Violoncello	ff	run	-25.9	-18.7	+7.2
+vcs	Violoncello	pp	slur	-60.1	-46.1	+14.0
+vcs	Violoncello	p	slur	-53.8	-40.2	+13.6
+vcs	Violoncello	mp	slur	-43.0	-33.5	+9.5
+vcs	Violoncello	mf	slur	-35.9	-29.4	+6.5
+vcs	Violoncello	f	slur	-28.3	-21.3	+7.0
+vcs	Violoncello	ff	slur	-25.9	-18.7	+7.2
+vcs	Violoncello	mp	long	-43.0	-37.8	+5.2
+vcs	Violoncello	mf	long	-35.9	-32.1	+3.8
+vc	Violoncellos (section)	pp	run	-52.1	-48.7	+3.4
+vc	Violoncellos (section)	p	run	-46.0	-42.7	+3.3
+vc	Violoncellos (section)	mp	run	-40.0	-36.7	+3.3
+vc	Violoncellos (section)	mf	run	-29.8	-28.9	+0.9
+vc	Violoncellos (section)	f	run	-25.1	-24.2	+0.9
+vc	Violoncellos (section)	ff	run	-20.5	-18.9	+1.6
+vc	Violoncellos (section)	pp	slur	-52.1	-48.6	+3.5
+vc	Violoncellos (section)	p	slur	-46.0	-42.7	+3.3
+vc	Violoncellos (section)	mp	slur	-40.0	-36.7	+3.3
+vc	Violoncellos (section)	mf	slur	-29.8	-28.8	+1.0
+vc	Violoncellos (section)	f	slur	-25.1	-24.2	+0.9
+vc	Violoncellos (section)	ff	slur	-20.5	-18.7	+1.8
+vc	Violoncellos (section)	mp	long	-40.0	-39.7	+0.3
+vc	Violoncellos (section)	mf	long	-29.8	-29.6	+0.2
+vn1	Violins (section)	pp	run	-50.7	-46.9	+3.8
+vn1	Violins (section)	p	run	-44.6	-40.7	+3.9
+vn1	Violins (section)	mp	run	-38.6	-34.9	+3.7
+vn1	Violins (section)	mf	run	-30.5	-29.0	+1.5
+vn1	Violins (section)	f	run	-26.7	-25.5	+1.2
+vn1	Violins (section)	ff	run	-22.0	-23.0	-1.0
+vn1	Violins (section)	pp	slur	-50.7	-46.8	+3.9
+vn1	Violins (section)	p	slur	-44.6	-40.8	+3.8
+vn1	Violins (section)	mp	slur	-38.6	-34.9	+3.7
+vn1	Violins (section)	mf	slur	-30.5	-29.1	+1.4
+vn1	Violins (section)	f	slur	-26.7	-25.4	+1.3
+vn1	Violins (section)	ff	slur	-22.0	-23.0	-1.0
+vn1	Violins (section)	mp	long	-38.6	-37.3	+1.3
+vn1	Violins (section)	mf	long	-30.5	-30.2	+0.3
+vns	Violin	pp	run	-52.5	-46.8	+5.7
+vns	Violin	p	run	-46.4	-40.7	+5.7
+vns	Violin	mp	run	-37.4	-34.2	+3.2
+vns	Violin	mf	run	-32.9	-32.6	+0.3
+vns	Violin	f	run	-29.0	-29.0	+0.0
+vns	Violin	ff	run	-26.8	-27.3	-0.5
+vns	Violin	pp	slur	-52.5	-46.8	+5.7
+vns	Violin	p	slur	-46.4	-40.8	+5.6
+vns	Violin	mp	slur	-37.4	-34.3	+3.1
+vns	Violin	mf	slur	-32.9	-32.6	+0.3
+vns	Violin	f	slur	-29.0	-28.9	+0.1
+vns	Violin	ff	slur	-26.8	-27.3	-0.5
+vns	Violin	mp	long	-37.4	-37.6	-0.2
+vns	Violin	mf	long	-32.9	-33.3	-0.4
+tko	Taiko	pp	accent	-37.0	-31.3	+5.7
+tko	Taiko	pp	roll	-41.2	-39.5	+1.7
+tko	Taiko	mf	accent	-20.7	-14.7	+6.0
+tko	Taiko	mf	roll	-23.4	-19.2	+4.2
+tko	Taiko	ff	accent	-12.4	-8.1	+4.3
+tko	Taiko	ff	roll	-16.5	-13.2	+3.3
+timp	Timpani	pp	accent	-62.8	-62.5	+0.3
+timp	Timpani	mf	accent	-36.2	-35.0	+1.2
+timp	Timpani	ff	accent	-18.1	-17.7	+0.4
+tamb	Tambourine	pp	accent	-51.0	-45.2	+5.8
+tamb	Tambourine	pp	roll	-53.1	-51.0	+2.1
+tamb	Tambourine	mf	accent	-31.1	-25.2	+5.9
+tamb	Tambourine	mf	roll	-33.8	-29.4	+4.4
+tamb	Tambourine	ff	accent	-28.6	-22.5	+6.1
+tamb	Tambourine	ff	roll	-33.1	-20.9	+12.2
+bd	Concert Bass Drum	pp	accent	-52.5	-46.8	+5.7
+bd	Concert Bass Drum	pp	roll	-56.4	-47.8	+8.6
+bd	Concert Bass Drum	mf	accent	-36.6	-30.8	+5.8
+bd	Concert Bass Drum	mf	roll	-44.5	-33.6	+10.9
+bd	Concert Bass Drum	ff	accent	-23.4	-17.6	+5.8
+bd	Concert Bass Drum	ff	roll	-25.8	-21.1	+4.7

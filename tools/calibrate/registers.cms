@@ -1,0 +1,66 @@
+// Register calibration: every pitched instrument plays five notes across its range, each at pp,
+// mf and ff (3 s each, 1 s apart). The middle note is the one dynamics.cms measures, so the
+// two tables meet there. tools/calibrate/run.sh renders it with Muse Sounds and measures each
+// note into tools/theory/data/muse-registers.tsv, which tools/theory uses to estimate a part's
+// level at its own pitch.
+title: Register calibration
+composer: tools/calibrate
+key: 0
+time: 4/4
+tempo: 60
+
+part fl   name="Flute" abbr="Fl." sound=wind.flutes.flute inst="Flute" range=c4-c7 program=74
+part ob   name="Oboe" abbr="Ob." sound=wind.reed.oboe inst="Oboe" range=bb3-g6 program=69
+part cl   name="Clarinet in Bb" abbr="Cl." sound=wind.reed.clarinet.bflat inst="Clarinet" trans=-2,-1 range=d3-bb6 program=72
+part bn   name="Bassoon" abbr="Bsn." sound=wind.reed.bassoon inst="Bassoon" clef=F range=bb1-eb5 program=71
+// the bells top out at F5: Muse Sounds plays nothing above it, though MuseScore's range goes to G5
+part tb   name="Tubular Bells" abbr="T.B." sound=pitched-percussion.tubular-bells inst="Tubular Bells" range=c4-g5
+part timp name="Timpani" abbr="Timp." sound=drum.timpani inst="Timpani" clef=F range=d2-c4 program=48
+part hn1  name="Horn in F 1" abbr="Hn. 1" sound=brass.french-horn inst="Horn" trans=-7,-4 range=f2-f5 program=61
+part tpt  name="Trumpet in Bb" abbr="Tpt." sound=brass.trumpet.bflat inst="Trumpet" trans=-2,-1 range=e3-d6 program=57
+part tbn1 name="Trombone 1" abbr="Tbn. 1" sound=brass.trombone inst="Trombone" clef=F range=e2-bb4 program=58
+part tba  name="Tuba" abbr="Tba." sound=brass.tuba inst="Tuba" clef=F range=d1-f3 program=59
+part pno  name="Piano" abbr="Pno." sound=keyboard.piano inst="Piano" staves=2 clef=G,F range=a0-c8 program=1
+part cel  name="Celesta" abbr="Cel." sound=keyboard.celesta inst="Celesta" staves=2 clef=G,G trans=12,7 range=c4-c8 program=9
+part hp   name="Harp" abbr="Hp." sound=pluck.harp inst="Harp" staves=2 clef=G,F range=c1-g7 program=47
+part sop  name="Soprano" abbr="S." sound=voice.soprano inst="Soprano" range=c4-b5 program=53
+part alt  name="Alto" abbr="A." sound=voice.alto inst="Alto" range=f3-d5 program=53
+part ten  name="Tenor" abbr="T." sound=voice.tenor inst="Tenor" clef=G8 range=c3-a4 program=53
+part bas  name="Bass" abbr="B." sound=voice.bass inst="Bass" clef=F range=e2-d4 program=53
+part vns  name="Violin" abbr="Vn. solo" sound=strings.violin inst="Violin" range=g3-e7 program=41
+part vcs  name="Violoncello" abbr="Vc. solo" sound=strings.cello inst="Violoncello" clef=C4 range=c2-a5 program=43
+part vn1  name="Violins 1" abbr="Vln. 1" sound=strings.group inst="Violins (section)" range=g3-e7 program=49
+part va   name="Violas" abbr="Vla." sound=strings.group inst="Violas (section)" clef=C3 range=c3-e6 program=49
+part vc   name="Violoncellos" abbr="Vc." sound=strings.group inst="Violoncellos (section)" clef=F range=c2-a5 program=49
+part cb   name="Contrabasses" abbr="Cb." sound=strings.group inst="Contrabasses (section)" clef=F trans=-12,-7 range=c1-g3 program=49
+part gtr  name="Classical Guitar" abbr="Gtr." sound=pluck.guitar.nylon-string inst="Classical Guitar" clef=G8 range=e2-b5 program=25
+
+section registers
+global: T60 | | | | | | | | | | | | | |
+fl: !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp b4:h. r:q | !mf b4:h. r:q | !ff b4:h. r:q | !pp a5:h. r:q | !mf a5:h. r:q | !ff a5:h. r:q | !pp d6:h. r:q | !mf d6:h. r:q | !ff d6:h. r:q | !pp g6:h. r:q | !mf g6:h. r:q | !ff g6:h. r:q
+ob: !pp c4:h. r:q | !mf c4:h. r:q | !ff c4:h. r:q | !pp e4:h. r:q | !mf e4:h. r:q | !ff e4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp f5:h. r:q | !mf f5:h. r:q | !ff f5:h. r:q | !pp d6:h. r:q | !mf d6:h. r:q | !ff d6:h. r:q
+cl: !pp e3:h. r:q | !mf e3:h. r:q | !ff e3:h. r:q | !pp c4:h. r:q | !mf c4:h. r:q | !ff c4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp g5:h. r:q | !mf g5:h. r:q | !ff g5:h. r:q | !pp f6:h. r:q | !mf f6:h. r:q | !ff f6:h. r:q
+bn: !pp c2:h. r:q | !mf c2:h. r:q | !ff c2:h. r:q | !pp bb2:h. r:q | !mf bb2:h. r:q | !ff bb2:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp eb4:h. r:q | !mf eb4:h. r:q | !ff eb4:h. r:q | !pp g4:h. r:q | !mf g4:h. r:q | !ff g4:h. r:q
+tb: !pp c4:h. r:q | !mf c4:h. r:q | !ff c4:h. r:q | !pp f4:h. r:q | !mf f4:h. r:q | !ff f4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp d5:h. r:q | !mf d5:h. r:q | !ff d5:h. r:q | !pp f5:h. r:q | !mf f5:h. r:q | !ff f5:h. r:q
+timp: !pp e2:h. r:q | !mf e2:h. r:q | !ff e2:h. r:q | !pp a2:h. r:q | !mf a2:h. r:q | !ff a2:h. r:q | !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp bb3:h. r:q | !mf bb3:h. r:q | !ff bb3:h. r:q
+hn1: !pp g2:h. r:q | !mf g2:h. r:q | !ff g2:h. r:q | !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp e4:h. r:q | !mf e4:h. r:q | !ff e4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q
+tpt: !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp d5:h. r:q | !mf d5:h. r:q | !ff d5:h. r:q | !pp g5:h. r:q | !mf g5:h. r:q | !ff g5:h. r:q
+tbn1: !pp f2:h. r:q | !mf f2:h. r:q | !ff f2:h. r:q | !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp e4:h. r:q | !mf e4:h. r:q | !ff e4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q
+tba: !pp f1:h. r:q | !mf f1:h. r:q | !ff f1:h. r:q | !pp c2:h. r:q | !mf c2:h. r:q | !ff c2:h. r:q | !pp a2:h. r:q | !mf a2:h. r:q | !ff a2:h. r:q | !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp f3:h. r:q | !mf f3:h. r:q | !ff f3:h. r:q
+pno.1: !pp a1:h. r:q | !mf a1:h. r:q | !ff a1:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp a6:h. r:q | !mf a6:h. r:q | !ff a6:h. r:q | !pp a7:h. r:q | !mf a7:h. r:q | !ff a7:h. r:q
+pno.2: R | R | R | R | R | R | R | R | R | R | R | R | R | R | R
+cel.1: !pp c4:h. r:q | !mf c4:h. r:q | !ff c4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp a5:h. r:q | !mf a5:h. r:q | !ff a5:h. r:q | !pp a6:h. r:q | !mf a6:h. r:q | !ff a6:h. r:q | !pp a7:h. r:q | !mf a7:h. r:q | !ff a7:h. r:q
+cel.2: R | R | R | R | R | R | R | R | R | R | R | R | R | R | R
+hp.1: !pp c2:h. r:q | !mf c2:h. r:q | !ff c2:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp a5:h. r:q | !mf a5:h. r:q | !ff a5:h. r:q | !pp a6:h. r:q | !mf a6:h. r:q | !ff a6:h. r:q
+hp.2: R | R | R | R | R | R | R | R | R | R | R | R | R | R | R
+sop: !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp g4:h. r:q | !mf g4:h. r:q | !ff g4:h. r:q | !pp d5:h. r:q | !mf d5:h. r:q | !ff d5:h. r:q | !pp g5:h. r:q | !mf g5:h. r:q | !ff g5:h. r:q | !pp a5:h. r:q | !mf a5:h. r:q | !ff a5:h. r:q
+alt: !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp c5:h. r:q | !mf c5:h. r:q | !ff c5:h. r:q | !pp d5:h. r:q | !mf d5:h. r:q | !ff d5:h. r:q
+ten: !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp g4:h. r:q | !mf g4:h. r:q | !ff g4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q
+bas: !pp f2:h. r:q | !mf f2:h. r:q | !ff f2:h. r:q | !pp a2:h. r:q | !mf a2:h. r:q | !ff a2:h. r:q | !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp c4:h. r:q | !mf c4:h. r:q | !ff c4:h. r:q
+vns: !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp a5:h. r:q | !mf a5:h. r:q | !ff a5:h. r:q | !pp a6:h. r:q | !mf a6:h. r:q | !ff a6:h. r:q
+vcs: !pp c2:h. r:q | !mf c2:h. r:q | !ff c2:h. r:q | !pp g2:h. r:q | !mf g2:h. r:q | !ff g2:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp e5:h. r:q | !mf e5:h. r:q | !ff e5:h. r:q
+vn1: !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp a5:h. r:q | !mf a5:h. r:q | !ff a5:h. r:q | !pp a6:h. r:q | !mf a6:h. r:q | !ff a6:h. r:q
+va: !pp c3:h. r:q | !mf c3:h. r:q | !ff c3:h. r:q | !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q | !pp d4:h. r:q | !mf d4:h. r:q | !ff d4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q | !pp e5:h. r:q | !mf e5:h. r:q | !ff e5:h. r:q
+vc: !pp c2:h. r:q | !mf c2:h. r:q | !ff c2:h. r:q | !pp g2:h. r:q | !mf g2:h. r:q | !ff g2:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp e4:h. r:q | !mf e4:h. r:q | !ff e4:h. r:q | !pp a4:h. r:q | !mf a4:h. r:q | !ff a4:h. r:q
+cb: !pp e1:h. r:q | !mf e1:h. r:q | !ff e1:h. r:q | !pp bb1:h. r:q | !mf bb1:h. r:q | !ff bb1:h. r:q | !pp a2:h. r:q | !mf a2:h. r:q | !ff a2:h. r:q | !pp d3:h. r:q | !mf d3:h. r:q | !ff d3:h. r:q | !pp g3:h. r:q | !mf g3:h. r:q | !ff g3:h. r:q
+gtr: !pp e2:h. r:q | !mf e2:h. r:q | !ff e2:h. r:q | !pp b2:h. r:q | !mf b2:h. r:q | !ff b2:h. r:q | !pp a3:h. r:q | !mf a3:h. r:q | !ff a3:h. r:q | !pp e4:h. r:q | !mf e4:h. r:q | !ff e4:h. r:q | !pp e5:h. r:q | !mf e5:h. r:q | !ff e5:h. r:q

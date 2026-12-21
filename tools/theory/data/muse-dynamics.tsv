@@ -1,0 +1,217 @@
+part	instrument	dynamic	loudness (LUFS)	peak (dBFS)	centroid (Hz)	attack loudness (LUFS)	attack centroid (Hz)
+alt	Alto	ppp	-53.9	-47.3	677	-58.7	496
+alt	Alto	pp	-47.7	-40.4	680	-52.7	498
+alt	Alto	p	-41.6	-34.6	679	-46.8	500
+alt	Alto	mp	-35.6	-29.8	679	-40.7	496
+alt	Alto	mf	-29.8	-25.1	672	-34.7	493
+alt	Alto	f	-22.4	-16.0	988	-32.1	897
+alt	Alto	ff	-17.7	-11.1	1008	-27.8	997
+alt	Alto	fff	-16.6	-10.5	1010	-26.8	990
+bas	Bass	ppp	-62.7	-55.5	315	-68.9	198
+bas	Bass	pp	-56.6	-49.6	316	-62.9	199
+bas	Bass	p	-50.5	-43.1	316	-56.9	199
+bas	Bass	mp	-44.5	-37.0	313	-50.9	199
+bas	Bass	mf	-38.6	-31.4	316	-45.0	198
+bas	Bass	f	-24.8	-16.3	823	-32.4	660
+bas	Bass	ff	-20.0	-11.9	833	-27.6	671
+bas	Bass	fff	-18.9	-11.1	835	-26.5	667
+bd	Concert Bass Drum	ppp	-57.0	-42.3	36	-52.3	60
+bd	Concert Bass Drum	pp	-56.4	-41.4	35	-51.9	57
+bd	Concert Bass Drum	p	-57.0	-42.2	38	-52.3	61
+bd	Concert Bass Drum	mp	-44.4	-26.6	49	-35.1	75
+bd	Concert Bass Drum	mf	-44.5	-28.0	61	-35.7	75
+bd	Concert Bass Drum	f	-33.2	-16.9	107	-24.7	103
+bd	Concert Bass Drum	ff	-25.8	-10.8	136	-18.5	126
+bd	Concert Bass Drum	fff	-26.3	-11.3	134	-18.5	123
+bn	Bassoon	ppp	-42.7	-40.5	552	-49.7	485
+bn	Bassoon	pp	-39.9	-37.6	550	-46.8	491
+bn	Bassoon	p	-36.9	-34.3	556	-43.7	491
+bn	Bassoon	mp	-42.2	-39.7	600	-48.9	513
+bn	Bassoon	mf	-36.2	-34.5	595	-42.7	503
+bn	Bassoon	f	-26.1	-25.1	526	-28.8	516
+bn	Bassoon	ff	-24.4	-23.6	523	-27.5	514
+bn	Bassoon	fff	-23.9	-23.1	525	-27.5	516
+cb	Contrabasses (section)	ppp	-54.9	-47.9	146	-60.8	133
+cb	Contrabasses (section)	pp	-48.9	-42.2	147	-54.7	133
+cb	Contrabasses (section)	p	-42.8	-36.3	146	-48.6	132
+cb	Contrabasses (section)	mp	-36.7	-30.5	146	-42.5	130
+cb	Contrabasses (section)	mf	-34.2	-27.5	180	-44.6	173
+cb	Contrabasses (section)	f	-29.9	-24.2	245	-36.9	243
+cb	Contrabasses (section)	ff	-23.9	-18.1	269	-28.1	230
+cb	Contrabasses (section)	fff	-22.4	-16.6	267	-26.5	228
+cel	Celesta	ppp	-67.0	-61.9	838	-62.5	750
+cel	Celesta	pp	-67.0	-61.4	837	-61.9	755
+cel	Celesta	p	-66.1	-61.4	837	-62.1	762
+cel	Celesta	mp	-46.1	-41.7	880	-39.1	878
+cel	Celesta	mf	-38.8	-35.8	881	-32.7	880
+cel	Celesta	f	-32.1	-31.8	882	-26.8	883
+cel	Celesta	ff	-32.1	-31.6	881	-26.5	882
+cel	Celesta	fff	-32.2	-30.4	881	-26.0	882
+cl	Clarinet	ppp	-36.5	-35.0	446	-42.9	443
+cl	Clarinet	pp	-33.5	-31.9	446	-39.5	444
+cl	Clarinet	p	-30.5	-28.6	446	-36.5	443
+cl	Clarinet	mp	-36.5	-33.9	493	-38.0	483
+cl	Clarinet	mf	-26.5	-23.4	517	-27.3	503
+cl	Clarinet	f	-25.7	-22.8	654	-25.2	562
+cl	Clarinet	ff	-24.4	-21.6	676	-23.3	581
+cl	Clarinet	fff	-24.0	-20.8	679	-23.1	610
+fl	Flute	ppp	-36.4	-36.0	929	-40.3	937
+fl	Flute	pp	-33.4	-32.8	924	-37.4	934
+fl	Flute	p	-30.4	-29.4	929	-34.0	944
+fl	Flute	mp	-28.7	-26.6	899	-31.5	914
+fl	Flute	mf	-22.0	-19.5	894	-25.1	902
+fl	Flute	f	-24.4	-20.7	936	-26.5	920
+fl	Flute	ff	-21.4	-17.3	941	-23.4	930
+fl	Flute	fff	-20.7	-16.8	940	-22.8	926
+gtr	Classical Guitar	ppp	-57.1	-41.5	283	-51.8	275
+gtr	Classical Guitar	pp	-49.2	-35.5	310	-44.6	303
+gtr	Classical Guitar	p	-42.7	-29.4	235	-36.4	226
+gtr	Classical Guitar	mp	-39.7	-23.7	288	-33.8	287
+gtr	Classical Guitar	mf	-32.7	-20.6	312	-28.6	309
+gtr	Classical Guitar	f	-29.9	-20.0	242	-25.6	227
+gtr	Classical Guitar	ff	-30.8	-17.5	290	-26.4	308
+gtr	Classical Guitar	fff	-29.2	-17.7	315	-25.5	321
+hn1	Horn	ppp	-41.8	-38.5	286	-46.9	243
+hn1	Horn	pp	-38.6	-35.3	290	-43.7	240
+hn1	Horn	p	-35.5	-31.6	294	-40.6	240
+hn1	Horn	mp	-29.9	-29.4	373	-36.0	281
+hn1	Horn	mf	-27.9	-27.2	484	-34.2	363
+hn1	Horn	f	-28.2	-24.0	520	-31.7	360
+hn1	Horn	ff	-26.0	-21.4	625	-30.3	396
+hn1	Horn	fff	-25.4	-20.5	658	-30.0	397
+hp	Harp	ppp	-64.3	-49.8	656	-60.2	752
+hp	Harp	pp	-58.5	-45.6	452	-53.2	468
+hp	Harp	p	-63.0	-47.3	668	-57.3	791
+hp	Harp	mp	-54.8	-41.5	453	-48.7	468
+hp	Harp	mf	-42.8	-30.5	441	-35.9	443
+hp	Harp	f	-33.6	-18.2	446	-25.8	449
+hp	Harp	ff	-30.7	-11.8	460	-21.5	465
+hp	Harp	fff	-31.1	-13.2	460	-22.3	466
+ob	Oboe	ppp	-44.2	-39.6	1187	-46.4	1181
+ob	Oboe	pp	-40.7	-34.8	1199	-42.7	1189
+ob	Oboe	p	-37.4	-31.6	1207	-38.8	1217
+ob	Oboe	mp	-31.8	-28.2	1200	-35.2	1217
+ob	Oboe	mf	-31.5	-28.3	1184	-35.4	1141
+ob	Oboe	f	-27.3	-22.0	1235	-29.1	1199
+ob	Oboe	ff	-27.4	-22.2	1268	-29.9	1130
+ob	Oboe	fff	-27.6	-22.8	1248	-29.5	1108
+pno	Piano	ppp	-59.8	-44.7	594	-51.7	616
+pno	Piano	pp	-53.3	-37.7	618	-45.1	654
+pno	Piano	p	-47.6	-31.8	637	-39.3	692
+pno	Piano	mp	-42.1	-25.8	641	-33.5	722
+pno	Piano	mf	-35.9	-19.5	639	-27.4	752
+pno	Piano	f	-32.6	-15.7	643	-24.2	776
+pno	Piano	ff	-30.3	-13.2	659	-22.1	814
+pno	Piano	fff	-29.8	-12.7	648	-21.7	796
+sop	Soprano	ppp	-48.2	-41.1	797	-58.0	666
+sop	Soprano	pp	-42.3	-35.4	794	-52.0	667
+sop	Soprano	p	-36.3	-30.1	791	-46.1	671
+sop	Soprano	mp	-30.4	-23.2	789	-40.0	674
+sop	Soprano	mf	-24.4	-16.9	798	-34.2	678
+sop	Soprano	f	-28.4	-22.1	798	-37.3	660
+sop	Soprano	ff	-27.6	-20.8	845	-35.6	663
+sop	Soprano	fff	-26.8	-20.3	853	-34.5	653
+tamb	Tambourine	ppp	-59.2	-41.1	6620	-54.6	6810
+tamb	Tambourine	pp	-53.1	-35.8	7255	-48.5	7409
+tamb	Tambourine	p	-48.7	-29.9	6512	-42.5	6654
+tamb	Tambourine	mp	-41.0	-23.3	7132	-35.2	7167
+tamb	Tambourine	mf	-33.8	-17.5	7159	-27.8	7173
+tamb	Tambourine	f	-33.9	-13.5	7478	-27.9	7570
+tamb	Tambourine	ff	-33.1	-11.9	7085	-26.0	7186
+tamb	Tambourine	fff	-30.5	-11.1	7119	-23.4	7235
+tba	Tuba	ppp	-42.9	-40.4	214	-45.4	145
+tba	Tuba	pp	-39.9	-37.4	214	-42.3	145
+tba	Tuba	p	-36.9	-34.3	215	-39.3	144
+tba	Tuba	mp	-34.2	-28.5	240	-36.2	198
+tba	Tuba	mf	-29.3	-23.2	250	-31.5	215
+tba	Tuba	f	-25.8	-19.0	299	-27.1	251
+tba	Tuba	ff	-23.6	-16.4	311	-25.1	269
+tba	Tuba	fff	-22.9	-15.5	316	-24.4	275
+tbn1	Trombone	ppp	-57.1	-52.1	422	-58.0	270
+tbn1	Trombone	pp	-54.2	-49.3	422	-54.9	269
+tbn1	Trombone	p	-51.4	-46.3	427	-52.0	273
+tbn1	Trombone	mp	-47.0	-43.4	438	-48.7	375
+tbn1	Trombone	mf	-37.6	-33.7	467	-39.8	390
+tbn1	Trombone	f	-29.0	-24.4	716	-32.0	862
+tbn1	Trombone	ff	-25.7	-20.8	917	-28.7	1046
+tbn1	Trombone	fff	-24.7	-19.9	966	-28.0	1102
+tb	Tubular Bells	ppp	-120.0	-71.6	1161	-120.0	1084
+tb	Tubular Bells	pp	-65.7	-63.5	1189	-66.4	1154
+tb	Tubular Bells	p	-65.0	-59.4	1129	-62.6	1066
+tb	Tubular Bells	mp	-58.2	-51.7	1170	-54.4	1160
+tb	Tubular Bells	mf	-37.7	-28.9	1374	-31.9	1577
+tb	Tubular Bells	f	-26.0	-16.9	1498	-19.7	1816
+tb	Tubular Bells	ff	-24.5	-16.2	1460	-17.4	1824
+tb	Tubular Bells	fff	-24.2	-14.7	1479	-17.5	1851
+ten	Tenor	ppp	-46.2	-40.3	633	-54.0	621
+ten	Tenor	pp	-40.2	-34.8	634	-48.0	620
+ten	Tenor	p	-34.4	-29.0	632	-42.0	622
+ten	Tenor	mp	-28.5	-23.0	636	-36.0	622
+ten	Tenor	mf	-22.6	-16.3	642	-30.1	622
+ten	Tenor	f	-19.7	-12.7	921	-27.7	794
+ten	Tenor	ff	-15.5	-7.6	983	-23.6	830
+ten	Tenor	fff	-14.5	-7.7	992	-22.6	821
+timp	Timpani	ppp	-66.5	-56.0	156	-64.7	148
+timp	Timpani	pp	-63.8	-51.3	145	-60.2	143
+timp	Timpani	p	-61.7	-47.1	144	-55.7	143
+timp	Timpani	mp	-51.0	-35.0	161	-43.9	150
+timp	Timpani	mf	-42.7	-25.9	177	-34.7	161
+timp	Timpani	f	-28.6	-11.7	188	-21.1	168
+timp	Timpani	ff	-22.0	-5.3	199	-14.5	184
+timp	Timpani	fff	-22.3	-5.6	204	-14.8	188
+tko	Taiko	ppp	-40.8	-28.0	153	-32.8	159
+tko	Taiko	pp	-41.2	-27.6	152	-32.8	157
+tko	Taiko	p	-40.4	-26.0	154	-32.0	159
+tko	Taiko	mp	-31.8	-16.3	122	-23.2	123
+tko	Taiko	mf	-23.4	-9.3	122	-15.7	125
+tko	Taiko	f	-17.8	-3.9	117	-10.1	115
+tko	Taiko	ff	-16.5	-1.6	109	-8.1	104
+tko	Taiko	fff	-16.1	-1.1	105	-7.6	100
+tpt	Trumpet	ppp	-49.4	-44.8	681	-50.6	623
+tpt	Trumpet	pp	-46.4	-43.3	678	-47.2	636
+tpt	Trumpet	p	-43.4	-39.9	683	-44.0	643
+tpt	Trumpet	mp	-43.0	-38.6	803	-43.0	1040
+tpt	Trumpet	mf	-34.8	-29.9	887	-34.9	1051
+tpt	Trumpet	f	-25.5	-19.8	1065	-30.3	1341
+tpt	Trumpet	ff	-22.1	-16.3	1148	-26.9	1404
+tpt	Trumpet	fff	-21.3	-16.8	1166	-25.7	1442
+va	Violas (section)	ppp	-59.4	-52.0	431	-120.0	408
+va	Violas (section)	pp	-53.4	-45.9	430	-66.1	412
+va	Violas (section)	p	-47.3	-39.8	433	-60.1	413
+va	Violas (section)	mp	-41.2	-34.5	431	-54.0	408
+va	Violas (section)	mf	-35.0	-27.7	499	-44.5	531
+va	Violas (section)	f	-31.7	-25.2	550	-39.6	497
+va	Violas (section)	ff	-28.7	-21.6	665	-37.2	672
+va	Violas (section)	fff	-27.2	-20.1	673	-36.0	774
+vcs	Violoncello	ppp	-65.9	-60.3	509	-120.0	444
+vcs	Violoncello	pp	-60.0	-53.7	511	-120.0	426
+vcs	Violoncello	p	-54.0	-47.9	505	-65.8	427
+vcs	Violoncello	mp	-42.5	-37.6	451	-52.6	483
+vcs	Violoncello	mf	-35.4	-30.1	410	-45.9	438
+vcs	Violoncello	f	-28.5	-23.3	431	-33.9	424
+vcs	Violoncello	ff	-26.0	-21.3	418	-31.4	412
+vcs	Violoncello	fff	-25.3	-20.5	412	-30.6	387
+vc	Violoncellos (section)	ppp	-58.1	-52.3	465	-67.3	437
+vc	Violoncellos (section)	pp	-52.1	-46.7	464	-61.1	436
+vc	Violoncellos (section)	p	-46.1	-40.5	473	-55.0	429
+vc	Violoncellos (section)	mp	-40.0	-34.0	488	-49.0	425
+vc	Violoncellos (section)	mf	-29.9	-25.7	603	-37.7	510
+vc	Violoncellos (section)	f	-25.0	-19.0	540	-32.9	453
+vc	Violoncellos (section)	ff	-20.4	-14.4	536	-26.9	532
+vc	Violoncellos (section)	fff	-19.0	-13.1	557	-25.3	557
+vn1	Violins (section)	ppp	-56.6	-52.1	615	-63.6	572
+vn1	Violins (section)	pp	-50.6	-45.3	619	-57.9	590
+vn1	Violins (section)	p	-44.4	-40.2	612	-51.9	583
+vn1	Violins (section)	mp	-38.3	-34.1	612	-45.8	587
+vn1	Violins (section)	mf	-30.3	-25.2	571	-37.2	629
+vn1	Violins (section)	f	-26.4	-21.0	576	-34.4	682
+vn1	Violins (section)	ff	-22.2	-16.1	559	-32.1	634
+vn1	Violins (section)	fff	-20.6	-13.9	557	-30.4	598
+vns	Violin	ppp	-58.2	-54.7	2042	-60.8	1787
+vns	Violin	pp	-52.1	-49.4	1999	-53.2	1643
+vns	Violin	p	-46.1	-43.5	1962	-45.6	1468
+vns	Violin	mp	-37.7	-37.0	1832	-36.9	1841
+vns	Violin	mf	-33.1	-32.1	2047	-33.7	1935
+vns	Violin	f	-29.1	-27.2	1955	-30.0	2210
+vns	Violin	ff	-26.7	-25.1	2066	-26.1	2062
+vns	Violin	fff	-26.1	-24.0	1986	-25.3	2259

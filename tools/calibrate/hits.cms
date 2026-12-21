@@ -1,0 +1,164 @@
+// Hits: how loud Muse Sounds' drums are in patterns. The bass drum, the tambourine, the taiko and
+// the timpani (on D3) play, at pp, mf and ff in turn, seven patterns, each a bar of rest and then
+// two bars: halves, quarters, eighths and sixteenths, quarters with accents, quarters written as
+// eighths with rests, and a roll. Each pattern is a section of its own, starting with its rest so
+// that no section ends just before a louder one, so tools/theory's estimate of this score can be
+// checked against `musan balance` on its stems. tools/calibrate/run.sh measures the accents and
+// rolls into tools/theory/data/muse-runs.tsv; see tools/calibrate/README.md (Hits).
+title: Hits
+composer: tools/calibrate
+key: 0
+time: 4/4
+tempo: 70
+
+part tko  name="Taiko" abbr="Tko." sound=drum.taiko inst="Taiko" clef=perc unpitched=88
+part timp name="Timpani" abbr="Timp." sound=drum.timpani inst="Timpani" clef=F range=d2-c4 program=48
+part tamb name="Tambourine" abbr="Tamb." sound=drum.tambourine inst="Tambourine" clef=perc unpitched=55
+part bd   name="Bass Drum" abbr="B.D." sound=drum.bass-drum inst="Concert Bass Drum" clef=perc unpitched=37
+
+section pp_halves
+global: T70 | |
+bd: R | !pp b4:h b4:h | b4:h b4:h
+tamb: R | !pp b4:h b4:h | b4:h b4:h
+tko: R | !pp b4:h b4:h | b4:h b4:h
+timp: R | !pp d3:h d3:h | d3:h d3:h
+
+section pp_quarters
+global: T70 | |
+bd: R | !pp b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+tamb: R | !pp b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+tko: R | !pp b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+timp: R | !pp d3:q d3:q d3:q d3:q | d3:q d3:q d3:q d3:q
+
+section pp_eighths
+global: T70 | |
+bd: R | !pp b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+tamb: R | !pp b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+tko: R | !pp b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+timp: R | !pp d3:e d3:e d3:e d3:e d3:e d3:e d3:e d3:e | d3:e d3:e d3:e d3:e d3:e d3:e d3:e d3:e
+
+section pp_sixteenths
+global: T70 | |
+bd: R | !pp b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+tamb: R | !pp b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+tko: R | !pp b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+timp: R | !pp d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s | d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s
+
+section pp_accents
+global: T70 | |
+bd: R | !pp b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+tamb: R | !pp b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+tko: R | !pp b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+timp: R | !pp d3:q@a d3:q@a d3:q@a d3:q@a | d3:q@a d3:q@a d3:q@a d3:q@a
+
+section pp_short
+global: T70 | |
+bd: R | !pp b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+tamb: R | !pp b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+tko: R | !pp b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+timp: R | !pp d3:e r:e d3:e r:e d3:e r:e d3:e r:e | d3:e r:e d3:e r:e d3:e r:e d3:e r:e
+
+section pp_rolls
+global: T70 | |
+bd: R | !pp b4:w~@3 | b4:w@3
+tamb: R | !pp b4:w~@3 | b4:w@3
+tko: R | !pp b4:w~@3 | b4:w@3
+timp: R | !pp d3:w~@3 | d3:w@3
+
+section mf_halves
+global: T70 | |
+bd: R | !mf b4:h b4:h | b4:h b4:h
+tamb: R | !mf b4:h b4:h | b4:h b4:h
+tko: R | !mf b4:h b4:h | b4:h b4:h
+timp: R | !mf d3:h d3:h | d3:h d3:h
+
+section mf_quarters
+global: T70 | |
+bd: R | !mf b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+tamb: R | !mf b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+tko: R | !mf b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+timp: R | !mf d3:q d3:q d3:q d3:q | d3:q d3:q d3:q d3:q
+
+section mf_eighths
+global: T70 | |
+bd: R | !mf b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+tamb: R | !mf b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+tko: R | !mf b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+timp: R | !mf d3:e d3:e d3:e d3:e d3:e d3:e d3:e d3:e | d3:e d3:e d3:e d3:e d3:e d3:e d3:e d3:e
+
+section mf_sixteenths
+global: T70 | |
+bd: R | !mf b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+tamb: R | !mf b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+tko: R | !mf b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+timp: R | !mf d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s | d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s
+
+section mf_accents
+global: T70 | |
+bd: R | !mf b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+tamb: R | !mf b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+tko: R | !mf b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+timp: R | !mf d3:q@a d3:q@a d3:q@a d3:q@a | d3:q@a d3:q@a d3:q@a d3:q@a
+
+section mf_short
+global: T70 | |
+bd: R | !mf b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+tamb: R | !mf b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+tko: R | !mf b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+timp: R | !mf d3:e r:e d3:e r:e d3:e r:e d3:e r:e | d3:e r:e d3:e r:e d3:e r:e d3:e r:e
+
+section mf_rolls
+global: T70 | |
+bd: R | !mf b4:w~@3 | b4:w@3
+tamb: R | !mf b4:w~@3 | b4:w@3
+tko: R | !mf b4:w~@3 | b4:w@3
+timp: R | !mf d3:w~@3 | d3:w@3
+
+section ff_halves
+global: T70 | |
+bd: R | !ff b4:h b4:h | b4:h b4:h
+tamb: R | !ff b4:h b4:h | b4:h b4:h
+tko: R | !ff b4:h b4:h | b4:h b4:h
+timp: R | !ff d3:h d3:h | d3:h d3:h
+
+section ff_quarters
+global: T70 | |
+bd: R | !ff b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+tamb: R | !ff b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+tko: R | !ff b4:q b4:q b4:q b4:q | b4:q b4:q b4:q b4:q
+timp: R | !ff d3:q d3:q d3:q d3:q | d3:q d3:q d3:q d3:q
+
+section ff_eighths
+global: T70 | |
+bd: R | !ff b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+tamb: R | !ff b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+tko: R | !ff b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e | b4:e b4:e b4:e b4:e b4:e b4:e b4:e b4:e
+timp: R | !ff d3:e d3:e d3:e d3:e d3:e d3:e d3:e d3:e | d3:e d3:e d3:e d3:e d3:e d3:e d3:e d3:e
+
+section ff_sixteenths
+global: T70 | |
+bd: R | !ff b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+tamb: R | !ff b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+tko: R | !ff b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s | b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s b4:s
+timp: R | !ff d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s | d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s d3:s
+
+section ff_accents
+global: T70 | |
+bd: R | !ff b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+tamb: R | !ff b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+tko: R | !ff b4:q@a b4:q@a b4:q@a b4:q@a | b4:q@a b4:q@a b4:q@a b4:q@a
+timp: R | !ff d3:q@a d3:q@a d3:q@a d3:q@a | d3:q@a d3:q@a d3:q@a d3:q@a
+
+section ff_short
+global: T70 | |
+bd: R | !ff b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+tamb: R | !ff b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+tko: R | !ff b4:e r:e b4:e r:e b4:e r:e b4:e r:e | b4:e r:e b4:e r:e b4:e r:e b4:e r:e
+timp: R | !ff d3:e r:e d3:e r:e d3:e r:e d3:e r:e | d3:e r:e d3:e r:e d3:e r:e d3:e r:e
+
+section ff_rolls
+global: T70 | |
+bd: R | !ff b4:w~@3 | b4:w@3
+tamb: R | !ff b4:w~@3 | b4:w@3
+tko: R | !ff b4:w~@3 | b4:w@3
+timp: R | !ff d3:w~@3 | d3:w@3

@@ -1,0 +1,7 @@
+# Build products and renders: the studio builds and renders into $SCORE_STUDIO_HOME, but a build or render made
+# inside this folder by hand stays out of git.
+target/
+*.AppImage
+*.wav
+*.mp3
+*.log

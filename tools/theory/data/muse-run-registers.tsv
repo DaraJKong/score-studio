@@ -1,0 +1,286 @@
+part	instrument	note	midi	reference	dynamic	loudness (LUFS)	technique
+alt	Alto	g3	55	no	pp	-52.9	run
+alt	Alto	d4	62	no	pp	-49.6	run
+alt	Alto	a4	69	yes	pp	-44.0	run
+alt	Alto	c5	72	no	pp	-39.3	run
+alt	Alto	d5	74	no	pp	-39.3	run
+alt	Alto	g3	55	no	mf	-35.0	run
+alt	Alto	d4	62	no	mf	-31.8	run
+alt	Alto	a4	69	yes	mf	-26.1	run
+alt	Alto	c5	72	no	mf	-21.4	run
+alt	Alto	d5	74	no	mf	-21.4	run
+alt	Alto	g3	55	no	ff	-28.3	run
+alt	Alto	d4	62	no	ff	-23.9	run
+alt	Alto	a4	69	yes	ff	-15.5	run
+alt	Alto	c5	72	no	ff	-13.9	run
+alt	Alto	d5	74	no	ff	-14.0	run
+bas	Bass	f2	41	no	pp	-53.6	run
+bas	Bass	a2	45	no	pp	-51.1	run
+bas	Bass	d3	50	yes	pp	-47.7	run
+bas	Bass	g3	55	no	pp	-46.5	run
+bas	Bass	c4	60	no	pp	-38.3	run
+bas	Bass	f2	41	no	mf	-35.6	run
+bas	Bass	a2	45	no	mf	-33.1	run
+bas	Bass	d3	50	yes	mf	-29.7	run
+bas	Bass	g3	55	no	mf	-28.6	run
+bas	Bass	c4	60	no	mf	-20.3	run
+bas	Bass	f2	41	no	ff	-23.4	run
+bas	Bass	a2	45	no	ff	-19.2	run
+bas	Bass	d3	50	yes	ff	-17.2	run
+bas	Bass	g3	55	no	ff	-16.2	run
+bas	Bass	c4	60	no	ff	-9.6	run
+bn	Bassoon	c2	36	no	pp	-44.4	run
+bn	Bassoon	bb2	46	no	pp	-45.7	run
+bn	Bassoon	a3	57	yes	pp	-43.5	run
+bn	Bassoon	eb4	63	no	pp	-41.3	run
+bn	Bassoon	g4	67	no	pp	-42.7	run
+bn	Bassoon	c2	36	no	mf	-41.7	run
+bn	Bassoon	bb2	46	no	mf	-42.2	run
+bn	Bassoon	a3	57	yes	mf	-38.0	run
+bn	Bassoon	eb4	63	no	mf	-38.0	run
+bn	Bassoon	g4	67	no	mf	-37.0	run
+bn	Bassoon	c2	36	no	ff	-30.3	run
+bn	Bassoon	bb2	46	no	ff	-30.2	run
+bn	Bassoon	a3	57	yes	ff	-25.8	run
+bn	Bassoon	eb4	63	no	ff	-28.9	run
+bn	Bassoon	g4	67	no	ff	-23.6	run
+cb	Contrabasses (section)	e1	28	no	pp	-45.8	run
+cb	Contrabasses (section)	bb1	34	no	pp	-44.3	run
+cb	Contrabasses (section)	a2	45	yes	pp	-47.5	run
+cb	Contrabasses (section)	d3	50	no	pp	-45.7	run
+cb	Contrabasses (section)	g3	55	no	pp	-43.7	run
+cb	Contrabasses (section)	e1	28	no	mf	-28.9	run
+cb	Contrabasses (section)	bb1	34	no	mf	-27.6	run
+cb	Contrabasses (section)	a2	45	yes	mf	-31.4	run
+cb	Contrabasses (section)	d3	50	no	mf	-31.8	run
+cb	Contrabasses (section)	g3	55	no	mf	-28.1	run
+cb	Contrabasses (section)	e1	28	no	ff	-20.4	run
+cb	Contrabasses (section)	bb1	34	no	ff	-17.9	run
+cb	Contrabasses (section)	a2	45	yes	ff	-23.4	run
+cb	Contrabasses (section)	d3	50	no	ff	-19.4	run
+cb	Contrabasses (section)	g3	55	no	ff	-18.9	run
+cl	Clarinet	e3	52	no	pp	-41.6	run
+cl	Clarinet	c4	60	no	pp	-38.4	run
+cl	Clarinet	a4	69	yes	pp	-33.7	run
+cl	Clarinet	g5	79	no	pp	-35.9	run
+cl	Clarinet	f6	89	no	pp	-25.6	run
+cl	Clarinet	e3	52	no	mf	-30.4	run
+cl	Clarinet	c4	60	no	mf	-32.8	run
+cl	Clarinet	a4	69	yes	mf	-25.5	run
+cl	Clarinet	g5	79	no	mf	-27.4	run
+cl	Clarinet	f6	89	no	mf	-18.5	run
+cl	Clarinet	e3	52	no	ff	-30.1	run
+cl	Clarinet	c4	60	no	ff	-25.8	run
+cl	Clarinet	a4	69	yes	ff	-24.5	run
+cl	Clarinet	g5	79	no	ff	-22.3	run
+cl	Clarinet	f6	89	no	ff	-19.5	run
+fl	Flute	d4	62	no	pp	-44.6	run
+fl	Flute	b4	71	no	pp	-36.2	run
+fl	Flute	a5	81	yes	pp	-28.5	run
+fl	Flute	d6	86	no	pp	-31.1	run
+fl	Flute	g6	91	no	pp	-23.7	run
+fl	Flute	d4	62	no	mf	-34.4	run
+fl	Flute	b4	71	no	mf	-28.3	run
+fl	Flute	a5	81	yes	mf	-19.5	run
+fl	Flute	d6	86	no	mf	-21.4	run
+fl	Flute	g6	91	no	mf	-16.4	run
+fl	Flute	d4	62	no	ff	-27.8	run
+fl	Flute	b4	71	no	ff	-20.3	run
+fl	Flute	a5	81	yes	ff	-16.3	run
+fl	Flute	d6	86	no	ff	-14.9	run
+fl	Flute	g6	91	no	ff	-11.9	run
+hn1	Horn	g2	43	no	pp	-45.3	run
+hn1	Horn	d3	50	no	pp	-44.3	run
+hn1	Horn	a3	57	yes	pp	-38.5	run
+hn1	Horn	e4	64	no	pp	-38.9	run
+hn1	Horn	a4	69	no	pp	-35.8	run
+hn1	Horn	g2	43	no	mf	-34.2	run
+hn1	Horn	d3	50	no	mf	-31.2	run
+hn1	Horn	a3	57	yes	mf	-29.3	run
+hn1	Horn	e4	64	no	mf	-28.5	run
+hn1	Horn	a4	69	no	mf	-24.5	run
+hn1	Horn	g2	43	no	ff	-28.4	run
+hn1	Horn	d3	50	no	ff	-24.8	run
+hn1	Horn	a3	57	yes	ff	-23.7	run
+hn1	Horn	e4	64	no	ff	-21.2	run
+hn1	Horn	a4	69	no	ff	-17.9	run
+ob	Oboe	c4	60	no	pp	-43.6	run
+ob	Oboe	e4	64	no	pp	-44.9	run
+ob	Oboe	a4	69	yes	pp	-43.8	run
+ob	Oboe	f5	77	no	pp	-43.1	run
+ob	Oboe	d6	86	no	pp	-40.7	run
+ob	Oboe	c4	60	no	mf	-34.0	run
+ob	Oboe	e4	64	no	mf	-32.8	run
+ob	Oboe	a4	69	yes	mf	-32.6	run
+ob	Oboe	f5	77	no	mf	-32.0	run
+ob	Oboe	d6	86	no	mf	-27.1	run
+ob	Oboe	c4	60	no	ff	-25.1	run
+ob	Oboe	e4	64	no	ff	-23.8	run
+ob	Oboe	a4	69	yes	ff	-28.1	run
+ob	Oboe	f5	77	no	ff	-23.2	run
+ob	Oboe	d6	86	no	ff	-21.3	run
+sop	Soprano	d4	62	no	pp	-59.2	run
+sop	Soprano	g4	67	no	pp	-54.2	run
+sop	Soprano	d5	74	yes	pp	-40.2	run
+sop	Soprano	g5	79	no	pp	-31.8	run
+sop	Soprano	a5	81	no	pp	-30.7	run
+sop	Soprano	d4	62	no	mf	-41.2	run
+sop	Soprano	g4	67	no	mf	-36.4	run
+sop	Soprano	d5	74	yes	mf	-22.4	run
+sop	Soprano	g5	79	no	mf	-13.9	run
+sop	Soprano	a5	81	no	mf	-12.8	run
+sop	Soprano	d4	62	no	ff	-33.7	run
+sop	Soprano	g4	67	no	ff	-27.6	run
+sop	Soprano	d5	74	yes	ff	-23.3	run
+sop	Soprano	g5	79	no	ff	-15.1	run
+sop	Soprano	a5	81	no	ff	-15.0	run
+tba	Tuba	f1	29	no	pp	-39.3	run
+tba	Tuba	c2	36	no	pp	-37.2	run
+tba	Tuba	a2	45	yes	pp	-38.8	run
+tba	Tuba	d3	50	no	pp	-34.1	run
+tba	Tuba	f3	53	no	pp	-35.4	run
+tba	Tuba	f1	29	no	mf	-28.8	run
+tba	Tuba	c2	36	no	mf	-27.0	run
+tba	Tuba	a2	45	yes	mf	-29.0	run
+tba	Tuba	d3	50	no	mf	-21.6	run
+tba	Tuba	f3	53	no	mf	-23.4	run
+tba	Tuba	f1	29	no	ff	-23.2	run
+tba	Tuba	c2	36	no	ff	-21.2	run
+tba	Tuba	a2	45	yes	ff	-21.8	run
+tba	Tuba	d3	50	no	ff	-20.7	run
+tba	Tuba	f3	53	no	ff	-20.3	run
+tbn1	Trombone	f2	41	no	pp	-59.7	run
+tbn1	Trombone	d3	50	no	pp	-60.8	run
+tbn1	Trombone	a3	57	yes	pp	-55.2	run
+tbn1	Trombone	e4	64	no	pp	-50.8	run
+tbn1	Trombone	a4	69	no	pp	-50.0	run
+tbn1	Trombone	f2	41	no	mf	-45.5	run
+tbn1	Trombone	d3	50	no	mf	-43.4	run
+tbn1	Trombone	a3	57	yes	mf	-38.4	run
+tbn1	Trombone	e4	64	no	mf	-33.6	run
+tbn1	Trombone	a4	69	no	mf	-36.5	run
+tbn1	Trombone	f2	41	no	ff	-31.1	run
+tbn1	Trombone	d3	50	no	ff	-25.7	run
+tbn1	Trombone	a3	57	yes	ff	-22.6	run
+tbn1	Trombone	e4	64	no	ff	-21.6	run
+tbn1	Trombone	a4	69	no	ff	-20.6	run
+ten	Tenor	d3	50	no	pp	-50.2	run
+ten	Tenor	g3	55	no	pp	-44.9	run
+ten	Tenor	d4	62	yes	pp	-37.7	run
+ten	Tenor	g4	67	no	pp	-36.6	run
+ten	Tenor	a4	69	no	pp	-37.9	run
+ten	Tenor	d3	50	no	mf	-32.2	run
+ten	Tenor	g3	55	no	mf	-27.0	run
+ten	Tenor	d4	62	yes	mf	-19.8	run
+ten	Tenor	g4	67	no	mf	-18.7	run
+ten	Tenor	a4	69	no	mf	-19.9	run
+ten	Tenor	d3	50	no	ff	-25.1	run
+ten	Tenor	g3	55	no	ff	-21.4	run
+ten	Tenor	d4	62	yes	ff	-13.7	run
+ten	Tenor	g4	67	no	ff	-8.5	run
+ten	Tenor	a4	69	no	ff	-8.5	run
+timp	Timpani	e2	40	no	pp	-44.3	roll
+timp	Timpani	a2	45	no	pp	-42.2	roll
+timp	Timpani	d3	50	yes	pp	-38.8	roll
+timp	Timpani	g3	55	no	pp	-37.5	roll
+timp	Timpani	bb3	58	no	pp	-44.3	roll
+timp	Timpani	e2	40	no	mf	-28.2	roll
+timp	Timpani	a2	45	no	mf	-28.7	roll
+timp	Timpani	d3	50	yes	mf	-29.0	roll
+timp	Timpani	g3	55	no	mf	-24.3	roll
+timp	Timpani	bb3	58	no	mf	-24.6	roll
+timp	Timpani	e2	40	no	ff	-13.3	roll
+timp	Timpani	a2	45	no	ff	-11.9	roll
+timp	Timpani	d3	50	yes	ff	-11.8	roll
+timp	Timpani	g3	55	no	ff	-10.3	roll
+timp	Timpani	bb3	58	no	ff	-9.8	roll
+tpt	Trumpet	g3	55	no	pp	-57.6	run
+tpt	Trumpet	d4	62	no	pp	-50.2	run
+tpt	Trumpet	a4	69	yes	pp	-44.6	run
+tpt	Trumpet	d5	74	no	pp	-40.9	run
+tpt	Trumpet	g5	79	no	pp	-41.3	run
+tpt	Trumpet	g3	55	no	mf	-42.6	run
+tpt	Trumpet	d4	62	no	mf	-38.6	run
+tpt	Trumpet	a4	69	yes	mf	-32.8	run
+tpt	Trumpet	d5	74	no	mf	-30.1	run
+tpt	Trumpet	g5	79	no	mf	-27.3	run
+tpt	Trumpet	g3	55	no	ff	-32.1	run
+tpt	Trumpet	d4	62	no	ff	-27.5	run
+tpt	Trumpet	a4	69	yes	ff	-22.9	run
+tpt	Trumpet	d5	74	no	ff	-23.2	run
+tpt	Trumpet	g5	79	no	ff	-22.4	run
+va	Violas (section)	c3	48	no	pp	-50.2	run
+va	Violas (section)	g3	55	no	pp	-43.8	run
+va	Violas (section)	d4	62	yes	pp	-51.6	run
+va	Violas (section)	a4	69	no	pp	-52.1	run
+va	Violas (section)	e5	76	no	pp	-49.3	run
+va	Violas (section)	c3	48	no	mf	-32.4	run
+va	Violas (section)	g3	55	no	mf	-28.9	run
+va	Violas (section)	d4	62	yes	mf	-36.5	run
+va	Violas (section)	a4	69	no	mf	-35.7	run
+va	Violas (section)	e5	76	no	mf	-34.4	run
+va	Violas (section)	c3	48	no	ff	-25.7	run
+va	Violas (section)	g3	55	no	ff	-20.7	run
+va	Violas (section)	d4	62	yes	ff	-27.9	run
+va	Violas (section)	a4	69	no	ff	-27.9	run
+va	Violas (section)	e5	76	no	ff	-28.6	run
+vcs	Violoncello	c2	36	no	pp	-45.8	run
+vcs	Violoncello	g2	43	no	pp	-45.5	run
+vcs	Violoncello	a3	57	yes	pp	-46.2	run
+vcs	Violoncello	a4	69	no	pp	-50.4	run
+vcs	Violoncello	e5	76	no	pp	-50.1	run
+vcs	Violoncello	c2	36	no	mf	-25.6	run
+vcs	Violoncello	g2	43	no	mf	-23.2	run
+vcs	Violoncello	a3	57	yes	mf	-29.5	run
+vcs	Violoncello	a4	69	no	mf	-27.7	run
+vcs	Violoncello	e5	76	no	mf	-27.8	run
+vcs	Violoncello	c2	36	no	ff	-14.3	run
+vcs	Violoncello	g2	43	no	ff	-14.1	run
+vcs	Violoncello	a3	57	yes	ff	-18.8	run
+vcs	Violoncello	a4	69	no	ff	-18.2	run
+vcs	Violoncello	e5	76	no	ff	-19.3	run
+vc	Violoncellos (section)	c2	36	no	pp	-48.8	run
+vc	Violoncellos (section)	g2	43	no	pp	-47.3	run
+vc	Violoncellos (section)	a3	57	yes	pp	-48.7	run
+vc	Violoncellos (section)	e4	64	no	pp	-46.7	run
+vc	Violoncellos (section)	a4	69	no	pp	-48.1	run
+vc	Violoncellos (section)	c2	36	no	mf	-27.1	run
+vc	Violoncellos (section)	g2	43	no	mf	-27.1	run
+vc	Violoncellos (section)	a3	57	yes	mf	-28.8	run
+vc	Violoncellos (section)	e4	64	no	mf	-26.7	run
+vc	Violoncellos (section)	a4	69	no	mf	-28.5	run
+vc	Violoncellos (section)	c2	36	no	ff	-18.5	run
+vc	Violoncellos (section)	g2	43	no	ff	-18.3	run
+vc	Violoncellos (section)	a3	57	yes	ff	-18.8	run
+vc	Violoncellos (section)	e4	64	no	ff	-16.2	run
+vc	Violoncellos (section)	a4	69	no	ff	-19.4	run
+vn1	Violins (section)	g3	55	no	pp	-47.6	run
+vn1	Violins (section)	d4	62	no	pp	-46.9	run
+vn1	Violins (section)	a4	69	yes	pp	-46.8	run
+vn1	Violins (section)	a5	81	no	pp	-50.4	run
+vn1	Violins (section)	a6	93	no	pp	-41.0	run
+vn1	Violins (section)	g3	55	no	mf	-30.1	run
+vn1	Violins (section)	d4	62	no	mf	-29.5	run
+vn1	Violins (section)	a4	69	yes	mf	-29.1	run
+vn1	Violins (section)	a5	81	no	mf	-30.9	run
+vn1	Violins (section)	a6	93	no	mf	-22.2	run
+vn1	Violins (section)	g3	55	no	ff	-23.5	run
+vn1	Violins (section)	d4	62	no	ff	-20.5	run
+vn1	Violins (section)	a4	69	yes	ff	-23.0	run
+vn1	Violins (section)	a5	81	no	ff	-25.2	run
+vn1	Violins (section)	a6	93	no	ff	-17.6	run
+vns	Violin	g3	55	no	pp	-44.6	run
+vns	Violin	d4	62	no	pp	-42.9	run
+vns	Violin	a4	69	yes	pp	-46.8	run
+vns	Violin	a5	81	no	pp	-46.3	run
+vns	Violin	a6	93	no	pp	-45.4	run
+vns	Violin	g3	55	no	mf	-32.3	run
+vns	Violin	d4	62	no	mf	-30.8	run
+vns	Violin	a4	69	yes	mf	-32.6	run
+vns	Violin	a5	81	no	mf	-29.2	run
+vns	Violin	a6	93	no	mf	-30.0	run
+vns	Violin	g3	55	no	ff	-26.4	run
+vns	Violin	d4	62	no	ff	-24.8	run
+vns	Violin	a4	69	yes	ff	-27.4	run
+vns	Violin	a5	81	no	ff	-22.3	run
+vns	Violin	a6	93	no	ff	-20.0	run

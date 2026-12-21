@@ -1,0 +1,13 @@
+[package]
+name = "theory"
+version = "0.1.0"
+edition = "2021"
+description = "Score-based theory and orchestration checker for MusicXML (harmony, voice leading, idiom, form, balance)"
+
+[dependencies]
+hound = "3.5"
+png = "0.18"
+roxmltree = "0.21"
+
+[profile.release]
+opt-level = 3

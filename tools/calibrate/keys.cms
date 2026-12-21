@@ -1,0 +1,288 @@
+// Keys: how loud Muse Sounds' piano, celesta, harp and guitar are when their notes are cut by a
+// damper, or held by the pedal. Each plays, at pp, mf and ff in turn, nine patterns, each a bar of
+// rest and then two bars: eighths, quarters, halves and wholes on A4 without pedal, eighths with
+// the pedal down, an arpeggio (D5 A5 E5 A5 F5 A5 E5 A5) without pedal and with the pedal changed
+// every bar, quarter-note chords (A4 C#5 E5), and quarters in octaves low in the range. The pedal
+// is the piano's and the celesta's only. Each pattern is a section of its own, starting with its
+// rest, so tools/theory's estimate of this score can be checked against `musan balance` on its
+// stems: see tools/calibrate/README.md (Keys).
+title: Keys
+composer: tools/calibrate
+key: 0
+time: 4/4
+tempo: 70
+
+part pno  name="Piano" abbr="Pno." sound=keyboard.piano inst="Piano" staves=2 clef=G,F range=a0-c8 program=1
+part cel  name="Celesta" abbr="Cel." sound=keyboard.celesta inst="Celesta" staves=2 clef=G,G trans=12,7 range=c4-c8 program=9
+part hp   name="Harp" abbr="Hp." sound=pluck.harp inst="Harp" staves=2 clef=G,F range=c1-g7 program=47
+part gtr  name="Classical Guitar" abbr="Gtr." sound=pluck.guitar.nylon-string inst="Classical Guitar" clef=G8 range=e2-b5 program=25
+
+section pp_eighths
+global: T70 | |
+pno.1: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+pno.2: R | R | R
+cel.1: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+cel.2: R | R | R
+hp.1: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+hp.2: R | R | R
+gtr: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+
+section pp_quarters
+global: T70 | |
+pno.1: R | !pp a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+pno.2: R | R | R
+cel.1: R | !pp a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+cel.2: R | R | R
+hp.1: R | !pp a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+hp.2: R | R | R
+gtr: R | !pp a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+
+section pp_halves
+global: T70 | |
+pno.1: R | !pp a4:h a4:h | a4:h a4:h
+pno.2: R | R | R
+cel.1: R | !pp a4:h a4:h | a4:h a4:h
+cel.2: R | R | R
+hp.1: R | !pp a4:h a4:h | a4:h a4:h
+hp.2: R | R | R
+gtr: R | !pp a4:h a4:h | a4:h a4:h
+
+section pp_wholes
+global: T70 | |
+pno.1: R | !pp a4:w | a4:w
+pno.2: R | R | R
+cel.1: R | !pp a4:w | a4:w
+cel.2: R | R | R
+hp.1: R | !pp a4:w | a4:w
+hp.2: R | R | R
+gtr: R | !pp a4:w | a4:w
+
+section pp_eighths_pedal
+global: T70 | |
+pno.1: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+pno.2: R | !ped r:w | r:h. !ped* r:q
+cel.1: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+cel.2: R | !ped r:w | r:h. !ped* r:q
+hp.1: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+hp.2: R | R | R
+gtr: R | !pp a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+
+section pp_arpeggio
+global: T70 | |
+pno.1: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+pno.2: R | R | R
+cel.1: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+cel.2: R | R | R
+hp.1: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+hp.2: R | R | R
+gtr: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+
+section pp_arpeggio_pedal
+global: T70 | |
+pno.1: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+pno.2: R | !ped r:w | !ped^ r:h. !ped* r:q
+cel.1: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+cel.2: R | !ped r:w | !ped^ r:h. !ped* r:q
+hp.1: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+hp.2: R | R | R
+gtr: R | !pp d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+
+section pp_chords
+global: T70 | |
+pno.1: R | !pp <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+pno.2: R | R | R
+cel.1: R | !pp <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+cel.2: R | R | R
+hp.1: R | !pp <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+hp.2: R | R | R
+gtr: R | !pp <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+
+section pp_octaves
+global: T70 | |
+pno.1: R | !pp <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q | <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q
+pno.2: R | R | R
+cel.1: R | !pp <c4 c5>:q <c4 c5>:q <c4 c5>:q <c4 c5>:q | <c4 c5>:q <c4 c5>:q <c4 c5>:q <c4 c5>:q
+cel.2: R | R | R
+hp.1: R | !pp <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q | <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q
+hp.2: R | R | R
+gtr: R | !pp <e2 e3>:q <e2 e3>:q <e2 e3>:q <e2 e3>:q | <e2 e3>:q <e2 e3>:q <e2 e3>:q <e2 e3>:q
+
+section mf_eighths
+global: T70 | |
+pno.1: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+pno.2: R | R | R
+cel.1: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+cel.2: R | R | R
+hp.1: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+hp.2: R | R | R
+gtr: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+
+section mf_quarters
+global: T70 | |
+pno.1: R | !mf a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+pno.2: R | R | R
+cel.1: R | !mf a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+cel.2: R | R | R
+hp.1: R | !mf a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+hp.2: R | R | R
+gtr: R | !mf a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+
+section mf_halves
+global: T70 | |
+pno.1: R | !mf a4:h a4:h | a4:h a4:h
+pno.2: R | R | R
+cel.1: R | !mf a4:h a4:h | a4:h a4:h
+cel.2: R | R | R
+hp.1: R | !mf a4:h a4:h | a4:h a4:h
+hp.2: R | R | R
+gtr: R | !mf a4:h a4:h | a4:h a4:h
+
+section mf_wholes
+global: T70 | |
+pno.1: R | !mf a4:w | a4:w
+pno.2: R | R | R
+cel.1: R | !mf a4:w | a4:w
+cel.2: R | R | R
+hp.1: R | !mf a4:w | a4:w
+hp.2: R | R | R
+gtr: R | !mf a4:w | a4:w
+
+section mf_eighths_pedal
+global: T70 | |
+pno.1: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+pno.2: R | !ped r:w | r:h. !ped* r:q
+cel.1: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+cel.2: R | !ped r:w | r:h. !ped* r:q
+hp.1: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+hp.2: R | R | R
+gtr: R | !mf a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+
+section mf_arpeggio
+global: T70 | |
+pno.1: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+pno.2: R | R | R
+cel.1: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+cel.2: R | R | R
+hp.1: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+hp.2: R | R | R
+gtr: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+
+section mf_arpeggio_pedal
+global: T70 | |
+pno.1: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+pno.2: R | !ped r:w | !ped^ r:h. !ped* r:q
+cel.1: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+cel.2: R | !ped r:w | !ped^ r:h. !ped* r:q
+hp.1: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+hp.2: R | R | R
+gtr: R | !mf d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+
+section mf_chords
+global: T70 | |
+pno.1: R | !mf <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+pno.2: R | R | R
+cel.1: R | !mf <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+cel.2: R | R | R
+hp.1: R | !mf <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+hp.2: R | R | R
+gtr: R | !mf <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+
+section mf_octaves
+global: T70 | |
+pno.1: R | !mf <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q | <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q
+pno.2: R | R | R
+cel.1: R | !mf <c4 c5>:q <c4 c5>:q <c4 c5>:q <c4 c5>:q | <c4 c5>:q <c4 c5>:q <c4 c5>:q <c4 c5>:q
+cel.2: R | R | R
+hp.1: R | !mf <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q | <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q
+hp.2: R | R | R
+gtr: R | !mf <e2 e3>:q <e2 e3>:q <e2 e3>:q <e2 e3>:q | <e2 e3>:q <e2 e3>:q <e2 e3>:q <e2 e3>:q
+
+section ff_eighths
+global: T70 | |
+pno.1: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+pno.2: R | R | R
+cel.1: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+cel.2: R | R | R
+hp.1: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+hp.2: R | R | R
+gtr: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+
+section ff_quarters
+global: T70 | |
+pno.1: R | !ff a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+pno.2: R | R | R
+cel.1: R | !ff a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+cel.2: R | R | R
+hp.1: R | !ff a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+hp.2: R | R | R
+gtr: R | !ff a4:q a4:q a4:q a4:q | a4:q a4:q a4:q a4:q
+
+section ff_halves
+global: T70 | |
+pno.1: R | !ff a4:h a4:h | a4:h a4:h
+pno.2: R | R | R
+cel.1: R | !ff a4:h a4:h | a4:h a4:h
+cel.2: R | R | R
+hp.1: R | !ff a4:h a4:h | a4:h a4:h
+hp.2: R | R | R
+gtr: R | !ff a4:h a4:h | a4:h a4:h
+
+section ff_wholes
+global: T70 | |
+pno.1: R | !ff a4:w | a4:w
+pno.2: R | R | R
+cel.1: R | !ff a4:w | a4:w
+cel.2: R | R | R
+hp.1: R | !ff a4:w | a4:w
+hp.2: R | R | R
+gtr: R | !ff a4:w | a4:w
+
+section ff_eighths_pedal
+global: T70 | |
+pno.1: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+pno.2: R | !ped r:w | r:h. !ped* r:q
+cel.1: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+cel.2: R | !ped r:w | r:h. !ped* r:q
+hp.1: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+hp.2: R | R | R
+gtr: R | !ff a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e | a4:e a4:e a4:e a4:e a4:e a4:e a4:e a4:e
+
+section ff_arpeggio
+global: T70 | |
+pno.1: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+pno.2: R | R | R
+cel.1: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+cel.2: R | R | R
+hp.1: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+hp.2: R | R | R
+gtr: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+
+section ff_arpeggio_pedal
+global: T70 | |
+pno.1: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+pno.2: R | !ped r:w | !ped^ r:h. !ped* r:q
+cel.1: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+cel.2: R | !ped r:w | !ped^ r:h. !ped* r:q
+hp.1: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+hp.2: R | R | R
+gtr: R | !ff d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e | d5:e a5:e e5:e a5:e f5:e a5:e e5:e a5:e
+
+section ff_chords
+global: T70 | |
+pno.1: R | !ff <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+pno.2: R | R | R
+cel.1: R | !ff <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+cel.2: R | R | R
+hp.1: R | !ff <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+hp.2: R | R | R
+gtr: R | !ff <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q | <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q <a4 c#5 e5>:q
+
+section ff_octaves
+global: T70 | |
+pno.1: R | !ff <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q | <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q
+pno.2: R | R | R
+cel.1: R | !ff <c4 c5>:q <c4 c5>:q <c4 c5>:q <c4 c5>:q | <c4 c5>:q <c4 c5>:q <c4 c5>:q <c4 c5>:q
+cel.2: R | R | R
+hp.1: R | !ff <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q | <d2 d3>:q <d2 d3>:q <d2 d3>:q <d2 d3>:q
+hp.2: R | R | R
+gtr: R | !ff <e2 e3>:q <e2 e3>:q <e2 e3>:q <e2 e3>:q | <e2 e3>:q <e2 e3>:q <e2 e3>:q <e2 e3>:q

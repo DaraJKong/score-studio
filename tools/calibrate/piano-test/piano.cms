@@ -1,0 +1,13 @@
+// How MuseScore applies dynamics on a two-staff piano (tools/calibrate)
+title: Piano dynamics test
+composer: tools/calibrate
+key: 0
+time: 4/4
+tempo: 60
+
+part pno  name="Piano" abbr="Pno." sound=keyboard.piano inst="Piano" staves=2 clef=G,F range=a0-c8 program=1
+
+section test
+global: T60 | | | | | | | |
+pno.1: !f a4:h. r:q | !pp a4:h. r:q | !f a4:h. r:q | !pp a4:h. r:q | R | R | !p !< a4:q !/ !mp f#5:h r:q | !p a4:q !f f#5:h r:q | !pp a4:h. r:q
+pno.2: !pp d2:h. r:q | !f d2:h. r:q | R | R | !f d2:h. r:q | !pp d2:h. r:q | R | R | !f d2:h. r:q
